@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mapper device="SDJC1" description="Pioneer MEP7000(SDJC1)" author="Atomix Productions" version="600">
+    <map value="PLAY" action="play_pause" />
+    <map value="CUE" action="cue_stop" />
+    <map value="SEARCH+" action="seek +4" />
+    <map value="SEARCH-" action="seek -4" />
+    <map value="TRACK+" action="seek +4000ms" />
+    <map value="TRACK-" action="seek -4000ms" />
+    <map value="EJECT" action="select" />
+    <map value="LOOPIN" action="loop_in" />
+    <map value="LOOPOUT" action="loop_out" />
+    <map value="RELOOP" action="reloop" />
+    <map value="MEMORY" action="nothing" />
+    <map value="CALL" action="nothing" />
+    <map value="TIME_MODE" action="display_time 'elapsed,remain'" />
+    <map value="PITCH_RANGE" action="pitch_range '6,10,16,100'" />
+    <map value="MASTER_TEMPO" action="master_tempo" />
+    <map value="VINYL_MODE" action="vinyl_mode" />
+    <map value="PITCHBEND-" action="pitch_bend -2% 500ms" />
+    <map value="PITCHBEND+" action="pitch_bend +2% 500ms" />
+    <map value="PITCH" action="pitch_slider" />
+    <map value="JOG_WHEEL" action="scratch_wheel" />
+    <map value="JOG_TOUCH" action="scratch_wheel_touch" />
+  	<map value="LED_PITCHRANGE_6" action="pitch_range 6%" />
+  	<map value="LED_PITCHRANGE_10" action="pitch_range 10%" />
+  	<map value="LED_PITCHRANGE_16" action="pitch_range 16%" />
+  	<map value="LED_PITCHRANGE_WIDE" action="pitch_range 100%" />
+  	<map value="LCD_PLAYING" action="play" />
+  	<map value="LCD_PAUSED" action="play ? off : on" />
+	  <map value="DIGIT_TIME_MIN" action="get time_min" />
+	  <map value="DIGIT_TIME_SEC" action="get time_sec" />
+	  <map value="DIGIT_TIME_MILISEC" action="get time_ms" />
+	  <map value="DIGIT_TOTALTIME_MIN" action="get totaltime_min" />
+	  <map value="DIGIT_TOTALTIME_SEC" action="get totaltime_sec" />
+	  <map value="DIGIT_TOTALTIME_MILISEC" action="get totaltime_ms" />
+	  <map value="DIGIT_TRACK" action="off" />
+	  <map value="DIGIT_BPM" action="get bpm" />
+	  <map value="DIGIT_TEMPO" action="get pitch" />
+    <map value="TRACK" action="browser_scroll" />
+    <map value="TRACK_DOWN" action="browser_enter" />
+    <map value="LEFT" action="browser_folder" />
+    <map value="RIGHT" action="browser_window 'songs'" />
+    <map value="LOAD" action="load" />
+    <map value="TEXT_TITLE" action="get title" />
+    <map value="TEXT_ARTIST" action="get artist" />
+    <map value="TEXT_ALBUM" action="get album" />
+    <map value="TEXT_GENRE" action="get genre" />
+    <map value="TEXT_BPM" action="get bpm" />
+</mapper>

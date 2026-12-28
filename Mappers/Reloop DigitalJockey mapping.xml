@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mapper device="DIGITALJOCKEY" author="J.P.Boggis" description="Reloop DigitalJockey" version="600" date="28/05/2009">
+  <map value="SHIFT" action="set &apos;shift&apos; 1 while_pressed &amp; set &apos;$shift&apos; 1 while_pressed" />
+  <map value="PFL" action="select" />
+  <map value="SYNC" action="sync" />
+  <map value="SHIFT_SYNC" action="play_sync" />
+  <map value="KEYLOCK" action="key_lock" />
+  <map value="SHIFT_KEYLOCK" action="pitch_reset" />
+  <map value="LED_KEYLOCK" action="pitch_reset ? pitch_reset blink : key_lock" />
+  <map value="CUE" action="cue_stop" />
+  <map value="SHIFT_CUE" action="set_cue" />
+  <map value="PAUSE" action="pause_stop" />
+  <map value="LED_PAUSE" action="cue_stop ? off : pause" />
+  <map value="SHIFT_PAUSE" action="stop" />
+  <map value="PLAY" action="play_stutter" />
+  <map value="SHIFT_PLAY" action="play while_pressed" />
+  <map value="JOG" action="vinyl_mode 0 &amp; wheel_mode &apos;jog&apos; 1 &amp; jog_wheel" />
+  <map value="JOG_SCRATCH" action="vinyl_mode 1 &amp; wheel_mode &apos;jog&apos; 1 &amp; jog_wheel" />
+  <map value="JOG_SEARCH" action="vinyl_mode 0 &amp; wheel_mode &apos;search&apos; 1 &amp; jog_wheel" />
+  <map value="JOG_FX_REVERSE" action="vinyl_mode 0 &amp; wheel_mode &apos;jog&apos; 1 &amp; jog_wheel" />
+  <map value="FX_REVERSE" action="dump while_pressed" />
+  <map value="SHIFT_FX_REVERSE" action="reverse" />
+  <map value="LED_FX_REVERSE" action="reverse ? on blink : off" />
+  <map value="PITCH_FINE" action="pitch_slider" />
+  <map value="PITCH_COURSE" action="pitch_slider" />
+  <map value="PITCH_MINUS" action="pitch_bend -2% 500ms" />
+  <map value="PITCH_PLUS" action="pitch_bend +2% 500ms" />
+  <map value="SHIFT_PITCH_MINUS" action="key_move -1" />
+  <map value="SHIFT_PITCH_PLUS" action="key_move +1" />
+  <map value="CROSSFADER" action="crossfader_slider" />
+  <map value="LEVEL" action="volume_slider" />
+  <map value="GAIN" action="gain_slider" />
+  <map value="HIGH" action="eq_high" />
+  <map value="MID" action="eq_mid" />
+  <map value="LOW" action="eq_low" />
+  <map value="HIGH_PUSH" action="eq_kill_high" />
+  <map value="MID_PUSH" action="eq_kill_mid" />
+  <map value="LOW_PUSH" action="eq_kill_low" />
+  <map value="MASTER" action="master_volume" />
+  <map value="CUE_VOL" action="headphone_volume" />
+  <map value="CUE_MIX" action="headphone_mix" />
+  <map value="MIC_VOL" action="mic_volume" />
+  <map value="CF_CURVE" action="crossfader_curve" />
+  <map value="IN" action="loop_in" />
+  <map value="SHIFT_IN" action="loop_in" />
+  <map value="LED_IN" action="loop_in ? on : loop" />
+  <map value="OUT_RELOOP" action="loop_out" />
+  <map value="SHIFT_OUT_RELOOP" action="loop ? reloop : reloop_exit" />
+  <map value="BEAT_TACT" action="toggle &apos;hotcues&apos;" />
+  <map value="SHIFT_BEAT_TACT" action="smart_loop" />
+  <map value="PARAM1" action="var &apos;param1&apos; ? effect select &amp; set &apos;param1&apos; 2 : param_multiply 2 &amp; effect slider 1" />
+  <map value="PARAM1_PUSH" action="set &apos;param1&apos; 1 &amp; holding ? set &apos;param1&apos; 0 : var_equal &apos;param1&apos; 2 ? set &apos;param1&apos; 0 : effect active &amp; set &apos;param1&apos; 0" />
+  <map value="SHIFT_PARAM1" action="effect select" />
+  <map value="SHIFT_PARAM1_PUSH" action="effect active" />
+  <map value="EFFECT1" action="effect active" />
+  <map value="SHIFT_EFFECT1" action="effect active" />
+  <map value="PARAM2" action="var &apos;param2&apos; ? action_deck 2 ? video_fx_select &amp; set &apos;param2&apos; 2 : video_transition_select &amp; set &apos;param2&apos; 2 : param_multiply 2 &amp; effect slider 2" />
+  <map value="PARAM2_PUSH" action="set &apos;param2&apos; 1 &amp; holding ? set &apos;param2&apos; 0 : var_equal &apos;param2&apos; 2 ? set &apos;param2&apos; 0 : video_fx &amp; set &apos;param2&apos; 0" />
+  <map value="SHIFT_PARAM2" action="action_deck 2 ? video_fx_select : video_transition_select" />
+  <map value="SHIFT_PARAM2_PUSH" action="video_transition" />
+  <map value="EFFECT2" action="video_fx" />
+  <map value="SHIFT_EFFECT2" action="video_transition" />
+  <map value="PARAM3" action="var &apos;param3&apos; ? sampler select &amp; set &apos;param3&apos; 2 : param_multiply 2 &amp; sampler volume" />
+  <map value="PARAM3_PUSH" action="set &apos;param3&apos; 1 &amp; holding ? set &apos;param3&apos; 0 : var_equal &apos;param3&apos; 2 ? set &apos;param3&apos; 0 : sampler play_stop &amp; set &apos;param3&apos; 0" />
+  <map value="SHIFT_PARAM3" action="sampler select" />
+  <map value="SHIFT_PARAM3_PUSH" action="sampler play_stutter" />
+  <map value="SAMPLE_CUE1" action="var_equal &apos;hotcues&apos; 0 ? sampler play_stop : action_deck 1 ? hot_cue 1 : hot_cue 2" />
+  <map value="SHIFT_SAMPLE_CUE1" action="var_equal &apos;hotcues&apos; 0 ? sampler play_stutter : action_deck 1 ? delete_cue 1 : delete_cue 2" />
+  <map value="PARAM4" action="var &apos;param4&apos; ? set &apos;param4&apos; 2 &amp; param_greater 0 ? sampler default loop 200% : sampler default loop 50% : param_greater 0 ? loop 200% : loop 50%" />
+  <map value="PARAM4_PUSH" action="set &apos;param4&apos; 1 &amp; holding ? set &apos;param4&apos; 0 : var_equal &apos;param4&apos; 2 ? set &apos;param4&apos; 0 : loop &amp; set &apos;param4&apos; 0" />
+  <map value="SHIFT_PARAM4" action="param_greater 0 ? sampler default loop 200% : sampler default loop 50%" />
+  <map value="SHIFT_PARAM4_PUSH" action="sampler default loop" />
+  <map value="SAMPLE_CUE2" action="var_equal &apos;hotcues&apos; 0 ? loop : action_deck 1 ? hot_cue 2 : hot_cue 3" />
+  <map value="SHIFT_SAMPLE_CUE2" action="var_equal &apos;hotcues&apos; 0 ? sampler default loop : action_deck 1 ? delete_cue 2 : delete_cue 3" />
+  <map value="SAVE_TO" action="var_equal &apos;hotcues&apos; 0 ? sampler rec : action_deck 1 ? hot_cue 3 : hot_cue 1" />
+  <map value="SHIFT_SAVE_TO" action="var_equal &apos;hotcues&apos; 0 ? sampler rec : action_deck 1 ? delete_cue 3 : delete_cue 1" />
+  <map value="TRAX" action="browser_scroll" />
+  <map value="SHIFT_TRAX" action="browser_scroll" />
+  <map value="TRAX_PUSH" action="var &apos;$shift&apos; ? browser_folder : browser_folder ? browser_enter : browser_folder" />
+  <map value="SHIFT_TRAX_PUSH" action="browser_folder" />
+  <map value="LOAD" action="holding ? action_deck 1 ? browser_window &apos;sidelist&apos; : browser_window &apos;playlist&apos; : var &apos;$shift&apos; ? action_deck 1 ? sidelist_add : playlist_add : browser_enter" />
+  <map value="SHIFT_LOAD" action="holding ? action_deck 1 ? browser_window &apos;sidelist&apos; : browser_window &apos;playlist&apos; : action_deck 1 ? sidelist_add : playlist_add" />
+  <map value="LED_PLAY" action="loaded ? cue_stop ? off : play ? on : on blink : off" />
+</mapper>

@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mapper device="S3700" description="Denon DN-S3700" author="Atomix Productions" version="600" date="16/02/2009">
+	<map value="EJECT" action="smart_play" />
+  <map value="PLAY" action="play_pause" />
+  <map value="CUE" action="cue_stop" />
+  <map value="PITCH" action="pitch_slider" />
+  <map value="BRAKE" action="effect &quot;brake&quot; active" />
+  <map value="DUMP" action="dump" />
+  <map value="REVERSE" action="reverse" />
+  <map value="FX1" action="effect &quot;echo&quot; active" />
+  <map value="FX2" action="effect &quot;flanger&quot; active" />
+  <map value="FX3" action="effect &quot;filter&quot; active" />
+  <map value="PITCHBEND-" action="pitch_bend -2% 500ms" />
+  <map value="PITCHBEND+" action="pitch_bend +2% 500ms" />
+  <map value="PITCH_RANGE" action="pitch_range" />
+  <map value="KEY" action="key_lock" />
+  <map value="SEARCH-" action="seek -4" />
+  <map value="SEARCH+" action="seek +4" />
+  <map value="BACK" action="browser_folder" />
+  <map value="TRACK_KNOB" action="browser_scroll" />
+  <map value="TRACK_KNOB_DOWN" action="browser_enter" />
+  <map value="PLAYLIST" action="browser_window &quot;playlist&quot;" />
+  <map value="MUTE_BACKWARD" action="smart_scratch on while_pressed" />
+  <map value="TAP" action="sync" />
+  <map value="FX_KNOB_DOWN" action="effect active" />
+  <map value="FX_KNOB" action="effect slider 1" />
+  <map value="TIME" action="display_time 'elapsed,remain'" />
+  <map value="MEMO" action="menu" />
+  <map value="NEXT_TRACK" action="automix" />
+  <map value="TITLE" action="auto_crossfade" />
+  <map value="DISPLAY" action="relay_play" />
+  <map value="HOT1" action="menu_button 1 'hotcue,sampler,effect'" />
+  <map value="HOT2" action="menu_button 2 'hotcue,sampler,effect'" />
+  <map value="HOT3" action="menu_button 3 'hotcue,sampler,effect'" />
+  <map value="LOOPIN" action="loop_in" />
+  <map value="LOOPOUT" action="loop_out" />
+  <map value="RELOOP" action="reloop_exit" />
+  <map value="A/B_TRIM" action="wheel_mode &quot;loop_out,loop_in,jog&quot;" />
+  <map value="FLIP" action="wheel_mode &quot;loop_move&quot;" />
+  <map value="JOGMODE" action="vinyl_mode" />
+  <map value="AUTOLOOP" action="smart_loop" />
+  <map value="EXIT" action="nothing" />
+  <map value="CLEAR1" action="nothing" />
+  <map value="CLEAR2" action="nothing" />
+  <map value="CLEAR3" action="nothing" />
+  <map value="EFX-" action="loop 50%" />
+  <map value="EFX+" action="loop 200%" />
+  <map value="USB" action="nothing" />
+  <map value="CD" action="nothing" />
+  <map value="LED_JOGMODE_ORANGE" action="vinyl_mode" />
+  <map value="LED_JOGMODE_GREEN" action="vinyl_mode ? off : on" />
+  <map value="LED_TRACK_KNOB" action="browser_folder" />
+  <map value="LED_MIDI" action="on" />
+  <map value="LED_LEFT_LCD" action="deck 1 select" />
+  <map value="LED_RIGHT_LCD" action="deck 2 select" />
+  <map value="LCD_T." action="display_time 'total'" />
+  <map value="LCD_REMAIN" action="display_time 'remain'" />
+  <map value="LCD_ELAPSED" action="display_time 'elapsed'" />
+  <map value="LCD_CONT" action="off" />
+  <map value="LCD_SINGLE" action="off" />
+  <map value="LCD_M" action="loaded" />
+  <map value="LCD_S" action="loaded" />
+  <map value="LCD_F" action="off" />
+  <map value="LCD_PITCH" action="off" />
+  <map value="LCD_BPM" action="loaded" />
+  <map value="LCD_BPM_DOT" action="loaded" />
+  <map value="LCD_PITCH_DOT" action="off" />
+  <map value="LCD_MP3" action="on" />
+  <map value="LCD_WAV" action="off" />
+  <map value="LCD_AAC" action="off" />
+  <map value="LCD_AIFF" action="off" />
+  <map value="LCD_WMF" action="off" />
+  <map value="LCD_KB" action="off" />
+  <map value="LCD_KEY_ADJ" action="key_lock" />
+  <map value="LCD_MEMO" action="menu" />
+  <map value="LCD_(" action="loop_in ? on : loop" />
+  <map value="LCD_A" action="loop_in ? on : loop" />
+  <map value="LCD_B" action="loop" />
+  <map value="LCD_)" action="loop" />
+  <map value="LCD_SCRATCH_OUT" action="vinyl_mode" />
+  <map value="LCD_SCRATCH_IN" action="on" />
+  <map value="LCD_SCRATCH_DOT" action="scratch_wheel_touch" />
+  <map value="DIGIT_TRACK" action="off" />
+  <map value="DIGIT_MINUTES" action="get time_min" />
+  <map value="DIGIT_SECONDS" action="get time_sec" />
+  <map value="DIGIT_FRAMES" action="get time_ms" />
+  <map value="DIGIT_BPM" action="get bpm" />
+  <map value="DIGIT_PITCH" action="off" />
+  <map value="POS_TRACK" action="song_pos" />
+  <map value="POS_SCRATCH" action="jogwheel" />
+  <map value="TEXT1" action="get text 1" />
+  <map value="TEXT2" action="get text 2" />
+  <map value="PLATTER1" action="denon_platter 1" />
+  <map value="PLATTER2" action="denon_platter 2" />
+  <map value="PLATTER_ON" action="get denon_platter 'on'" />
+  <map value="PLATTER_REVERSE" action="get denon_platter 'reverse'" />
+  <map value="PLATTER_SPEEDUP" action="get denon_platter 'speedup'" />
+  <map value="PLATTER_SPEEDDOWN" action="get denon_platter 'speeddown'" />
+</mapper>

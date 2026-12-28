@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mapper device="VCI300" author="Atomix Productions" description="Vestax VCI-300" version="600" date="21/05/2009">
+  <map value="CROSSFADER" action="crossfader" />
+  <map value="VOLUME" action="volume" />
+  <map value="PITCH" action="pitch_slider" />
+  <map value="GAIN" action="gain" />
+  <map value="HIGH" action="eq_high &amp; param_equal 0% ? eq_kill_high 1 : eq_kill_high 0" />
+  <map value="MED" action="eq_mid &amp; param_equal 0% ? eq_kill_mid 1 : eq_kill_mid 0" />
+  <map value="LOW" action="eq_low &amp; param_equal 0% ? eq_kill_low 1 : eq_kill_low 0" />
+  <map value="AUTO_TEMPO" action="sync" />
+  <map value="KEYLOCK" action="key_lock" />
+  <map value="CUE" action="cue_button" />
+  <map value="PLAY" action="play_stutter" />
+  <map value="JOG" action="scratch_wheel" />
+  <map value="JOG_TOUCH" action="vinyl_mode 1 &amp; scratch_wheel_touch" />
+  <map value="PFL" action="var $scroll ? load : select" />
+  <map value="UP" action="browser_scroll -1" />
+  <map value="DOWN" action="browser_scroll +1" />
+  <map value="SELECT" action="nothing" />
+  <map value="PITCH_SHIFT_+" action="pitch_bend +2% 300ms" />
+  <map value="PITCH_SHIFT_-" action="pitch_bend -2% 300ms" />
+  <map value="SCROLL" action="set $scroll 1 while_pressed" />
+  <map value="VU_METER_LEFT" action="get vu_meter_left" />
+  <map value="VU_METER_RIGHT" action="get vu_meter_right" />
+  <map value="MONITOR_SELECT" action="headphone_mix" />
+  <map value="SHIFT_A" action="down ? set $shift_a 1 : set $shift_a 0" />
+  <map value="SHIFT_B" action="down ? set $shift_b 1 : set $shift_b 0" />
+  <map value="LED_SHIFT_A" action="var $shift_a" />
+  <map value="LED_SHIFT_B" action="var $shift_b" />
+  <map value="LED_AUTO_LOOP" action="loop" />
+  <map value="LEFT" action="browser_window &apos;folders&apos;" />
+  <map value="RIGHT" action="browser_window &apos;songs&apos;" />
+  <map value="CUE_1_IN_A" action="var $shift_a ? deck 1 delete_cue 1 : deck 1 hot_cue 1" />
+  <map value="CUE_2_IN_A" action="var $shift_a ? deck 1 delete_cue 2 : deck 1 hot_cue 2" />
+  <map value="CUE_3_IN_A" action="var $shift_a ? deck 1 delete_cue 3 : deck 1 hot_cue 3" />
+  <map value="OUT_1_A" action="deck 1 loop_in" />
+  <map value="OUT_2_A" action="deck 1 loop_out" />
+  <map value="OUT_3_A" action="deck 1 reloop" />
+  <map value="CUE_1_IN_B" action="var $shift_b ? deck 2 delete_cue 1 : deck 2 hot_cue 1" />
+  <map value="CUE_2_IN_B" action="var $shift_b ? deck 2 delete_cue 2 : deck 2 hot_cue 2" />
+  <map value="CUE_3_IN_B" action="var $shift_b ? deck 2 delete_cue 3 : deck 2 hot_cue 3" />
+  <map value="OUT_1_B" action="deck 2 loop_in" />
+  <map value="OUT_2_B" action="deck 2 loop_out" />
+  <map value="OUT_3_B" action="deck 2 reloop" />
+  <map value="AUTO_LOOP_A" action="loop 4" />
+  <map value="AUTO_LOOP_B" action="loop 4" />
+  <map value="LOOP_HALF_A" action="deck 1 loop_half" />
+  <map value="LOOP_DOUBLE_A" action="deck 1 loop_double" />
+  <map value="LOOP_HALF_B" action="deck 2 loop_half" />
+  <map value="LOOP_DOUBLE_B" action="deck 2 loop_double" />
+</mapper>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mapper device="DASCRATCH" author="Atomix Productions" description="Stanton DaScratch" version="600" date="03/04/2009">
+  <map value="PLAY" action="play_pause" />
+  <map value="CUE" action="cue_play" />
+  <map value="SYNC" action="sync" />
+  <map value="PITCH" action="pitch" />
+  <map value="JOG_TOUCH" action="scratch_wheel_touch" />
+  <map value="JOG" action="scratch_wheel" />
+  <map value="LED_A" action="deck 1 select" />
+  <map value="LED_B" action="deck 2 select" />
+  <map value="VINYL" action="vinyl_mode" />
+  <map value="DECK" action="deck active select" />
+  <map value="BAR_JOG" action="jog_wheel" />
+  <map value="GAIN" action="volume" />
+  <map value="LOOP" action="toggle &quot;loop&quot; &amp; var &quot;loop&quot; ? wheel_mode &quot;loop_move&quot; : wheel_mode &quot;jog&quot;" />
+  <map value="LED_LOOP" action="var &quot;loop&quot;" />
+  <map value="BTN_DOWN_LEFT" action="var &quot;loop&quot; ? loop_in" />
+  <map value="BTN_DOWN_RIGHT" action="var &quot;loop&quot; ? loop_out" />
+  <map value="BTN_UP_LEFT" action="var &quot;loop&quot; ? wheel_mode &quot;loop_in&quot; while_pressed" />
+  <map value="BTN_UP_RIGHT" action="var &quot;loop&quot; ? wheel_mode &quot;loop_out&quot; while_pressed" />
+</mapper>

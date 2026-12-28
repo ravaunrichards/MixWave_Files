@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mapper device="XSESSION" description="M-Audio/Evolution X-SESSION" author="Atomix Productions" version="600" date="27/05/2009">
+  <map value="EVO_C1" action="deck 2 volume" />
+  <map value="EVO_C2 PRO_CROSSFADER" action="deck 2 eq_high" />
+  <map value="EVO_C3" action="deck 2 eq_mid" />
+  <map value="EVO_C4" action="deck 2 eq_low" />
+  <map value="EVO_C5 PRO_CROSSFADER_INVERT" action="deck 2 effect slider 1" />
+  <map value="EVO_C6" action="deck 2 effect slider 2" />
+  <map value="EVO_C7" action="nothing" />
+  <map value="EVO_C8" action="master_volume" />
+  <map value="EVO_C9 PRO_ENC1_1" action="deck 1 volume" />
+  <map value="EVO_C10 PRO_ENC2_1" action="deck 1 eq_high" />
+  <map value="EVO_C11 PRO_ENC3_1" action="deck 1 eq_mid" />
+  <map value="EVO_C12 PRO_HI_1" action="deck 1 eq_low" />
+  <map value="EVO_C13 PRO_MID_1" action="deck 1 effect slider 1" />
+  <map value="EVO_C14 PRO_LOW_1" action="deck 1 effect slider 2" />
+  <map value="EVO_C15" action="nothing" />
+  <map value="EVO_C16 PRO_ENC1_2" action="master_balance" />
+  <map value="EVO_CROSSFADER" action="video_crossfader" />
+  <map value="EVO_NUM_0 PRO_VOL_2" action="nothing" />
+  <map value="EVO_NUM_1 PRO_PITCH_2" action="deck 1 effect select +1" />
+  <map value="EVO_NUM_2" action="video_transition_select +1" />
+  <map value="EVO_NUM_3" action="deck 2 effect select +1" />
+  <map value="EVO_NUM_4" action="effect active" />
+  <map value="EVO_NUM_5" action="video_crossfader_auto" />
+  <map value="EVO_NUM_6" action="deck 2 effect active" />
+  <map value="EVO_NUM_7" action="deck 1 effect select -1" />
+  <map value="EVO_NUM_8" action="video_transition_select -1" />
+  <map value="EVO_NUM_9" action="deck 2 effect select -1" />
+  <map value="PRO_VOL_1" action="deck 1 volume" />
+  <map value="PRO_PITCH_1" action="deck 1 pitch" />
+  <map value="PRO_ENC2_2" action="nothing" />
+  <map value="PRO_ENC3_2" action="nothing" />
+  <map value="PRO_HI_2" action="deck 2 eq_high" />
+  <map value="PRO_MID_2" action="deck 2 eq_mid" />
+  <map value="PRO_LOW_2" action="deck 2 eq_low" />
+  <map value="PRO_HEADPHONE_1" action="deck 1 select" />
+  <map value="PRO_HEADPHONE_2" action="deck 2 select" />
+  <map value="PRO_LEFT_BTN_1" action="deck 1 seek -4" />
+  <map value="PRO_RIGHT_BTN_1" action="deck 1 seek +4" />
+  <map value="PRO_LEFT_BTN_2" action="deck 2 seek -4" />
+  <map value="PRO_RIGHT_BTN_2" action="deck 2 seek +4" />
+  <map value="PRO_CUE_1" action="deck 1 cue_button" />
+  <map value="PRO_CUE_2" action="deck 2 cue_button" />
+  <map value="PRO_PLAY_1" action="deck 1 play_button" />
+  <map value="PRO_PLAY_2" action="deck 2 play_button" />
+  </mapper>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mapper device="DMC2" author="J.P.Boggis" description="Numark DMC2" version="600" date="30/04/2009">
+  <map value="CUE" action="cue_stop" />
+  <map value="PAUSE" action="pause_stop" />
+  <map value="LED_PAUSE" action="cue_stop ? off : pause" />
+  <map value="PLAY" action="play_stutter" />
+  <map value="LED_PLAY" action="loaded ? cue_stop ? off : play ? on : on blink : off" />
+  <map value="LOOPIN" action="loop_in" />
+  <map value="LED_LOOPIN" action="loop_in ? on : loop" />
+  <map value="LOOPOUT" action="loop_out" />
+  <map value="BACKBEAT" action="goto -1" />
+  <map value="HOT1" action="hot_cue 1" />
+  <map value="HOT2" action="hot_cue 2" />
+  <map value="SYNC" action="sync" />
+  <map value="WHEELMODE" action="vinyl_mode ? vinyl_mode 0 &amp; wheel_mode &quot;search&quot; : wheel_mode &quot;jog&quot; ? vinyl_mode 1 :  loop ? wheel_mode &quot;jog,search,browser,loop_out,loop_in,loop_move&quot; +1 : wheel_mode &quot;jog,search,browser&quot; +1" />
+  <map value="WHEEL" action="jog_wheel" />
+  <map value="PITCH" action="pitch_slider" />
+  <map value="PITCHMINUS" action="var &apos;keyadj&apos; ? down ? key_move -1 : nothing : pitch_bend -2% 500ms" />
+  <map value="PITCHPLUS" action="var &apos;keyadj&apos; ? down ? key_move +1 : nothing : pitch_bend +2% 500ms" />
+  <map value="KEYLOCK" action="key_lock" />
+  <map value="PITCHADJUST" action="set &apos;keyadj&apos; 1 &amp; holding ? set &apos;keyadj&apos; 0 : pitch_reset &amp; set &apos;keyadj&apos; 0" />
+  <map value="TIMEDISPLAY" action="holding ? cycle &apos;$vumeter&apos; 3 &amp; var_equal &apos;$vumeter&apos; 1 ? show_text &apos;Graph Mode:|VU Meter&apos; : var_equal &apos;$vumeter&apos; 2 ? show_text &apos;Graph Mode:|Off&apos; : show_text &apos;Graph Mode:|BeatKeeper&apos;  : display_time &apos;elapsed,total,remain&apos;" />
+  <map value="FOLDER" action="browser_folder &amp; set &apos;mode&apos; 0" />
+  <map value="FILE" action="browser_window &apos;songs&apos; &amp; set &apos;mode&apos; 0" />
+  <map value="FX/SAMPLER" action="cycle &apos;mode&apos; 3 &amp; var_equal &apos;mode&apos; 1 ? show_text &apos;Param Knob:|FX&apos; : var_equal &apos;mode&apos; 2 ? show_text &apos;Param Knob:|Sampler&apos; : show_text &apos;Param Knob:|Browse&apos;" />
+  <map value="SELECTOR" action="var_equal &apos;mode&apos; 0 ? browser_scroll : var_equal &apos;mode&apos; 1 ? effect select : sampler select" />
+  <map value="PUSH" action="var_equal &apos;mode&apos; 0 ? browser_enter : var_equal &apos;mode&apos; 1 ? effect default active : sampler play_stop" />
+  <map value="BEAT1" action="smart_loop" />
+  <map value="BEAT2" action="loop 0.125" />
+  <map value="BEAT3" action="loop 0.25" />
+  <map value="BEAT4" action="loop 0.5" />
+  <map value="BEAT5" action="loop 1" />
+  <map value="BEAT6" action="loop 2" />
+  <map value="BEAT7" action="loop 4" />
+  <map value="BEAT8" action="loop 8" />
+  <map value="AUTOMIX" action="automix" />
+  <map value="MIXVIDEO" action="video_transition" />
+  <map value="MIXAUDIO" action="auto_crossfade" />
+  <map value="TEXT1" action="get text 1" />
+  <map value="TEXT2" action="get text 2" />
+  <map value="LED_BACKBEAT" action="get beat_num 1 ? on : off" />
+  <map value="LED_WHEELMODE" action="wheel_mode ? on blink : vinyl_mode ? on : off" />
+  <map value="LED_SCRATCH" action="vinyl_mode" />
+  <map value="LED_FOLDER" action="var_equal &apos;mode&apos; 0 ? browser_window &apos;folders&apos; ? on : off : off" />
+  <map value="LED_FILE" action="var_equal &apos;mode&apos; 0 ? browser_window &apos;songs&apos; ? on : off : off" />
+  <map value="LED_FX" action="var_equal &apos;mode&apos; 1 ? on : off" />
+  <map value="LED_SAMPLE" action="var_equal &apos;mode&apos; 2 ? on : off" />
+  <map value="DIGIT_CD" action="loop  ? get loop : off" />
+  <map value="DIGIT_TRACK" action="loaded ? get cue : off" />
+  <map value="DIGIT_KEY" action="loaded ?  key_lock ? get key_modifier : off : off" />
+  <map value="DIGIT_BPM" action="get bpm" />
+  <map value="DIGIT_PITCH" action="get pitch" />
+  <map value="DIGIT_FRAME" action="get time_ms" />
+  <map value="DIGIT_SEC" action="get time_sec" />
+  <map value="DIGIT_MIN" action="get time_min" />
+  <map value="LCD_TIME_TOTAL" action="display_time &apos;total&apos;" />
+  <map value="LCD_TIME_ELAPSED" action="display_time &apos;elapsed&apos;" />
+  <map value="LCD_TIME_REMAIN" action="display_time &apos;remain&apos;" />
+  <map value="LCD_CUE" action="cue" />
+  <map value="LCD_PAUSE" action="pause" />
+  <map value="LCD_PLAY" action="play" />
+  <map value="LCD_KEY" action="key_lock ? on : off" />
+  <map value="LCD_LOCK" action="key_lock" />
+  <map value="LCD_SINGLE" action="automix ? off : on" />
+  <map value="LCD_MP3" action="on" />
+  <map value="LCD_HOT1_DIGIT" action="hot_cue 1" />
+  <map value="LCD_HOT1_HOT" action="hot_cue 1" />
+  <map value="LCD_HOT2_DIGIT" action="hot_cue 2" />
+  <map value="LCD_HOT2_HOT" action="hot_cue 2" />
+  <map value="LCD_HOT1_CIRC1" action="get beat_num 4" />
+  <map value="LCD_HOT1_CIRC2" action="get beat_num 1" />
+  <map value="LCD_HOT1_CIRC3" action="get beat_num 2" />
+  <map value="LCD_HOT1_CIRC4" action="get beat_num 3" />
+  <map value="LCD_HOT2_CIRC1" action="get beat_num 13 16 ? on : get beat_num 14 16 ? on : get beat_num 15 16 ? on : get beat_num 16 16 ? on : off" />
+  <map value="LCD_HOT2_CIRC2" action="loaded" />
+  <map value="LCD_HOT2_CIRC3" action="get beat_num 1 16 ? off : get beat_num 2 16 ? off : get beat_num 3 16 ? off : get beat_num 4 16 ? off : loaded ? on : off" />
+  <map value="LCD_HOT2_CIRC4" action="get beat_num 1 16 ? off : get beat_num 2 16 ? off : get beat_num 3 16 ? off : get beat_num 4 16 ? off : get beat_num 5 16 ? off : get beat_num 6 16 ? off : get beat_num 7 16 ? off : get beat_num 8 16 ? off : loaded ? on : off" />
+  <map value="BEATKEEPER_1" action="var &apos;$vumeter&apos; ? nothing : get beat_num 1" />
+  <map value="BEATKEEPER_2" action="var &apos;$vumeter&apos; ? nothing : get beat_num 2" />
+  <map value="BEATKEEPER_3" action="var &apos;$vumeter&apos; ? nothing : get beat_num 3" />
+  <map value="BEATKEEPER_4" action="var &apos;$vumeter&apos; ? nothing : get beat_num 4" />
+  <map value="BEATKEEPER_MIX_1" action="var &apos;$vumeter&apos; ? nothing : deck 1 get beat_num 1 ? deck 2 get beat_num 1 ? on : off : off" />
+  <map value="BEATKEEPER_MIX_2" action="var &apos;$vumeter&apos; ? nothing : deck 1 get beat_num 2 ? deck 2 get beat_num 2 ? on : off : off" />
+  <map value="BEATKEEPER_MIX_3" action="var &apos;$vumeter&apos; ? nothing : deck 1 get beat_num 3 ? deck 2 get beat_num 3 ? on : off : off" />
+  <map value="BEATKEEPER_MIX_4" action="var &apos;$vumeter&apos; ? nothing : deck 1 get beat_num 4 ? deck 2 get beat_num 4 ? on : off : off" />
+  <map value="VUEMETER" action="var_equal &apos;$vumeter&apos;  1 ? get level : var &apos;$vumeter&apos; ? off : nothing" />
+  <map value="VUEMETER_MIX" action="var &apos;$vumeter&apos; ? off : nothing" />
+</mapper>

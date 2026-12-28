@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mapper device="DJCRMX" description="Hercules DJConsole RMX" author="Atomix Productions" version="600" date="06/03/2009">
+  <map value="PLAY" action="play_pause" />
+  <map value="STOP" action="stop" />
+  <map value="LED_STOP" action="pause" />
+  <map value="CUE" action="cue" />
+  <map value="CROSSFADER" action="crossfader" />
+  <map value="VOLUME" action="volume" />
+  <map value="MASTER_VOLUME" action="master_volume" />
+  <map value="PFL" action="select" />
+  <map value="LOAD" action="load" />
+  <map value="UP" action="browser_scroll -1" />
+  <map value="DOWN" action="browser_scroll +1" />
+  <map value="LEFT" action="browser_folder" />
+  <map value="RIGHT" action="browser_window &apos;songs&apos;" />
+  <map value="SYNC" action="sync" />
+  <map value="TRACK-" action="seek -4" />
+  <map value="TRACK+" action="seek +4" />
+  <map value="PITCH" action="pitch_slider" />
+  <map value="BALANCE" action="master_balance" />
+  <map value="EQ_HIGH" action="eq_high" />
+  <map value="EQ_MID" action="eq_mid" />
+  <map value="EQ_LOW" action="eq_low" />
+  <map value="EQ_KILL_HIGH" action="eq_kill_high" />
+  <map value="EQ_KILL_MID" action="eq_kill_mid" />
+  <map value="EQ_KILL_LOW" action="eq_kill_low" />
+  <map value="SCRATCH" action="vinyl_mode" />
+  <map value="GAIN" action="gain_slider" />
+  <map value="PFL_MIX" action="headphone_mix" />
+  <map value="PITCH_RESET" action="pitch_reset" />
+  <map value="BEATLOCK" action="holding ? beatlock : key_lock" />
+  <map value="SOURCE" action="timecode_bypass" />
+  <map value="BUTTON1" action="djc_button 1" />
+  <map value="BUTTON2" action="djc_button 2" />
+  <map value="BUTTON3" action="djc_button 3" />
+  <map value="BUTTON4" action="djc_button 4" />
+  <map value="BUTTON5" action="djc_button 5" />
+  <map value="BUTTON6" action="djc_button 6" />
+  <map value="JOG" action="jog_wheel" />
+</mapper>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mapper device="DJCMK2" description="Hercules DJConsole MK2" author="Atomix Productions" version="600" date="06/03/2009">
+  <map value="CROSSFADER" action="crossfader" />
+  <map value="PLAY" action="play_pause" />
+  <map value="CUE" action="cue_stop" />
+  <map value="AUTOBEAT" action="sync" />
+  <map value="TRACK-" action="seek -4" />
+  <map value="TRACK+" action="seek +4" />
+  <map value="PITCHBEND-" action="pitch_bend -2% 500ms" />
+  <map value="PITCHBEND+" action="pitch_bend +2% 500ms" />
+  <map value="EQ_LOW" action="eq_low" />
+  <map value="EQ_MID" action="eq_mid" />
+  <map value="EQ_HIGH" action="eq_high" />
+  <map value="PITCH" action="param_multiply 1% &amp; pitch" />
+  <map value="VOLUME" action="volume" />
+  <map value="MASTER_TEMPO" action="master_tempo" />
+  <map value="LOAD" action="load" />
+  <map value="SELECT" action="cycle &apos;djc&apos; 3" />
+  <map value="FX1" action="var &apos;djc&apos; 0 ? effect select -1 : var &apos;djc&apos; 1 ? hot_cue 1 : loop_half" />
+  <map value="FX2" action="var &apos;djc&apos; 0 ? effect active : var &apos;djc&apos; 1 ? hot_cue 2 : loop" />
+  <map value="FX3" action="var &apos;djc&apos; 0 ? effect select +1 : var &apos;djc&apos; 1 ? hot_cue 3 : loop_double" />
+  <map value="ENABLE_MOUSE" action="false" />
+  <map value="LED_SELECT_FX" action="var &apos;djc&apos; 0" />
+  <map value="LED_SELECT_CUE" action="var &apos;djc&apos; 1" />
+  <map value="LED_SELECT_LOOP" action="var &apos;djc&apos; 2" />
+  <map value="JOG" action="jog_wheel" />
+  <map value="BROWSER_Y" action="browser_scroll" />
+  <map value="BROWSER_X" action="browser_window" />
+  <map value="PFL" action="select" />
+  <map value="SOURCE" action="timecode_bypass" />
+</mapper>

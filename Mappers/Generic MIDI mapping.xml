@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mapper device="SIMPLE_MIDI" description="Simple MIDI wrapper" author="Atomix Productions" version="600" priority="-10">
+	<map value="MIDI_CLOCK" action="off" />
+</mapper>

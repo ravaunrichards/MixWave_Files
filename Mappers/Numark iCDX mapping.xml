@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mapper device="ICDX" description="Numark iCDX" author="Atomix Productions released by moramax" version="600" date="14/03/2009">
+  <map value="CUE" action="cue_stop" />
+  <map value="PLAY" action="play" />
+  <map value="PAUSE" action="pause_stop" />
+  <map value="PITCH" action="pitch_slider" />
+  <map value="PBENDPLUS" action="pitch_bend +5%" />
+  <map value="PBENDMINUS" action="pitch_bend -5%" />
+  <map value="REV" action="reverse temporary" />
+  <map value="TAP" action="sync" />
+  <map value="EJECT" action="invert_controllers" />
+  <map value="SHIFTMINUS" action="loop 50%" />
+  <map value="SHIFTPLUS" action="loop 200%" />
+  <map value="TIME" action="display_time &apos;elapsed,remain&apos;" />
+  <map value="WHEEL" action="scratch_wheel" />
+  <map value="SCRATCHTOUCH" action="scratch_wheel_touch" />
+  <map value="SCRATCH" action="vinyl_mode" />
+  <map value="SEARCH" action="vinyl_mode 0  &amp; wheel_mode &quot;search&quot; temporary" />
+  <map value="FX" action="effect active" />
+  <map value="WETDRY" action="effect slider" />
+  <map value="LED_PAUSE" action="pause blink" />
+  <map value="FXPLUS" action="effect select -1" />
+  <map value="FXMINUS" action="effect select +1" />
+  <map value="LED_KEYLOCK" action="key_lock" />
+  <map value="PITCHBTN" action="holding ? key_lock : pitch_range &quot;6,12,25,100&quot; +1" />
+  <map value="TRACKWHEEL" action="browser_scroll" />
+  <map value="TRACKKEY" action="browser_enter" />
+  <map value="BACK" action="browser_folder" />
+  <map value="PARAMWHEEL" action="video_crossfader" />
+  <map value="IN" action="loop_in" />
+  <map value="OUT" action="loop_out" />
+  <map value="RELOOP" action="reloop" />
+  <map value="BLEEP" action="dump temporary" />
+  <map value="BRAKESTOP" action="effect slider 2" />
+  <map value="BRAKESTART" action="sampler volume" />
+  <map value="CUE1" action="var_equal rec_cue 1 ? set_cue 1 : var_equal rec_cue 0 ? var_equal mode 0 ? loop 2 : var_equal mode 1 ? hot_cue 1 : var_equal mode 2 ? sampler 1 play_stop" />
+  <map value="CUE2" action="var_equal rec_cue 1 ? set_cue 2 : var_equal rec_cue 0 ? var_equal mode 0 ? loop 4 : var_equal mode 1 ? hot_cue 2 : var_equal mode 2 ? sampler 2 play_stop" />
+  <map value="CUE3" action="var_equal rec_cue 1 ? set_cue 3 : var_equal rec_cue 0 ? var_equal mode 0 ? loop 8 : var_equal mode 1 ? hot_cue 3 : var_equal mode 2 ? sampler 3 play_stop" />
+  <map value="SMARTLOOP" action="set rec_cue 0 &amp; cycle mode 3 &amp; var_equal mode 0 ? show_text &quot;Mode:|Loop&quot; 5000ms : var_equal mode 1 ? show_text &quot;Mode:|Hot Cue&quot; 5000ms  : var_equal mode 2 ? show_text &quot;Mode:|Sampler&quot; 5000ms" />
+  <map value="REC" action="cycle rec_cue 2 &amp; show_text &quot;Set Cues:|Press 1,2,3&quot; 5000ms" />
+  <map value="PARAMKEY" action="video_transition" />
+  <map value="DIGIT_MIN" action="get time_min" />
+  <map value="DIGIT_SEC" action="get time_sec" />
+  <map value="DIGIT_FRAME" action="get time_ms" />
+  <map value="DIGIT_BPM" action="get bpm" />
+  <map value="DIGIT_PITCH" action="get pitch" />
+  <map value="DIGIT_CD" action="get var mode" />
+  <map value="DIGIT_TRACK" action="get cue" />
+  <map value="LCD_PAUSE" action="pause blink" />
+  <map value="LCD_LOCK" action="pitch_slider" />
+  <map value="LCD_PLAY" action="play" />
+  <map value="LCD_TIME_REMAIN" action="display_time &apos;remain&apos;" />
+  <map value="LCD_TIME_ELAPSED" action="display_time &apos;elapsed&apos;" />
+  <map value="LCD_MP3" action="get" />
+  <map value="LCD_KEY" action="key_lock" />
+  <map value="LED_ZPITCH" action="pitch 100%" />
+  <map value="LED_SHIFT1" action="loop 1" />
+  <map value="LED_SHIFT2" action="loop 2" />
+  <map value="LED_SHIFT3" action="loop 4" />
+  <map value="LED_SHIFT4" action="loop 8" />
+  <map value="LED_SHIFT5" action="loop 16" />
+  <map value="LED_PITCH100" action="pitch_range 100%" />
+  <map value="LED_PITCH25" action="pitch_range 25%" />
+  <map value="LED_PITCH12" action="pitch_range 12%" />
+  <map value="LED_PITCH6" action="pitch_range 6%" />
+  <map value="LED_SEARCH" action="wheel_mode &quot;search&quot;" />
+  <map value="LED_REC" action="get var rec_cue" />
+  <map value="LED_JOG" action="get beat_bar" />
+  <map value="TEXT1" action="get text 1" />
+  <map value="TEXT2" action="get text 2" />
+</mapper>

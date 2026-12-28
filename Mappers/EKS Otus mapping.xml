@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mapper device="OTUS" author="Atomix Productions" description="EKS OTUS Internal Mixer" version="600" date="17/04/2009">
+  <map value="ACTIVEDECK" action="up ? deck 1 select : deck 2 select" />
+  <map value="JOG" action="var &apos;shift&apos; ? song_pos : scratch_wheel" />
+  <map value="WHEELTOUCH" action="scratch_wheel_touch" />
+  <map value="SLIDER" action="pitch_slider" />
+  <map value="STOP" action="key_lock" />
+  <map value="PLAY" action="page &quot;sampler&quot; ? sampler play_stop : play_pause" />
+  <map value="GAIN1" action="deck 1 gain" />
+  <map value="GAIN2" action="deck 2 gain" />
+  <map value="TREBLE1" action="deck 1 eq_high" />
+  <map value="TREBLE2" action="deck 2 eq_high" />
+  <map value="MID1" action="deck 1 eq_mid" />
+  <map value="MID2" action="deck 2 eq_mid" />
+  <map value="BASS1" action="deck 1 eq_low" />
+  <map value="BASS2" action="deck 2 eq_low" />
+  <map value="CROSSFADER" action="crossfader" />
+  <map value="HPVOLUME" action="headphone_volume" />
+  <map value="EIGHTBEAT" action="loop 1" />
+  <map value="QUARTERBEAT" action="loop 2" />
+  <map value="HALFBEAT" action="loop 4" />
+  <map value="FULLBEAT" action="loop 8" />
+  <map value="LOOPIN" action="loop_in" />
+  <map value="LOOPOUT" action="loop_out" />
+  <map value="RELOOP" action="reloop" />
+  <map value="RIGHTEJECT" action="page &quot;sampler&quot; temporary" />
+  <map value="CAP1" action="page &quot;sampler&quot; ? sampler select 1 &amp; sampler 1 play_stop : var &apos;shift&apos; ? set_cue 1 : goto_cue 1" />
+  <map value="CAP2" action="page &quot;sampler&quot; ? sampler select 2 &amp; sampler 2 play_stop : var &apos;shift&apos; ? set_cue 2 : goto_cue 2" />
+  <map value="CAP3" action="page &quot;sampler&quot; ? sampler select 3 &amp; sampler 3 play_stop : var &apos;shift&apos; ? set_cue 3 : goto_cue 3" />
+  <map value="CAP4" action="page &quot;sampler&quot; ? sampler select 4 &amp; sampler 4 play_stop : var &apos;shift&apos; ? set_cue 4 : goto_cue 4" />
+  <map value="CAP5" action="page &quot;sampler&quot; ? sampler select 5 &amp; sampler 5 play_stop : sync" />
+  <map value="CAP6" action="page &quot;sampler&quot; ? sampler select 6 &amp; sampler 6 play_stop : beat_tap" />
+  <map value="CUE" action="page &quot;sampler&quot; ? nothing : cue_stop" />
+  <map value="LEFTEJECT" action="set &apos;shift&apos; 1 temporary" />
+  <map value="JOG_SW" action="page &quot;sampler&quot; ? sampler default volume : browser_window &apos;folders&apos; &amp; browser_scroll" />
+  <map value="JOG_SW_BTN" action="page &quot;sampler&quot; ? sampler play_stop : browser_window &apos;folders&apos; &amp; browser_folder" />
+  <map value="JOG_SE" action="browser_window &apos;songs&apos; &amp; browser_scroll" />
+  <map value="JOG_SE_BTN" action="browser_window &apos;songs&apos; &amp; browser_enter" />
+  <map value="REVERSE" action="pitch +0.005" />
+  <map value="BRAKE" action="pitch -0.005" />
+  <map value="FASTFORWARD" action="page &quot;sampler&quot; ? sampler rec : record" />
+  <map value="JOG_NW" action="effect select" />
+  <map value="JOG_NE" action="sampler select" />
+  <map value="JOG_NE_BTN" action="sampler play_stop" />
+  <map value="JOG_NW_BTN" action="effect active" />
+</mapper>

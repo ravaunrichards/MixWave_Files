@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mapper device="DJCSTEEL" description="Hercules DJConsole Steel" author="Atomix Productions" version="600" date="07/03/2009">
+  <map value="PLAY" action="play_pause" />
+  <map value="STOP" action="stop" />
+  <map value="LED_STOP" action="pause" />
+  <map value="CUE" action="cue" />
+  <map value="CROSSFADER" action="crossfader" />
+  <map value="VOLUME" action="volume" />
+  <map value="MASTER_VOLUME" action="master_volume" />
+  <map value="PFL" action="select" />
+  <map value="LOAD" action="load" />
+  <map value="UP" action="browser_scroll -1" />
+  <map value="DOWN" action="browser_scroll +1" />
+  <map value="FOLDERS" action="browser_folder" />
+  <map value="FILES" action="browser_window &apos;songs&apos;" />
+  <map value="SYNC" action="sync" />
+  <map value="TRACK-" action="seek -4" />
+  <map value="TRACK+" action="seek +4" />
+  <map value="PITCH" action="pitch_slider" />
+  <map value="PITCHBEND-" action="pitch_bend -2% 500ms" />
+  <map value="PITCHBEND+" action="pitch_bend +2% 500ms" />
+  <map value="BALANCE" action="master_balance" />
+  <map value="EQ_HIGH" action="eq_high" />
+  <map value="EQ_MID" action="eq_mid" />
+  <map value="EQ_LOW" action="eq_low" />
+  <map value="EQ_KILL_HIGH" action="eq_kill_high" />
+  <map value="EQ_KILL_MID" action="eq_kill_mid" />
+  <map value="EQ_KILL_LOW" action="eq_kill_low" />
+  <map value="SCRATCH" action="vinyl_mode" />
+  <map value="GAIN" action="gain_slider" />
+  <map value="PFL_MIX" action="headphone_mix" />
+  <map value="PFL_VOLUME" action="headphone_volume" />
+  <map value="BUTTON1" action="djc_button 1" />
+  <map value="BUTTON2" action="djc_button 2" />
+  <map value="BUTTON3" action="djc_button 3" />
+  <map value="BUTTON4" action="djc_button 4" />
+  <map value="BUTTON5" action="djc_button 5" />
+  <map value="BUTTON6" action="djc_button 6" />
+  <map value="BUTTON7" action="djc_button 7" />
+  <map value="BUTTON8" action="djc_button 8" />
+  <map value="BUTTON9" action="djc_button 9" />
+  <map value="BUTTON10" action="djc_button 10" />
+  <map value="BUTTON11" action="djc_button 11" />
+  <map value="BUTTON12" action="djc_button 12" />
+  <map value="CONTROL1" action="djc_button_slider 1" />
+  <map value="CONTROL2" action="djc_button_slider 2" />
+  <map value="APPLY" action="djc_button_select" />
+  <map value="APPLY_SOFTWARE" action="true" />
+  <map value="SHIFT_STATE" action="djc_panel" />
+  <map value="LED_APPLY_DECKA" action="djc_button_select &quot;deckA&quot;" />
+  <map value="LED_APPLY_DECKB" action="djc_button_select &quot;deckB&quot;" />
+  <map value="LED_APPLY_SELECT" action="djc_button_select" />
+  <map value="JOG" action="jog_wheel" />
+</mapper>

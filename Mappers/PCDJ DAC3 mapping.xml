@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mapper device="DAC3" author="Atomix Productions" description="PCDJ DAC3" version="600" date="28/05/2009">
+  <map value="SHIFT" action="set &apos;shift&apos; while_pressed" />
+  <map value="JOG" action="var &apos;shift&apos; ? vinyl_mode on &amp; jog_wheel : vinyl_mode off &amp; jog_wheel" />
+  <map value="FOLDER" action="var &apos;shift&apos; ? browser_folder : browser_window &apos;folders,songs&apos;" />
+  <map value="DOWN" action="var &apos;shift&apos; ? browser_scroll +10 : browser_scroll +1" />
+  <map value="UP" action="var &apos;shift&apos; ? browser_scroll -10 : browser_scroll -1" />
+  <map value="PLAY" action="play_pause" />
+  <map value="LED_PLAY" action="loaded ? play ? on : cue ? off : on blink : off" />
+  <map value="CUE" action="cue_stop" />
+  <map value="CP" action="set_cue" />
+  <map value="LOAD" action="load" />
+  <map value="TIME_DISPLAY" action="var &apos;shift&apos; ? toggle &apos;displaypitch&apos; : display_time &apos;elapsed,remain&apos; &amp; refresh_controller &apos;DAC3&apos;" />
+  <map value="PITCH" action="pitch_slider" />
+  <map value="MINUS" action="pitch_bend -2% 500ms" />
+  <map value="PLUS" action="pitch_bend +2% 500ms" />
+  <map value="MT" action="var &apos;shift&apos; ? key_lock : master_tempo" />
+  <map value="MATCH" action="var &apos;shift&apos; ? play_sync : sync" />
+  <map value="LOOPIN" action="loop_in" />
+  <map value="LED_LOOPIN" action="loop ? on : loop_in" />
+  <map value="LOOPOUT" action="loop_out" />
+  <map value="RELOOP" action="reloop" />
+  <map value="LED_RELOOP" action="reloop ? on blink : off" />
+  <map value="LEFT" action="var &apos;shift&apos; ? seek -16 : seek -4" />
+  <map value="RIGHT" action="var &apos;shift&apos; ? seek +16 : seek +4" />
+  <map value="WAITLIST" action="browser_window &apos;playlist&apos; ? browser_window &apos;songs&apos; : var &apos;shift&apos; ? browser_window &apos;playlist&apos; : playlist_add" />
+  <map value="MIXNOW" action="mix_now" />
+  <map value="DIGIT_TIME_MIN" action="get time_min" />
+  <map value="DIGIT_TIME_SEC" action="get time_sec" />
+  <map value="DIGIT_TIME_MS" action="get time_ms" />
+  <map value="DIGIT_PITCH" action="var &apos;displaypitch&apos; ? get pitch : get bpm" />
+  <map value="LCD_LOOP" action="loop" />
+  <map value="LCD_REMAIN" action="display_time &apos;remain&apos;" />
+  <map value="LCD_PITCH" action="var &apos;displaypitch&apos; ? on : off" />
+  <map value="LCD_PLAY" action="play" />
+  <map value="LCD_PAUSE" action="pause" />
+  <map value="LCD_CONTINUE" action="automix" />
+  <map value="LCD_BEAT" action="var &apos;displaypitch&apos; ? off : on" />
+  <map value="FX" action="var &apos;shift&apos; ? relay_play : effect select +1" />
+  <map value="APPLY" action="var &apos;shift&apos; ? automix : effect active" />
+  <map value="AUTO" action="var &apos;shift&apos; ? playlist_randomize : effect button" />
+  <map value="LED_AUTOPLAY" action="relay_play" />
+  <map value="LED_AUTOPILOT" action="automix" />
+  <map value="LED_SHUFFLE" action="off" />
+  <map value="LED_R" action="pitch_reset ? on blink : dump" />
+  <map value="R" action="var &apos;shift&apos; ? pitch_reset : dump while_pressed" />
+  <map value="1" action="var &apos;shift&apos; ? loop 0.125 : hotcue 1" />
+  <map value="2" action="var &apos;shift&apos; ? loop 0.25 : hotcue 2" />
+  <map value="3" action="var &apos;shift&apos; ? loop 0.5 : hotcue 3" />
+  <map value="4" action="var &apos;shift&apos; ? loop 1 : hotcue 4" />
+  <map value="5" action="var &apos;shift&apos; ? loop 2 : hotcue 5" />
+  <map value="6" action="var &apos;shift&apos; ? loop 4 : hotcue 6" />
+  <map value="7" action="var &apos;shift&apos; ? loop 8 : hotcue 7" />
+  <map value="8" action="var &apos;shift&apos; ? loop 16 : hotcue 8" />
+  <map value="9" action="var &apos;shift&apos; ? loop 32 : hotcue 9" />
+  <map value="10" action="var &apos;shift&apos; ? loop 64 : hotcue 10" />
+  <map value="PROGRESS_BAR" action="display_time &apos;remain&apos; ? nothing : play ? songpos_remain 30000ms ? on blink ? off : song_pos : song_pos : song_pos" />
+  <map value="PROGRESS_BAR_REVERSE" action="display_time &apos;elapsed&apos; ? nothing : play ? songpos_remain 30000ms ? on blink ? get constant 1.0 : songpos_remain : songpos_remain : songpos_remain" />
+</mapper>

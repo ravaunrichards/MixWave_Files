@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mapper device="XP10" description="EKS XP10" author="Atomix Productions" version="600" date="07/02/2009">
+  <map value="JOG" action="scratch_wheel" />
+  <map value="TOUCH" action="scratch_wheel_touch" />
+  <map value="PITCH" action="pitch_slider" />
+  <map value="EJECT" action="set 'shift' 1 temporary" />
+  <map value="PLAYLIST" action="vinyl_mode" />
+  <map value="A" action="var 'shift' ? sampler 1 rec : sampler 1 play_stop" />
+  <map value="B" action="var 'shift' ? sampler 2 rec : sampler 2 play_stop" />
+  <map value="C" action="var 'shift' ? sampler 3 rec : sampler 3 play_stop" />
+  <map value="D" action="var 'shift' ? sampler 4 rec : sampler 4 play_stop" />
+  <map value="PLAYMODE" action="var 'shift' ? effect 1 select +1 : effect 1 active" />
+  <map value="PITCHMODE" action="var 'shift' ? effect 2 select +1 : effect 2 active" />
+  <map value="PITCHRANGE" action="var 'shift' ? effect 3 select +1 : effect 3 active" />
+  <map value="MENU" action="var 'shift' ? browser_enter : nothing" />
+  <map value="UP" action="var 'shift' ? browser_scroll -1 : pitch_bend +3%" />
+  <map value="LEFT" action="var 'shift' ? browser_window 'folders' : nudge +3ms" />
+  <map value="RIGHT" action="var 'shift' ? browser_window 'songs' : nudge -3ms" />
+  <map value="OK" action="deck active select" />
+  <map value="DOWN" action="var 'shift' ? browser_scroll +1 : pitch_bend -3%" />
+  <map value="IN" action="var 'shift' ? loop 50% : loop_in" />
+  <map value="OUT" action="var 'shift' ? loop 200% : loop_out" />
+  <map value="LOOP" action="reloop" />
+  <map value="DIRECTION" action="reverse" />
+  <map value="BRAKE" action="var 'shift' ? beatlock : sync" />
+  <map value="CUE" action="var 'shift' ? set_cue : cue_stop" />
+  <map value="PLAY" action="var 'shift' ? play_stutter : play_pause" />
+</mapper>

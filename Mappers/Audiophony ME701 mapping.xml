@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mapper device="ME701" description="Audiophony MIX" author="Atomix Productions" version="600" date="01/03/2009">
+  <map value="AUTOMIX" action="mix_now" />
+  <map value="PITCHBEND-" action="pitch_bend -3%" />
+  <map value="PITCHBEND+" action="pitch_bend +3%" />
+  <map value="EFFECT" action="effect active" />
+  <map value="LOAD" action="load" />
+  <map value="SEARCH" action="wheel_mode &apos;search&apos;" />
+  <map value="SCRATCH" action="vinyl_mode" />
+  <map value="SYNC" action="sync" />
+  <map value="KEY" action="key_lock" />
+  <map value="CUE" action="cue_stop" />
+  <map value="PLAY" action="play_pause" />
+  <map value="CUE1" action="var &apos;memo&apos; ? set_cue 1 : goto_cue 1" />
+  <map value="CUE2" action="var &apos;memo&apos; ? set_cue 2 : goto_cue 2" />
+  <map value="MEMO" action="toggle &apos;memo&apos;" />
+  <map value="JINGLE1" action="sampler 1 play_stop" />
+  <map value="JINGLE2" action="sampler 2 play_stop" />
+  <map value="LOOPIN" action="loop_in" />
+  <map value="LOOPOUT" action="loop_out" />
+  <map value="RELOOP" action="reloop" />
+  <map value="SLOOP" action="action_deck 1 ? loop 50% : loop 200%" />
+  <map value="ON/OFF" action="action_deck 1 ? loop 200% : loop 50%" />
+  <map value="HIGH_KILL" action="eq_kill_high" />
+  <map value="MID_KILL" action="eq_kill_mid" />
+  <map value="LOW_KILL" action="eq_kill_low" />
+  <map value="PFL" action="select" />
+  <map value="TRACK_KNOB" action="browser_scroll" />
+  <map value="SELECT" action="effect select" />
+  <map value="JOG" action="jog_wheel" />
+  <map value="CUE LEVEL" action="headphone_mix" />
+  <map value="BOOTH" action="headphone_volume" />
+  <map value="MASTER" action="master_volume" />
+  <map value="CROSSFADER" action="crossfader" />
+  <map value="PITCH" action="pitch_slider" />
+  <map value="LEVEL" action="volume" />
+  <map value="PARA1" action="effect slider 1" />
+  <map value="PARA2" action="effect slider 2" />
+  <map value="GAIN" action="gain" />
+  <map value="HIGH" action="eq_high" />
+  <map value="MID" action="eq_mid" />
+  <map value="LOW" action="eq_low" />
+  <map value="LED_LOOP1" action="loop 1" />
+  <map value="LED_LOOP2" action="loop 2" />
+  <map value="LED_LOOP4" action="loop 4" />
+  <map value="LED_LOOP8" action="loop 8" />
+</mapper>

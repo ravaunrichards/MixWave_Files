@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mapper device="PCM-1" author="J.P.Boggis" description="Synq PCM-1" version="600" date="28/05/2009">
+  <map value="MODE1" action="action_deck 1 ? sampler 1 loop : sampler 5 loop" />
+  <map value="MODE2" action="action_deck 1 ? sampler 2 loop : sampler 6 loop" />
+  <map value="MODE3" action="action_deck 1 ? sampler 3 loop : sampler 7 loop" />
+  <map value="MODE4" action="action_deck 1 ? sampler 4 loop : sampler 8 loop" />
+  <map value="SHIFT_MODE1" action="action_deck 1 ? deck active sampler 1 rec : deck active sampler 5 rec" />
+  <map value="SHIFT_MODE2" action="action_deck 1 ? deck active sampler 2 rec : deck active sampler 6 rec" />
+  <map value="SHIFT_MODE3" action="action_deck 1 ? deck active sampler 3 rec : deck active sampler 7 rec" />
+  <map value="SHIFT_MODE4" action="action_deck 1 ? deck active sampler 4 rec : deck active sampler 8 rec" />
+  <map value="LED_MODE1" action="action_deck 1 ? sampler 1 rec ? on blink : sampler 1 loop : sampler 5 rec ? on blink : sampler 5 loop" />
+  <map value="LED_MODE2" action="action_deck 1 ? sampler 2 rec ? on blink : sampler 2 loop : sampler 6 rec ? on blink : sampler 6 loop" />
+  <map value="LED_MODE3" action="action_deck 1 ? sampler 3 rec ? on blink : sampler 3 loop : sampler 7 rec ? on blink : sampler 7 loop" />
+  <map value="LED_MODE4" action="action_deck 1 ? sampler 4 rec ? on blink : sampler 4 loop : sampler 8 rec ? on blink : sampler 8 loop" />
+  <map value="SAMPLE1" action="action_deck 1 ? sampler 1 play_stop : sampler 5 play_stop" />
+  <map value="SAMPLE2" action="action_deck 1 ? sampler 2 play_stop : sampler 6 play_stop" />
+  <map value="SAMPLE3" action="action_deck 1 ? sampler 3 play_stop : sampler 7 play_stop" />
+  <map value="SAMPLE4" action="action_deck 1 ? sampler 4 play_stop : sampler 8 play_stop" />
+  <map value="SHIFT_SAMPLE1" action="action_deck 1 ? sampler 1 play_stutter : sampler 5 play_stutter" />
+  <map value="SHIFT_SAMPLE2" action="action_deck 1 ? sampler 2 play_stutter : sampler 6 play_stutter" />
+  <map value="SHIFT_SAMPLE3" action="action_deck 1 ? sampler 3 play_stutter : sampler 7 play_stutter" />
+  <map value="SHIFT_SAMPLE4" action="action_deck 1 ? sampler 4 play_stutter : sampler 8 play_stutter" />
+  <map value="HOTCUE1" action="hot_cue 1" />
+  <map value="HOTCUE2" action="hot_cue 2" />
+  <map value="HOTCUE3" action="hot_cue 3" />
+  <map value="HOTCUE4" action="hot_cue 4" />
+  <map value="SHIFT_HOTCUE1" action="delete_cue 1" />
+  <map value="SHIFT_HOTCUE2" action="delete_cue 2" />
+  <map value="SHIFT_HOTCUE3" action="delete_cue 3" />
+  <map value="SHIFT_HOTCUE4" action="delete_cue 4" />
+  <map value="LOOP_IN" action="loop_in &amp; set &apos;autolooptrig&apos; 0" />
+  <map value="SHIFT_LOOP_IN" action="loop &amp; set &apos;autolooptrig&apos; 0" />
+  <map value="LED_LOOP_IN" action="loop_in ? on : loop" />
+  <map value="LOOP_OUT" action="loop_out &amp; set &apos;autolooptrig&apos; 0" />
+  <map value="SHIFT_LOOP_OUT" action="loop &amp; set &apos;autolooptrig&apos; 0" />
+  <map value="LED_LOOP_OUT" action="loop" />
+  <map value="RELOOP" action="loop ? reloop : var &apos;autolooptrig&apos; ? set &apos;autolooptrig&apos; 0 &amp; loop : reloop_exit" />
+  <map value="SHIFT_RELOOP" action="loop &amp; set &apos;autolooptrig&apos; 0" />
+  <map value="LED_RELOOP" action="loop ? on blink : var &apos;autolooptrig&apos; ? var &apos;autolooptrig&apos; ? on blink : off" />
+  <map value="CUE" action="cue_stop" />
+  <map value="SHIFT_CUE" action="set_cue" />
+  <map value="PLAY" action="play_pause" />
+  <map value="LED_PLAY" action="loaded ? play ? on : cue ? off : on blink : off" />
+  <map value="SHIFT_PLAY" action="play_stutter" />
+  <map value="SHIFT" action="set &apos;shift&apos; 1 while_pressed &amp; set &apos;$shift&apos; 1 while_pressed" />
+  <map value="X_PARAM" action="param_multiply 2 &amp; effect slider 1" />
+  <map value="SHIFT_X_PARAM" action="param_multiply 2 &amp; video_fx_slider 1" />
+  <map value="X_PARAM_PUSH" action="effect button 1" />
+  <map value="SHIFT_X_PARAM_PUSH" action="video_fx_button" />
+  <map value="Y_PARAM" action="param_multiply 2 &amp; effect slider 2" />
+  <map value="SHIFT_Y_PARAM" action="param_multiply 2 &amp; video_transition_select" />
+  <map value="Y_PARAM_PUSH" action="effect button 2" />
+  <map value="SHIFT_Y_PARAM_PUSH" action="video_transition" />
+  <map value="SELECT" action="effect select" />
+  <map value="SHIFT_SELECT" action="video_fx_select" />
+  <map value="SELECT_PUSH" action="effect active" />
+  <map value="SHIFT_SELECT_PUSH" action="video_fx" />
+  <map value="EFFECT" action="effect active" />
+  <map value="SHIFT_EFFECT" action="video_fx" />
+  <map value="SCRATCH" action="vinyl_mode" />
+  <map value="SHIFT_SCRATCH" action="vinyl_mode" />
+  <map value="PFL" action="select" />
+  <map value="SHIFT_PFL" action="holding ? toggle &apos;vumeter&apos; &amp; refresh_controller &apos;PCM-1&apos; : display_time &apos;remain,elapsed&apos; &amp; refresh_controller &apos;PCM-1&apos;" />
+  <map value="JOG_SEEK" action="wheel_mode &quot;browser&quot; ? wheel_mode &quot;jog&quot; : wheel_mode &quot;search,jog&quot;" />
+  <map value="SHIFT_JOG_SEEK" action="wheel_mode &quot;browser,jog&quot;" />
+  <map value="JOG" action="jog_wheel" />
+  <map value="SHIFT_JOG" action="jog_wheel" />
+  <map value="SYNC" action="sync" />
+  <map value="SHIFT_SYNC" action="play_sync" />
+  <map value="PITCH_LOCK" action="key_lock" />
+  <map value="SHIFT_PITCH_LOCK" action="pitch_reset" />
+  <map value="LED_PITCH_LOCK" action="pitch_reset ? on blink : key_lock" />
+  <map value="PITCH-" action="pitch_bend -2% 500ms" />
+  <map value="PITCH+" action="pitch_bend +2% 500ms" />
+  <map value="SHIFT_PITCH-" action="key_move -1" />
+  <map value="SHIFT_PITCH+" action="key_move +1" />
+  <map value="PITCH" action="pitch_slider" />
+  <map value="CROSSFADER" action="crossfader_slider" />
+  <map value="LEVEL" action="volume_slider" />
+  <map value="HIGH" action="eq_high" />
+  <map value="MID" action="eq_mid" />
+  <map value="LOW" action="eq_low" />
+  <map value="MASTER" action="master_volume" />
+  <map value="CUE_VOL" action="headphone_volume" />
+  <map value="CUE_MIX" action="headphone_mix" />
+  <map value="TRACK" action="var &apos;$shift&apos; ? param_greater 0 ? browser_scroll +10 : browser_scroll -10 : browser_scroll" />
+  <map value="TRACK_PUSH" action="var &apos;$shift&apos; ? browser_folder : browser_folder ? browser_enter : browser_folder" />
+  <map value="LOAD_TO" action="holding ? action_deck 1 ? browser_window &apos;sidelist&apos; : browser_window &apos;playlist&apos; : var &apos;$shift&apos; ? action_deck 1 ? sidelist_add : playlist_add : browser_enter" />
+  <map value="SHIFT_LOAD_TO" action="holding ? action_deck 1 ? browser_window &apos;sidelist&apos; : browser_window &apos;playlist&apos; : action_deck 1 ? sidelist_add : playlist_add" />
+  <map value="LED_JOG_SEEK" action="wheel_mode &quot;browser&quot; ? on blink : wheel_mode &quot;search&quot; ? on : off" />
+  <map value="LOOP1" action="loop 0.25 ? var_equal &apos;autoloop&apos; 25 ? loop 0.125 &amp; set &apos;autoloop&apos; 125 : set &apos;autoloop&apos; 125 : loop ? set &apos;autoloop&apos; 125 : loop_select 0.125 &amp; set &apos;autoloop&apos; 125 &amp; set &apos;autolooptrig&apos; 1" />
+  <map value="LOOP2" action="loop 0.5 ? var_equal &apos;autoloop&apos; 50 ? loop 0.25 &amp; set &apos;autoloop&apos; 25 : set &apos;autoloop&apos; 25 : loop 0.125 ? var_equal &apos;autoloop&apos; 125 ? loop 0.25 &amp; set &apos;autoloop&apos; 25 : set &apos;autoloop&apos; 25 : loop ? set &apos;autoloop&apos; 25 : loop_select 0.25 &amp; set &apos;autoloop&apos; 25 &amp; set &apos;autolooptrig&apos; 1" />
+  <map value="LOOP3" action="loop 1 ? var_equal &apos;autoloop&apos; 1 ? loop 0.5 &amp; set &apos;autoloop&apos; 50 : set &apos;autoloop&apos; 50 : loop 0.25 ? var_equal &apos;autoloop&apos; 25 ? loop 0.5 &amp; set &apos;autoloop&apos; 50 : set &apos;autoloop&apos; 50 : loop ? set &apos;autoloop&apos; 50 : loop_select 0.5 &amp; set &apos;autoloop&apos; 50 &amp; set &apos;autolooptrig&apos; 1" />
+  <map value="LOOP4" action="loop 2 ? var_equal &apos;autoloop&apos; 2 ? loop 1 &amp; set &apos;autoloop&apos; 1 : set &apos;autoloop&apos; 1 : loop 0.5 ? var_equal &apos;autoloop&apos; 50 ? loop 1 &amp; set &apos;autoloop&apos; 1 : set &apos;autoloop&apos; 1 : loop ? set &apos;autoloop&apos; 1 : loop_select 1 &amp; set &apos;autoloop&apos; 1 &amp; set &apos;autolooptrig&apos; 1" />
+  <map value="LOOP5" action="loop 4 ? var_equal &apos;autoloop&apos; 4 ? loop 2 &amp; set &apos;autoloop&apos; 2 : set &apos;autoloop&apos; 2 : loop 1 ? var_equal &apos;autoloop&apos; 1 ? loop 2 &amp; set &apos;autoloop&apos; 2 : set &apos;autoloop&apos; 2 : loop ? set &apos;autoloop&apos; 2 : loop_select 2 &amp; set &apos;autoloop&apos; 2 &amp; set &apos;autolooptrig&apos; 1" />
+  <map value="LOOP6" action="loop 16 ? var_equal &apos;autoloop&apos; 16 ? loop 4 &amp; set &apos;autoloop&apos; 4 : set &apos;autoloop&apos; 4 : loop 2 ? var_equal &apos;autoloop&apos; 2 ? loop 4 &amp; set &apos;autoloop&apos; 4 : set &apos;autoloop&apos; 4 : loop ? set &apos;autoloop&apos; 4 : loop_select 4 &amp; set &apos;autoloop&apos; 4 &amp; set &apos;autolooptrig&apos; 1" />
+  <map value="LOOP7" action="loop 4 ? var_equal &apos;autoloop&apos; 4 ? loop 16 &amp; set &apos;autoloop&apos; 16 : set &apos;autoloop&apos; 16 : loop ? set &apos;autoloop&apos; 16 : loop_select 16 &amp; set &apos;autoloop&apos; 16 &amp; set &apos;autolooptrig&apos; 1" />
+  <map value="LED_LOOP1" action="loop 0.125 ? on blink : var_equal &apos;autoloop&apos; 125 ? on : off" />
+  <map value="LED_LOOP2" action="loop 0.25 ? on blink : var_equal &apos;autoloop&apos; 25 ? on : off" />
+  <map value="LED_LOOP3" action="loop 0.5 ? on blink : var_equal &apos;autoloop&apos; 50 ? on : off" />
+  <map value="LED_LOOP4" action="loop 1 ? on blink : var_equal &apos;autoloop&apos; 1 ? on : off" />
+  <map value="LED_LOOP5" action="loop 2 ? on blink : var_equal &apos;autoloop&apos; 2 ? on : off" />
+  <map value="LED_LOOP6" action="loop 4 ? on blink : var_equal &apos;autoloop&apos; 4 ? on : off" />
+  <map value="LED_LOOP7" action="loop 16 ? on blink : var_equal &apos;autoloop&apos; 16 ? on : off" />
+  <map value="SHIFT_LOOP1" action="set &apos;autoloop&apos; 125 &amp; loop_select 0.125 &amp; set &apos;autolooptrig&apos; 1" />
+  <map value="SHIFT_LOOP2" action="set &apos;autoloop&apos; 25 &amp; loop_select 0.25 &amp; set &apos;autolooptrig&apos; 1" />
+  <map value="SHIFT_LOOP3" action="set &apos;autoloop&apos; 50 &amp; loop_select 0.5 &amp; set &apos;autolooptrig&apos; 1" />
+  <map value="SHIFT_LOOP4" action="set &apos;autoloop&apos; 1 &amp; loop_select 1 &amp; set &apos;autolooptrig&apos; 1" />
+  <map value="SHIFT_LOOP5" action="set &apos;autoloop&apos; 2 &amp; loop_select 2 &amp; set &apos;autolooptrig&apos; 1" />
+  <map value="SHIFT_LOOP6" action="set &apos;autoloop&apos; 4 &amp; loop_select 4 &amp; set &apos;autolooptrig&apos; 1" />
+  <map value="SHIFT_LOOP7" action="set &apos;autoloop&apos; 16 &amp; loop_select 16 &amp; set &apos;autolooptrig&apos; 1" />
+  <map value="BAR_EFFECT" action="var_equal &apos;vumeter&apos; 1 ? get vu_meter : display_time &apos;remain&apos; ? nothing : play ? songpos_remain 30000ms ? on blink ? off : song_pos : song_pos : song_pos" />
+  <map value="BAR_EFFECT_REVERSE" action="var &apos;vumeter&apos; 1 ? nothing : display_time &apos;elapsed&apos; ? nothing : play ? songpos_remain 30000ms ? on blink ? get constant 1.0 : songpos_remain : songpos_remain : songpos_remain" />
+</mapper>

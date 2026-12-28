@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mapper device="BCD3000" author="Atomix Productions" description="Behringer BCD3000" version="600" date="01/04/2009">
+  <map value="SEARCH_LEFT" action="seek -4" />
+  <map value="SEARCH_RIGHT" action="seek +4" />
+  <map value="BEND_MINUS" action="pitch_bend -1% 500ms" />
+  <map value="BEND_PLUS" action="pitch_bend +1% 500ms" />
+  <map value="LOW_CUT" action="eq_kill_low" />
+  <map value="MID_CUT" action="eq_kill_mid" />
+  <map value="HIGH_CUT" action="eq_kill_high" />
+  <map value="SETCUE" action="cue" />
+  <map value="LOOPIN" action="loop_in" />
+  <map value="LOOPOUT" action="loop_out" />
+  <map value="SYNC" action="sync" />
+  <map value="SCRATCH" action="vinyl_mode" />
+  <map value="CUE" action="cue" />
+  <map value="PLAYPAUSE" action="play_pause" />
+  <map value="KEY" action="key_lock" />
+  <map value="FX" action="effect active" />
+  <map value="FX_C" action="effect &quot;flanger&quot; active on" />
+  <map value="FX_D" action="effect &quot;echo&quot; active on" />
+  <map value="SOURCE" action="toggle &quot;vSOURCE&quot;" />
+  <map value="JOGWHEEL" action="jog_wheel" />
+  <map value="CROSSFADER" action="crossfader" />
+  <map value="PITCH" action="pitch_slider" />
+  <map value="VOLUME" action="volume" />
+  <map value="LOW" action="eq_low" />
+  <map value="MID" action="eq_mid" />
+  <map value="HIGH" action="eq_high" />
+  <map value="GAIN" action="gain" />
+  <map value="PFL_MIX" action="headphone_crossfader" />
+  <map value="LED_LOW_CUT" action="eq_kill_low" />
+  <map value="LED_MID_CUT" action="eq_kill_mid" />
+  <map value="LED_HIGH_CUT" action="eq_kill_high" />
+  <map value="LED_LOOP" action="loop" />
+  <map value="LED_SYNC" action="sync" />
+  <map value="LED_SCRATCH" action="vinyl_mode" />
+  <map value="LED_CUE" action="cue" />
+  <map value="LED_PLAYPAUSE" action="play_pause" />
+  <map value="LED_FX" action="effect active" />
+  <map value="LED_FX_C" action="effect &quot;flanger&quot; active" />
+  <map value="LED_FX_D" action="effect &quot;echo&quot; active" />
+  <map value="LED_SOURCE" action="var &quot;vSOURCE&quot;" />
+  <map value="LED_KEY" action="key_lock" />
+  <map value="LED_SELECT" action="action_deck 1 ? on : action_deck 2 ? on : off" />
+  <map value="SELECT" action="select" />
+</mapper>

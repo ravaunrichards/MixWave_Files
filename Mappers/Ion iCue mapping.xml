@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mapper device="ICUE" description="Ion iCue" author="Atomix Productions" version="600" date="07/02/2009">
+  <map value="PFL" action="select" />
+  <map value="SYNC" action="sync" />
+  <map value="CUE" action="cue_3button" />
+  <map value="PAUSE" action="stop_3button" />
+  <map value="PLAY" action="play_3button" />
+  <map value="SCRATCH" action="vinyl_mode" />
+  <map value="JOG" action="jogwheel" />
+  <map value="GAIN" action="gain" />
+  <map value="HIGH" action="eq_high" />
+  <map value="MID" action="eq_mid" />
+  <map value="LOW" action="eq_low" />
+  <map value="PITCH" action="pitch_slider" />
+  <map value="LEVEL" action="level" />
+  <map value="CROSSFADER" action="crossfader" />
+  <map value="MASTER" action="master_volume" />
+</mapper>

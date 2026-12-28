@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mapper device="S1200" author="Atomix Productions" description="Denon DN-S1200" version="600" date="28/05/2009">
+  <map value="CUE" action="cue_stop" />
+  <map value="PLAY" action="play_pause" />
+  <map value="TAP" action="sync" />
+  <map value="PITCH" action="pitch_slider" />
+  <map value="PITCHBEND-" action="pitch_bend -2% 500ms" />
+  <map value="PITCHBEND+" action="pitch_bend +2% 500ms" />
+  <map value="PITCH_RANGE" action="holding ? key_lock : pitch_range" />
+  <map value="SEARCH-" action="seek -4" />
+  <map value="SEARCH+" action="seek +4" />
+  <map value="TRACK_KNOB" action="browser_scroll" />
+  <map value="TRACK_KNOB_DOWN" action="browser_enter" />
+  <map value="BACK" action="browser_folder" />
+  <map value="FX1" action="menu_button 1 &apos;effect,hotcue,sampler&apos;" />
+  <map value="FX2" action="menu_button 2 &apos;effect,hotcue,sampler&apos;" />
+  <map value="FX3" action="menu_button 3 &apos;effect,hotcue,sampler&apos;" />
+  <map value="JOG" action="scratch_wheel" />
+  <map value="JOG_TOUCH" action="scratch_wheel_touch" />
+  <map value="JOGMODE" action="vinyl_mode ? vinyl_mode 0 &amp; wheel_mode &quot;search&quot; : wheel_mode &quot;jog&quot; ? vinyl_mode 1 :  wheel_mode &quot;jog,search,browser&quot; +1" />
+  <map value="A1" action="loop_in" />
+  <map value="A2" action="loop ? loop_exit : loop_in ? loop_out : loop_in" />
+  <map value="B" action="loop_out" />
+  <map value="RELOOP" action="reloop_exit" />
+  <map value="FLIP" action="wheel_mode &quot;loop_move,loop_out,loop_in,jog&quot;" />
+  <map value="NEXT_FILE" action="holding ? mix_now : automix ? automix_skip : mix_now" />
+  <map value="TIME/TOTAL" action="holding 1000ms ? automix : display_time &apos;total,remain,elapsed&apos; &amp; refresh_controller &apos;S1200&apos;" />
+  <map value="MEMO/PRESET" action="menu" />
+  <map value="CONT/SINGLE" action="relay_play" />
+  <map value="BRAKE" action="effect &quot;brake&quot; active" />
+  <map value="DUMP" action="dump  while_pressed" />
+  <map value="REVERSE" action="reverse" />
+  <map value="CROSSFADER" action="video_crossfader" />
+  <map value="LED_TRACK_KNOB" action="browser_folder" />
+  <map value="LED_A1" action="loop_in ? on : loop" />
+  <map value="LED_A2" action="loop" />
+  <map value="LCD_T." action="display_time &apos;total&apos;" />
+  <map value="LCD_REMAIN" action="display_time &apos;remain&apos;" />
+  <map value="LCD_ELAPSED" action="display_time &apos;elapsed&apos;" />
+  <map value="LCD_CONT" action="automix" />
+  <map value="LCD_SINGLE" action="automix ? off : on" />
+  <map value="LCD_M" action="loaded" />
+  <map value="LCD_S" action="loaded" />
+  <map value="LCD_F" action="loaded" />
+  <map value="LCD_BPM" action="var &quot;displaypitch&quot; ? off : loaded" />
+  <map value="LCD_BPM_DOT" action="var &quot;displaypitch&quot; ? off : loaded" />
+  <map value="LCD_PITCH_DOT" action="var &quot;displaypitch&quot;" />
+  <map value="LCD_MP3" action="on" />
+  <map value="LCD_WAV" action="off" />
+  <map value="LCD_KB" action="off" />
+  <map value="LCD_KEY_ADJ" action="key_lock" />
+  <map value="LCD_MEMO" action="menu" />
+  <map value="LCD_(1" action="deck 1 loop_in ? on : deck 1 loop" />
+  <map value="LCD_A1" action="deck 1 loop_in ? on : deck 1 loop" />
+  <map value="LCD_B1" action="deck 1 loop" />
+  <map value="LCD_)1" action="deck 1 loop" />
+  <map value="LCD_(2" action="deck 2 loop_in ? on : deck 2 loop" />
+  <map value="LCD_A2" action="deck 2 loop_in ? on : deck 2 loop" />
+  <map value="LCD_B2" action="deck 2 loop" />
+  <map value="LCD_)2" action="deck 2 loop" />
+  <map value="LCD_SCRATCH_OUT" action="vinyl_mode" />
+  <map value="LCD_SCRATCH_IN" action="on" />
+  <map value="LCD_SCRATCH_DOT" action="scratch_wheel_touch" />
+  <map value="DIGIT_TRACK" action="loaded ? get deck : off" />
+  <map value="DIGIT_MINUTES" action="get time_min" />
+  <map value="DIGIT_SECONDS" action="get time_sec" />
+  <map value="DIGIT_FRAMES" action="get time_ms" />
+  <map value="DIGIT_BPM" action="var &quot;displaypitch&quot; ? nothing : get bpm" />
+  <map value="DIGIT_PITCH" action="var &quot;displaypitch&quot; ? get pitch : nothing" />
+  <map value="POS_SCRATCH" action="jogwheel" />
+  <map value="TEXT1" action="get text 1" />
+  <map value="TEXT2" action="get text 2" />
+  <map value="TITLE" action="toggle &quot;displaypitch&quot; &amp; refresh_controller &quot;S1200&quot;" />
+  <map value="EJECT" action="holding 1000ms ? play ? nothing : unload : action_deck 1 ? deck 2 select  &amp; refresh_controller &apos;S1200&apos; &amp; show_text &quot;Selected:|Deck 2&quot; 1000ms : deck 1 select  &amp; refresh_controller &apos;S1200&apos; &amp; show_text &quot;Selected:|Deck 1&quot; 1000ms" />
+  <map value="LED_EJECT" action="wheel_mode &quot;browser&quot; ? on blink : loaded" />
+  <map value="LED_A1_DIMMER" action="action_deck 1 ? on : off" />
+  <map value="LED_A2_DIMMER" action="action_deck 1 ? off : on" />
+  <map value="POS_TRACK" action="display_time &apos;remain&apos; ? nothing : play ? songpos_remain 30000ms ? on blink ? off : song_pos : song_pos : song_pos" />
+  <map value="POS_TRACK_REVERSE" action="display_time &apos;elapsed&apos; ? nothing : play ? songpos_remain 30000ms ? on blink ? get constant 1.0 : songpos_remain : songpos_remain : songpos_remain" />
+  <map value="LED_JOGMODE" action="wheel_mode &quot;jog&quot; ? vinyl_mode ? on : off : wheel_mode &quot;search&quot; ? on blink : wheel_mode &quot;browser&quot; ? on blink : on" />
+  <map value="LED_PLAY" action="loaded ? play ? on : cue ? off : on blink : off" />
+</mapper>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mapper device="XPONENT" author="Atomix Productions" description="M-Audio XPonent" version="600" date="26/03/2009">
+  <map value="PLAY" action="play_pause" />
+  <map value="LED_PLAY" action="play ? on : on blink" />
+  <map value="TRACK-" action="seek -4" />
+  <map value="LOOP1" action="loop 1" />
+  <map value="LOOP2" action="loop 2" />
+  <map value="LOOP8" action="loop 8" />
+  <map value="LOOP4" action="loop 4" />
+  <map value="RELOOP" action="reloop" />
+  <map value="LOOPIN" action="loop_in" />
+  <map value="LOOPOUT" action="loop_out" />
+  <map value="TRACK+" action="seek +4" />
+  <map value="CUE" action="cue_stop" />
+  <map value="LOOP+" action="loop_length 200%" />
+  <map value="LOOP-" action="loop_length 50%" />
+  <map value="PITCH" action="pitch_slider" />
+  <map value="LOOPSHIFT+" action="loop_move +50%" />
+  <map value="LOOPSHIFT-" action="loop_move -50%" />
+  <map value="PITCH" action="pitch_slider" />
+  <map value="FINGER" action="vinyl_mode" />
+  <map value="PITCHBEND-" action="pitch_bend -2% 500ms" />
+  <map value="PITCHBEND+" action="pitch_bend +2% 500ms" />
+  <map value="VOLUME" action="volume" />
+  <map value="CROSSFADER" action="crossfader" />
+  <map value="LOW" action="eq_low" />
+  <map value="MID" action="eq_mid" />
+  <map value="HIGH" action="eq_high" />
+  <map value="GAIN" action="gain" />
+  <map value="FX1" action="sampler play_stop" />
+  <map value="FX1_KNOB" action="sampler volume" />
+  <map value="SYNC" action="sync" />
+  <map value="KILL_LOW" action="eq_kill_low" />
+  <map value="KILL_MID" action="eq_kill_mid" />
+  <map value="KILL_HIGH" action="eq_kill_high" />
+  <map value="GAIN_MATCH" action="match_gain" />
+  <map value="FX2" action="effect active" />
+  <map value="FX3_KNOB" action="effect slider 1" />
+  <map value="FX4_KNOB" action="effect slider 2" />
+  <map value="PFL_MIX" action="headphone_mix" />
+  <map value="DASH" action="unload" />
+  <map value="HEADPHONE" action="select" />
+  <map value="LOOPLOCK" action="smart_loop" />
+  <map value="SHIFT" action="browser_enter" />
+  <map value="MOUSE_RIGHT" action="browser_scroll +1" />
+  <map value="JOG" action="play ? param_multiply  10%  &amp; scratch_wheel  :  param_multiply  40%  &amp; scratch_wheel" />
+  <map value="MOUSE_RIGHT" action="browser_scroll +1" />
+  <map value="MOUSE_LEFT" action="browser_scroll -1" />
+  <map value="TOUCHPAD" action="browser_folder" />
+  <map value="VUEMETER" action="get level" />
+  <map value="X" action="cycle browse 2" />
+  <map value="LED_SHIFT" action="browser_folder ? on : on blink" />
+  <map value="LED_X" action="get var browse" />
+  <map value="JOG_TOUCH" action="var_equal browse 0 ? wheel_mode &quot;jog&quot;  &amp;  scratch_wheel_touch : var_equal browse 1 ? wheel_mode &quot;browser&quot;" />
+  <map value="PROGRESS" action="song_pos" />
+  <map value="BOOST" action="action_deck 1 ? crossfader 0% temporary : crossfader 100% temporary " />
+  <map value="CUE1" action="param_multiply" />
+</mapper>

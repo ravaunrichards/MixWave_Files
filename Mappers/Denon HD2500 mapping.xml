@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mapper device="HD2500" description="Denon DN-HD2500" author="Atomix Productions" version="600">
+	<map value="SOURCE" action="select" />
+  <map value="PLAY" action="play_pause" />
+  <map value="CUE" action="cue_stop" />
+  <map value="PITCH" action="pitch_slider" />
+  <map value="BRAKE" action="effect &quot;brake&quot; active" />
+  <map value="DUMP" action="dump" />
+  <map value="REVERSE" action="reverse" />
+  <map value="FX1" action="menu_button 1 'effect,hotcue,sampler'" />
+  <map value="FX2" action="menu_button 2 'effect,hotcue,sampler'" />
+  <map value="FX3" action="menu_button 3 'effect,hotcue,sampler'" />
+  <map value="PITCHBEND-" action="pitch_bend -2% 500ms" />
+  <map value="PITCHBEND+" action="pitch_bend +2% 500ms" />
+  <map value="PITCH_RANGE" action="pitch_range" />
+  <map value="KEY" action="key_lock" />
+  <map value="SEARCH-" action="seek -4" />
+  <map value="SEARCH+" action="seek +4" />
+  <map value="BACK" action="browser_folder" />
+  <map value="TRACK_KNOB" action="browser_scroll" />
+  <map value="TRACK_KNOB_DOWN" action="browser_enter" />
+  <map value="PLAYLIST" action="browser_window &quot;playlist&quot;" />
+  <map value="TAP" action="sync" />
+  <map value="TIME/TOTAL" action="display_time 'elapsed,remain'" />
+  <map value="MEMO/PRESET" action="menu" />
+  <map value="NEXT_FILE" action="automix" />
+  <map value="TITLE" action="auto_crossfade" />
+  <map value="CONT/SINGLE" action="relay_play" />
+  <map value="A1" action="loop_in" />
+  <map value="A2" action="loop_in" />
+  <map value="B" action="loop_out" />
+  <map value="RELOOP" action="reloop_exit" />
+  <map value="A/B_TRIM" action="wheel_mode &quot;loop_out,loop_in,jog&quot;" />
+  <map value="FLIP" action="wheel_mode &quot;loop_move&quot;" />
+  <map value="JOGMODE" action="vinyl_mode" />
+  <map value="CROSSFADER" action="crossfader" />
+  <map value="LED_JOGMODE_ORANGE" action="select 1 ? vinyl_mode : off" />
+  <map value="LED_JOGMODE_GREEN" action="select 2 ? vinyl_mode : off" />
+  <map value="LED_TRACK_KNOB" action="browser_folder" />
+  <map value="LED_DSYNC" action="false" />
+  <map value="LED_MIDI" action="true" />
+  <map value="LED_DEVICE" action="false" />
+  <map value="LED_LEFT_LCD" action="deck 1 select" />
+  <map value="LED_RIGHT_LCD" action="deck 2 select" />
+  <map value="LCD_T." action="off" />
+  <map value="LCD_REMAIN" action="display_time &quot;remain&quot;" />
+  <map value="LCD_ELAPSED" action="display_time &quot;elapsed&quot;" />
+  <map value="LCD_CONT" action="off" />
+  <map value="LCD_SINGLE" action="off" />
+  <map value="LCD_M" action="loaded" />
+  <map value="LCD_S" action="loaded" />
+  <map value="LCD_F" action="off" />
+  <map value="LCD_MP3" action="on" />
+  <map value="LCD_WAV" action="off" />
+  <map value="LCD_KEY_ADJ" action="key_lock" />
+  <map value="LCD_MEMO" action="menu" />
+  <map value="LCD_(A1" action="loop_in" />
+  <map value="LCD_(A2" action="loop" />
+  <map value="LCD_B1)" action="off" />
+  <map value="LCD_B2)" action="loop" />
+  <map value="LCD_A1" action="loop_in" />
+  <map value="LCD_A2" action="loop" />
+  <map value="LCD_B1" action="off" />
+  <map value="LCD_B2" action="loop" />
+  <map value="DIGIT_MINUTES" action="get time_min" />
+  <map value="DIGIT_SECONDS" action="get time_sec" />
+  <map value="DIGIT_FRAMES" action="get time_ms" />
+  <map value="DIGIT_PITCH" action="get pitch" />
+  <map value="DIGIT_BPM" action="get bpm" />
+  <map value="POS_TRACK" action="display_time &quot;elapsed&quot; ? song_pos : off" />
+  <map value="POS_TRACK_REVERSE" action="display_time &quot;remain&quot; ? song_pos : off" />
+  <map value="POS_SCRATCH" action="jogwheel" />
+  <map value="TEXT1" action="get text 1" />
+  <map value="TEXT2" action="get text 2" />
+</mapper>

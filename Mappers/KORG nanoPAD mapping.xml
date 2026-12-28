@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mapper device="KORG nanoPAD" author="Atomix Productions" version="600" date="27/03/2009">
+  <map value="SC1 CROSSFADER" action="video_crossfader" />
+  <map value="SCENE 1 B1" action="video_crossfader_auto" />
+  <map value="SCENE 1 B2" action="crossfader_curve &quot;disabled&quot;" />
+  <map value="SCENE 1 B3" action="deck 1 key_lock" />
+  <map value="SCENE 1 B4" action="deck 2 key_lock" />
+  <map value="SCENE 1 B5" action="deck 1 timecode_active" />
+  <map value="SCENE 1 B6" action="deck 2 timecode_active" />
+  <map value="SCENE 1 B7" action="video_fx" />
+  <map value="SCENE 1 B8" action="video_crossfader_link" />
+  <map value="SCENE 1 B9" action="deck 1 unload" />
+  <map value="SCENE 1 B10" action="deck 2 unload" />
+  <map value="SCENE 1 B11" action="deck 1 clone_deck_nopitch" />
+  <map value="SCENE 1 B12" action="deck 2 clone_deck_nopitch" />
+  <map value="SCENE 2 B1" action="smart_play &amp; smart_loop" />
+  <map value="SCENE 2 B7" action="pitch_range &quot;8,10,12,20&quot; +1" />
+  <map value="SCENE 2 B2" action="deck 1 beat_tap" />
+  <map value="SCENE 2 B3" action="deck 2 beat_tap" />
+  <map value="SCENE 2 B4" action="smart_loop" />
+</mapper>

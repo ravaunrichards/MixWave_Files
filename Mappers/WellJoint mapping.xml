@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mapper device="WELLJOINT" author="Atomix Productions" description="Welljoint Controller" version="600" date="02/04/2009">
+  <map value="CUE" action="cue_button" />
+  <map value="PAUSE" action="stop_button" />
+  <map value="PLAY" action="play_button" />
+  <map value="PITCHBEND+" action="pitch_bend +2% 500ms" />
+  <map value="PITCHBEND-" action="pitch_bend -2% 500ms" />
+  <map value="HOTCUE1" action="hot_cue 1" />
+  <map value="HOTCUE2" action="hot_cue 2" />
+  <map value="HOTCUE3" action="hot_cue 3" />
+  <map value="BPM" action="beat_tap" />
+  <map value="FXS" action="effect select +1" />
+  <map value="PITCHRESET" action="pitch_range &quot;6,12,25,100&quot;" />
+  <map value="KEY" action="key_lock" />
+  <map value="BPM" action="sync" />
+  <map value="LOOP-" action="loop_half" />
+  <map value="LOOPA" action="loop_in" />
+  <map value="LOOPB" action="loop_out" />
+  <map value="LOOP+" action="loop_double" />
+  <map value="SYNC" action="sync" />
+  <map value="FX" action="effect active" />
+  <map value="LOAD" action="load" />
+  <map value="FOLDER" action="browser_folder" />
+  <map value="ENTER" action="browser_enter" />
+  <map value="TRACK" action="browser_scroll" />
+  <map value="CROSSFADER" action="crossfader" />
+  <map value="CROSSFADER_CURVE" action="crossfader_curve" />
+  <map value="VOLUME" action="level" />
+  <map value="PITCH" action="pitch_slider" />
+  <map value="FX1" action="effect slider 1" />
+  <map value="FX2" action="effect slider 2" />
+  <map value="GAIN" action="gain" />
+  <map value="HIGH" action="eq_high" />
+  <map value="MID" action="eq_mid" />
+  <map value="LOW" action="eq_low" />
+  <map value="MASTER_VOLUME" action="master_volume" />
+  <map value="JOG" action="scratch_wheel" />
+  <map value="JOG_TOUCH" action="scratch_wheel_touch" />
+  <map value="SAMPLER_VOL" action="sampler volume" />
+  <map value="SAMPLER_PLAY" action="sampler play_stutter" />
+  <map value="SAMPLER_SELECT" action="sampler select" />
+  <map value="SAMPLER_PUSH" action="sampler play_stop" />
+  <map value="LED_FXS" action="effect active" />
+  <map value="LED_1" action="sampler select 1 ? on : sampler 1 play ? on blink" />
+  <map value="LED_2" action="sampler select 2 ? on : sampler 2 play ? on blink" />
+  <map value="LED_3" action="sampler select 3 ? on : sampler 3 play ? on blink" />
+  <map value="LED_4" action="sampler select 4 ? on : sampler 4 play ? on blink" />
+  <map value="LED_5" action="sampler select 5 ? on : sampler 5 play ? on blink" />
+  <map value="LED_6" action="sampler select 6 ? on : sampler 6 play ? on blink" />
+  <map value="LED_7" action="sampler select 7 ? on : sampler 7 play ? on blink" />
+  <map value="LED_8" action="sampler select 8 ? on : sampler 8 play ? on blink" />
+  <map value="LED_9" action="sampler select 9 ? on : sampler 9 play ? on blink" />
+  <map value="LED_10" action="sampler select 10 ? on : sampler 10 play ? on blink" />
+  <map value="LED_11" action="sampler select 11 ? on : sampler 11 play ? on blink" />
+  <map value="LED_12" action="sampler select 12 ? on : sampler 12 play ? on blink" />
+  <map value="LED_VOLUME" action="get level" />
+  <map value="LED_PLAY" action="play blink" />
+  <map value="LED_LOOPA" action="loop_out ? on blink : loop_in" />
+  <map value="LED_LOOPB" action="loop_out blink" />
+  <map value="LED_LOAD" action="play ? on blink : browser_window &quot;songs&quot; ? on : off" />
+  <map value="LED_PITCHRESET" action="pitch_range 6% ? off : pitch_range 12% ? on blink : pitch_range 25% ? on blinkfast : on" />
+  <map value="LED_PAUSE" action="pause blink" />
+  <map value="SCRATCH" action="vinyl_mode &amp; wheel_mode &quot;jog&quot;" />
+  <map value="SEARCH" action="wheel_mode 'search,loop_move,loop_out,jog'" />
+  <map value="LED_SCRATCH" action="vinyl_mode ? wheel_mode 'jog' ? on" />
+  <map value="LED_SEARCH" action="wheel_mode 'search' ? on : wheel_mode 'loop_move' ? on blink : wheel_mode 'loop_out' ? on blinkfast" />
+</mapper>
+

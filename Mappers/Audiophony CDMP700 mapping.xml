@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mapper device="CDMP700" description="Audiophony PLAY" author="Atomix Productions" version="600" date="16/02/2009">
+  <map value="JOG" action="scratch_wheel" />
+  <map value="PLAY" action="play_pause" />
+  <map value="CUE" action="cue_stop" />
+  <map value="PITCH" action="pitch_slider" />
+  <map value="JOG_TOUCH" action="scratch_wheel_touch" />
+  <map value="SCRATCH" action="vinyl_mode" />
+  <map value="REV" action="reverse" />
+  <map value="DUMP" action="dump" />
+  <map value="PITCHBEND-" action="pitch_bend -2% 500ms" />
+  <map value="PITCHBEND+" action="pitch_bend +2% 500ms" />
+  <map value="RANGE" action="pitch_range" />
+  <map value="ONOFF" action="pitch_reset" />
+  <map value="KEY" action="key_lock" />
+  <map value="FAST-" action="seek -4" />
+  <map value="FAST+" action="seek +4" />
+  <map value="RELAY" action="relay_play" />
+  <map value="LOOPA" action="loop_in" />
+  <map value="LOOPB" action="loop_out" />
+  <map value="RELOOP" action="reloop" />
+  <map value="TRACK" action="browser_scroll" />
+  <map value="TRACK_ENTER" action="browser_enter" />
+  <map value="BACK" action="browser_folder" />
+  <map value="EDIT" action="deck active select" />
+  <map value="NEXTTRACK" action="automix" />
+  <map value="BOP" action="sync" />
+  <map value="TAP" action="sync" />
+  <map value="MEMO" action="menu" />
+  <map value="TIME" action="display_time 'elapsed,remain'" />
+  <map value="CUE1" action="menu_button 1 'hotcue,sampler,effect'" />
+  <map value="CUE2" action="menu_button 2 'hotcue,sampler,effect'" />
+  <map value="CUE3" action="menu_button 3 'hotcue,sampler,effect'" />
+  <map value="TIME" action="display_time 'elapsed,remain'" />
+  <map value="START" action="effect slider 1" />
+  <map value="BRAKE" action="effect slider 2" />
+  <map value="LED_JOG2" action="off" />
+  <map value="LED_JOG3" action="off" />
+  <map value="LED_JOG4" action="off" />
+  <map value="LED_EDIT" action="deck 2 select" />
+  <map value="TEXT1" action="get text 1" />
+  <map value="TEXT2" action="get text 2" />
+  <map value="DIGIT_KEY" action="get pitch" />
+  <map value="DIGIT_MINUTES" action="get time_min" />
+  <map value="DIGIT_SECONDS" action="get time_sec" />
+  <map value="DIGIT_FRAMES" action="get time_ms" />
+  <map value="DIGIT_BPM" action="get bpm" />
+  <map value="DIGIT_START" action="off" />
+  <map value="DIGIT_BRAKE" action="off" />
+  <map value="DIGIT_TOTALTRACK" action="off" />
+  <map value="DIGIT_NOWTRACK" action="off" />
+  <map value="PROGRESSBAR" action="song_pos" />
+  <map value="LCD_PC" action="true" />
+  <map value="LCD_TOTALREMAIN" action="off" />
+  <map value="LCD_REMAIN" action="display_time &apos;remain&apos;" />
+  <map value="LCD_ELAPSED" action="display_time &apos;elapsed&apos;" />
+  <map value="LCD_CONTINUE" action="off" />
+  <map value="LCD_SINGLE" action="off" />
+  <map value="LCD_SINGLEREPLAY" action="off" />
+  <map value="LCD_MT" action="key_lock" />
+  <map value="LCD_PLAY" action="play" />
+  <map value="LCD_PAUSE" action="play ? false : true" />
+  <map value="LCD_LOOP" action="loop" />
+  <map value="LCD_CUE" action="cue" />
+  <map value="LCD_SEARCH" action="off" />
+  <map value="LCD_SEARCH-" action="off" />
+  <map value="LCD_SEARCH+" action="off" />
+  <map value="MENU" action="reinit_controller 'CDMP700' 200" />
+</mapper>
