@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VirtualDJ_Database Version="600">
+ <FilterFolder Name="Most Played" Order="1" Filter="top 50 nbplay" />
+ <FilterFolder Name="Recently Added" Order="2" Filter="top 50 firstseen" />
+ <FilterFolder Name="Compatible Songs" Order="3" Filter="bpmdiff&lt;=4 and keydiff=0" />
+ <FavoriteFolder Name="Videos" Order="4" FolderPath="C:\Users\THeLE GR\Videos" />
+ <FavoriteFolder Name="Musics" Order="5" FolderPath="C:\Users\THeLE GR\Music" />
+ <Song FilePath="C:\Users\THeLE GR\Desktop\My Music\LMFAO - YES.mp3" FileSize="3795069">
+  <Display Color="11598295" Cover="2" Tag="1" />
+  <Infos FirstSeen="912121005" />
+ </Song>                                                                                                                                                                                            
+ <Song FilePath="C:\Users\THeLE GR\Desktop\My Music\LMFAO - La La La.mp3" FileSize="5948082">
+  <Display Color="10327924" Cover="2" Tag="1" />
+  <Infos FirstSeen="912121005" />
+ </Song>                                                                                                                                                                                                                                                                                                                    
+ <Song FilePath="C:\Users\THeLE GR\Desktop\My Music\Lady GaGa - Love Game (HQ).mp3" FileSize="4351478">
+  <Display Color="16546295" Cover="2210" Tag="1" />
+  <Infos FirstSeen="912121005" />
+ </Song>                                                                                                                                                                                                                                                                                             
+ <Song FilePath="C:\Users\THeLE GR\Desktop\My Music\Benny Benassi - I love my Sex.mp3" FileSize="4153992">
+  <Display Color="12162515" Cover="2210" Tag="1" />
+  <Infos FirstSeen="912121005" />
+ </Song>                                                                                                                                                                                                            
+ <Song FilePath="C:\Users\THeLE GR\Desktop\My Music\Pitbull ft_Akon - Shut It Down.mp3" FileSize="4507690">
+  <Display Color="16611005" Cover="2" Tag="1" />
+  <Infos FirstSeen="912121005" />
+ </Song>                                                                                                                                                                                                                    
+ <Song FilePath="C:\Users\THeLE GR\Desktop\My Music\Lady Gaga - Bad Romance.mp3" FileSize="6136163">
+  <Display Color="4418868" Cover="2210" Tag="1" />
+  <Infos FirstSeen="912121005" />
+ </Song>              
+ <Song FilePath="C:\Users\THeLE GR\Desktop\My Music\Tic Tock-Kesha Official music video.mp3" FileSize="4308637">
+  <Display Color="4011319" Cover="2" Tag="1" />
+  <Infos FirstSeen="912121005" />
+ </Song>                                                                                                                                                                                                                                                                                                                                                                                                                                       
+ <Song FilePath="C:\Users\THeLE GR\Desktop\My Music\David Guetta Feat_ Kid Cudi - Memories  FULL.mp3" FileSize="4297665">
+  <Display Color="6025664" Cover="2210" Tag="1" />
+  <Infos FirstSeen="912121005" />
+ </Song>
+ <Song FilePath="C:\Users\THeLE GR\Desktop\My Music\Whatcha Say - Jason DeRulo (With Lyrics) (HQ).mp3" FileSize="4418874">
+  <Display Color="6390204" Cover="2" Tag="1" />
+  <Infos FirstSeen="912121005" />
+ </Song>
+ <Song FilePath="C:\Users\THeLE GR\Desktop\My Music\Put Your Hands Up For Detroit - Fedde Le Grand.mp3" FileSize="3271053">
+  <Display Color="8412550" Cover="2" Tag="1" />
+  <Infos FirstSeen="912121005" />
+ </Song>
+ <Song FilePath="C:\Users\THeLE GR\Desktop\My Music\Deadmau5 ft_ kaskade - I remember (dub)  Kaskade _ Deadmau5.mp3" FileSize="6963200">
+  <Display Color="9347430" Cover="2210" Tag="1" />
+  <Infos FirstSeen="912121005" />
+ </Song>
+ <Song FilePath="C:\Users\THeLE GR\Desktop\My Music\Guru Josh Project - Infinity 2008 (Official Video - Klaas Vocal Edit).mp3" FileSize="3843135">
+  <Display Color="7093782" Cover="2210" Tag="1" />
+  <Infos FirstSeen="912121005" />
+ </Song>
+ <Song FilePath="C:\Users\THeLE GR\Desktop\My Music\Far East Movement - Girls On The Dance Floor (Remix ) feat_ G_O_ (The King Of Hollywood).mp3" FileSize="3590269">
+  <Display Color="3987424" Cover="2210" Tag="1" />
+  <Infos FirstSeen="912121005" />
+ </Song>
+ <Song FilePath="C:\Users\THeLE GR\Desktop\My Music\Shooting Star Remix Lyrics --- Young Boss Ft_ LMFAO Pitbull and Kevin Rudolf__ (HD)_HD.mp3" FileSize="4537469">
+  <Display Color="4138788" Cover="2" Tag="1" />
+  <Infos FirstSeen="912121005" />
+ </Song>
+ <Song FilePath="C:\Users\THeLE GR\Desktop\My Music\Kids -  MGMT HQ.mp3" FileSize="6054661">
+  <Display Color="3933082" Cover="2210" Tag="1" />
+  <Infos FirstSeen="912121005" />
+ </Song>
+ <Song FilePath="C:\Users\THeLE GR\Desktop\My Music\Kevin Rudolf - Let It Rock.mp3" FileSize="4776229">
+  <Display Color="16031841" Cover="2210" Tag="1" />
+  <Infos FirstSeen="912121005" />
+ </Song>
+ <Song FilePath="C:\Users\THeLE GR\Desktop\My Music\Black Eyed Peas - Meet Me Halfway_HD.mp3" FileSize="5633045">
+  <Display Color="16404619" Cover="2210" Tag="1" />
+  <Infos SongLength="12420864" FirstSeen="912121005" Bitrate="160" />
+  <FAME Key="Gm" />
+ </Song>                                                              
+ <Song FilePath="C:\Users\THeLE GR\Desktop\My Music\IYAZ - Replay [LYRICS][DOWNLOAD LINK].mp3" FileSize="3664457">
+  <Display Color="9713015" Cover="2210" Tag="1" />
+  <Infos FirstSeen="912121005" />
+ </Song>
+ <Song FilePath="C:\Users\THeLE GR\Desktop\My Music\David Guetta feat  Akon - Sexy Bitch.mp3" FileSize="4232359">
+  <Display Color="9570043" Cover="2210" Tag="1" />
+  <Infos SongLength="9332352" FirstSeen="912121005" FirstPlay="912121005" LastPlay="912121005" PlayCount="1" Bitrate="160" />
+  <BPM Bpm="20353" Phase="5821" />
+  <FAME IsScanned="510" Volume="9641" Key="Bm" />
+  <Automix MixType="3" TempoStart="209314" TempoEnd="8615419" CutStart="209440" CutEnd="9287040" FadeStart="86016" FadeEnd="9318400" RealStart="12288" RealEnd="9326592" />
+ </Song>
+ <Song FilePath="C:\Users\THeLE GR\Desktop\My Music\LMFAO - I_m In Miami Bitch (Official HQ).mp3" FileSize="5427200">
+  <Display Color="5097737" Cover="2210" Tag="1" />
+  <Infos FirstSeen="912121005" />
+ </Song>
+ <Song FilePath="C:\Users\THeLE GR\Desktop\My Music\East Clubbers - Sextasy.mp3" FileSize="4604343">
+  <Display Color="13332532" Cover="2210" Tag="1" />
+  <Infos SongLength="10152576" FirstSeen="912121005" FirstPlay="912121108" LastPlay="912121108" PlayCount="1" Bitrate="160" />
+  <BPM Bpm="19600" Phase="346" />
+  <FAME IsScanned="510" Volume="5578" Key="Am" />
+  <Automix MixType="3" TempoStart="1313542" TempoEnd="8761569" CutStart="999904" CutEnd="9917888" FadeStart="8192" FadeEnd="10055680" RealStart="0" RealEnd="10129408" />
+ </Song>
+ <Song FilePath="C:\Users\THeLE GR\Desktop\My Music\Benny Benassi - Satisfaction.mp3" FileSize="5694171">
+  <Display Color="9832188" Cover="2210" Tag="1" />
+  <Infos SongLength="12555648" FirstSeen="912121005" Bitrate="160" />
+  <BPM Bpm="20353" Phase="16819" />
+  <FAME IsScanned="510" Volume="9424" Key="D#m" />
+  <Automix MixType="1" CutStart="37152" CutEnd="12147520" FadeStart="36864" FadeEnd="12550144" RealStart="32768" RealEnd="12550144" />
+  <Cue Num="0" Name="Cue 1" Pos="0" />
+ </Song>
+</VirtualDJ_Database>
