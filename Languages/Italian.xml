@@ -1,0 +1,974 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<language lang="Italiano" author="Atomix Productions" credit="moramax" version="6.0">
+
+  <Errors>
+    <Explorer>Errore in Windows Explorer</Explorer>
+    <Desktop>Impossibile trovare il desktop</Desktop>
+    <GDI>Inizializzazione del driver video fallita.</GDI>
+    <Sound>Errore nel driver sonoro</Sound>
+    <DirectSound>Errore nel driver sonoro DirectX</DirectSound>
+    <DirectSoundUsed>La scheda audio è già in uso da un'altra applicazione</DirectSoundUsed>
+    <DirectSoundMemory>Errore nel driver audio: memoria esaurita</DirectSoundMemory>
+    <CoreAudio>Errore nel core del driver sonoro</CoreAudio>
+    <FixDB>Il database nel drive %c: è corrotto.\nSeleziona Config/Browser e cliccare su "Fix %c: database".</FixDB>
+    <Skin>Skin non valida (errore linea %i)</Skin>
+    <WDMError>Inizializzazione del drive WDM fallita. Controlla di avere un driver WDM installato, con la funzionalità quad-output\n (Windows 95 e Windows 98 Prima edizione non supportano i driver WDM)</WDMError>
+    <QueryClose>VirtualDJ ha in riproduzione un brano!\nSei sicuro di volerlo chiudere?</QueryClose>
+    <Security>Stai suonando un brano da questo deck.\nSei sicuro di volerlo fermare?</Security>
+    <DemoLimit2>Questa è solo una versione di valutazione di VirtualDJ.\nVisita il nostro sito http://www.virtualdj.com/ per ordinare la versione completa</DemoLimit2>
+    <SerialError>Errore di protezione %i. cortesemente contatta http://www.virtualdj.com/contact/</SerialError>
+    <InvalidSerial>Il numero seriale non è valido</InvalidSerial>
+    <BadCDRip>Il CD non è leggibile.\nProva a pulirlo.</BadCDRip>
+    <Controler>Non trovo il controller.\nControlla che sia connesso e lancia nuovamente VirtualDJ.</Controler>
+    <Video>Impossibile inizializzare il driver video!</Video>
+    <VideoError>Errore nel driver  video</VideoError>
+    <AsioError>Errore nel driver ASIO</AsioError>
+    <AsioChanError>Errore nel driver audio: Non sono presenti abbastanza canali audio</AsioChanError>
+    <TimecodeSignalError>Il segnale timecode non è presente.\nCortesemente riprodurre il vinile timecoded dal piatto e provare ancora.\nSe continua a non funzionare, controllare i cavi di connessione audio, e il volume degli ingressi della tua scheda audio.</TimecodeSignalError>
+    <Direct3DError>Versione invalida dei driver DirectX.\nCortesemente installare i DirectX v9.0c o superiori.\nE'possibile scaricarlo gratuitamente dal sito Microsoft website:\nhttp://www.microsoft.com/directx</Direct3DError>
+    <DJCDemoLimit>Il supporto per i timecode è una funzione disponibile solo per la versione 'Professionale'.\nLa versione 'DJConsole Edition' permette di testare i timecode con la DJConsole per un tempo massimo 5 minuti.\n\nSe sei interessato ad aggiornare il software alla Pro version, cortesemente visitare il notro website:\nhttp://www.virtualdj.com/</DJCDemoLimit>
+    <VideoLimit>Il video a Schermo-intero è solo disponibile nella versione professionale di VirtualDJ.\n\nSe sei interessato ad aggiornare il software alla versione pro, cortesemente visitare il nostro website:\nhttp://www.virtualdj.com/</VideoLimit>
+    <NapsterLoginError>Incorretta Login/Password</NapsterLoginError>
+    <DRMRecord>Uno dei file che stai attualmente riproducendo è protetto con il DRM protection.\nDi conseguenza, è impossibile registrarlo o masterizzarlo.</DRMRecord>
+    <SkinSize>Attenzione!\nLa skin che stai cercando di usare ha una risoluzione più alta del tuo schermo</SkinSize>
+    <ShortcutExists>Questo collegamento è già stato assegnato.\n\nCliccare su Si per aggiungere il  nuovo shortcuts.\nCliccare su No per conservare il precedente shortcuts.</ShortcutExists>
+    <DBFull>Il disco drive %c: è pieno.</DBFull>
+    <ThreadBlocked>Attenzione!\nIl sistema si è bloccato (%s).\nVirtualDJ si è ripristinato, ora è possibile lavorare nuovamente.\nComunque consigliamo di riavviare il software.</ThreadBlocked>
+ 	<NetSearchLimit>NetSearch è un funzione disponibile agli utenti di VirtualDJ\n Per ulteriori informizioni visitare http://www.virtualdj.com/.</NetSearchLimit>
+	<NetSearchNeedLogin>E' necessario loggarsi nel proprio account creato su VirtualDJ.com per usare questa funzione.\nEntrare in Config/Network e quindi digitare provide la login e password.</NetSearchNeedLogin>
+	<NetSearchCacheError>Questo file cache è scaduto. Connettersi ad Internet per ri-validarlo.</NetSearchCacheError>
+	<NetSearchBadDate>La data del computer non è corretta. Regolare l' orologio di sistema prima di usare la funzione NetSearch</NetSearchBadDate>
+	<NoInternet>La connessione Internet non è disponibile. Connettersi ad Internet per usare questa funzione.</NoInternet>
+ </Errors>
+
+  <Others>
+    <Search>Cerca: </Search>
+    <Empty>(Vuoto)</Empty>
+    <LameHelp>Seleziona un plugin per registrare in mp3.\n\nSe hai bisogno di aiuto per questa funzione visita il nostro sito.</LameHelp>
+    <VScratchHelp>Benvenuto in Virtual-Scratch.\nHai bisogno di una webcam o una videocamera per utilizzare questa funzione.\nDopo aver connesso la webcam, passa la tua mano sulla linea rossa per lo scratch.</VScratchHelp>
+    <VControlHelp>Benvenuto in Vinyl-Control.\nHai bisogno di una webcam o una videocamera per utilizzare questa funzione.\nSistema la webcam in modo che venga visualizzato il centro del vinile, avvia il giradischi a 45RPM e premi CALIBRA.\nUsa poi il vinile come al solito, e VirtualDJ si comporterà di conseguenza.</VControlHelp>  
+    <SoundCard>Schede Audio</SoundCard>
+    <DragToStart>Trascina un brano su questo deck per caricarlo</DragToStart>
+    <FadeEntryPoint>Punto di ingresso "Fade"</FadeEntryPoint>
+    <FadeExitPoint>Punto d'uscita "Fade"</FadeExitPoint>
+    <CutEntryPoint>Punto ingresso "taglio"</CutEntryPoint>
+    <CutExitPoint>Punto d' uscita "taglio"</CutExitPoint>
+    <TempoEntryPoint>Tempo Entry Point</TempoEntryPoint>
+    <TempoExitPoint>Tempo Exit Point</TempoExitPoint>
+    <AutoMixPoint>Punto di autoMix</AutoMixPoint>
+    <FirstAnchor>Primo Anchor</FirstAnchor>
+    <LastAnchor>Ultimo Anchor</LastAnchor>
+    <Napster>Napster</Napster>
+    <AutoUpdate>VirtualDJ proverà ora a collegarsi ad internet e controllare se è disponibile una nuova versione.\n\nPuoi disabilitare questa funzione nel pannello di configurazione in qualsiasi momento.</AutoUpdate>
+    <SearchCount>Numero di risultati trovati</SearchCount>
+    <MusicGroupsFeed>Suggerimenti dal tuo Gruppo Musicale</MusicGroupsFeed>
+    <OverwritePrompt>Questo file è già presente.\nVuoi sovrascriverlo?</OverwritePrompt>
+    <NoDelete>Non è possibile cancellare un file che attualmente è in riproduzione</NoDelete>
+    <NapsterHelp>Benvenuto nel Database Globale di VirtualDJ powered by Napster.\n\nCon una connessione Internet, questa cartella ti permette di sfogliare direttamente milioni di brani disponibili su Napster.\nE' sufficiente digitare nella casella di ricerca per cercare i brani che desideri.\n\nE' possibile sfogliare i brani gratuitamente, ma per essere abilitato a riprodurle dovrai registrarti su Napster.\nSe non lo hai ancora fatto, puoi registrarti nel sito http://www.napster.com/\n(Questo servizio potrebbe non essere disponibile nel tuo paese)</NapsterHelp>
+    <DJCHeadphonesHelp>Per ottenere il preascolto in cuffia, tenere premuto (e non rilasciare) il pulsante con il logo della cuffia presente nella DJConsole</DJCHeadphonesHelp>
+    <DateAgo>%ih ore fa</DateAgo>
+    <DBConversionOk>Il database v4.x è stato convertito con successo.\nTutti %i i dati sono stati importati e abbinati.</DBConversionOk>
+    <DBConversionBad>Il database v4.x database è stato convertito.\n%i dati sono stati importati.\n%i sono stati abbinati, ma %i non sono nel database locale.\nQueste voci verranno abbinate con i file attuali durante l' operazione di browsing.\nPer velocizzare questo processo, è possibile aggiungere le voci manualmente selezionando "aggiungere al DB di ricerca" della relative cartelle.</DBConversionBad>
+    <RecordFile>REGISTRARE FILE</RecordFile>
+    <BurnCD>MASTERIZZARE CD</BurnCD>
+    <Broadcast>BROADCAST</Broadcast>
+    <RecordMovie>REGISTRARE VIDEO</RecordMovie>
+    <InitTagEngine>Inizializzazione Motore Tag...</InitTagEngine> 
+    <InitDatabase>Caricamento Database...</InitDatabase> 
+    <InitITunes>Caricamento iTunes Database...</InitITunes> 
+    <InitMappers>Caricamento mappers...</InitMappers>
+    <InitInternet>Inizializzazione motore della rete...</InitInternet>
+    <InitShortcuts>Caricamento Shortcuts...</InitShortcuts> 
+    <InitPluginEngine>Inizializzazione Motore Plugin...</InitPluginEngine> 
+    <InitSoundEngine>Inizializzazione Motore Sonoro...</InitSoundEngine> 
+    <InitSkinEngine>Caricamento Skin...</InitSkinEngine> 
+    <InitGrafxEngine>Inizializzazione Motore Grafico...</InitGrafxEngine> 
+    <InitPlugins>Caricamento Plugins...</InitPlugins> 
+    <InitActionEngine>Inizializzazione Motore Action...</InitActionEngine> 
+    <InitControllers>Inizializzazione Dispositivi Esterni...</InitControllers> 
+    <InitEnd>Inizializzazione Completata...</InitEnd>
+    <FactoryMapper>Sei sicuro di resettare questo mapper alle impostazioni predefinite?</FactoryMapper>
+    <NoFactoryMapper>Non sono presenti setteggi predefiniti per questo dispositivo. Vuoi comunque cancellarlo?</NoFactoryMapper>
+  </Others>
+
+  <Columns>
+    <Icon>Icona</Icon>
+    <Title>Titolo</Title>
+    <Author>Autore</Author>	
+    <Album>Album</Album>
+    <Genre>Genere</Genre>
+    <Bpm>Bpm</Bpm>
+    <Key>Key</Key>
+    <Length>Durata</Length>
+    <Bitrate>Bitrate</Bitrate>
+    <Year>Anno</Year>
+    <Comment>Commento</Comment>
+    <PlayCount>Conteggio Play</PlayCount>
+    <FirstSeen>Aggiunto DB</FirstSeen>
+    <FirstPlay>Primo play</FirstPlay>
+    <LastPlay>Ultimo play</LastPlay>
+    <Drive>Drive</Drive>
+    <Filepath>Percorso</Filepath>
+    <Filename>Nome del file</Filename>
+    <Filetype>Tipo del file</Filetype>
+    <Filesize>Lunghezza del file</Filesize>
+    <Filedate>Data del file</Filedate>
+    <LinkedVideo>Video Collegato</LinkedVideo>
+    <KeyNumeric>Tasto(Numerico)</KeyNumeric>
+    <Composer>Compositore</Composer>
+    <BpmCompat>Bpm Diff</BpmCompat>
+    <KeyCompat>Key Diff</KeyCompat>
+  </Columns>
+
+  <Search>
+    <Title>Titolo</Title>
+    <Author>Artista</Author>
+    <FilePath>Percorso</FilePath>
+    <FileName>Nome del file</FileName>
+    <Comment>Commento</Comment>
+    <Album>Album</Album>
+    <Genre>Genere</Genre>
+    <Year>Anno</Year>
+    <Bpm>Bpm</Bpm>
+    <Key>Key</Key>
+    <LinkedVideo>Video Collegato</LinkedVideo>
+    <Composer>Compositore</Composer>
+  </Search>
+
+  <Filters>
+    <wav>File wav (*.wav)\0*.wav\0</wav>
+    <mp3>File MP3 (*.mp3)\0*.mp3\0</mp3>
+    <Plugin>Plugins (*.dll)\0*.dll\0</Plugin>
+    <wavmp3>File wave (*.wav)\0*.wav\0MP3 File (*.mp3)\0*.mp3\0</wavmp3>
+    <bincue>File masterizzazione CD (*.cue/*.bin)\0*.bin;*.cue\0</bincue>
+    <xml>File XML (*.xml)\0*.xml\0</xml>
+    <Samples>Tutti i Samples\0*.wav;*.mp3;*.wma;*.asf;*.cda;*.ogg;*.vdj\0VDJ Samples\0*.vdj\0</Samples>
+    <vdj>VDJ Loops (*.vdj)\0*.vdj\0</vdj>
+    <avi>File Video (*.avi)\0*.avi\0</avi>
+    <mov>File Video (*.mov)\0*.mov\0</mov>
+  </Filters>
+
+  <BrowserTitles>
+    <RecordFile>Registra su File</RecordFile>
+    <CopyTo>Seleziona dove copiare questo file</CopyTo>
+    <MoveTo>Seleziona dove spostare questo file</MoveTo>
+    <RecordPlugin>Record Plugin</RecordPlugin>
+    <RipFile>File di destinazione</RipFile>
+    <LoadShortcut>Carica lista di shortcuts</LoadShortcut>
+    <SaveShortcut>Salva lista di shortcuts</SaveShortcut>
+    <LoadSample>Carica Sample</LoadSample>
+    <SaveSample>Salva Sample</SaveSample>
+  </BrowserTitles>
+
+  <Windows>
+    <Default><OK>Si</OK><Cancel>No</Cancel></Default>
+    <EditBpmOnly><Title>Modifica BPM</Title><OK>OK</OK><Cancel>Cancella</Cancel></EditBpmOnly>
+    <EditComment><Title>Commento</Title><OK>OK</OK></EditComment>
+    <Serial><Title>Numero seriale</Title><Label1>Benvenuto su VirtualDJ\n\nCortesemente inserire il numero seriale fornito con il prodotto.</Label1><OK>OK</OK></Serial>
+    <ShortcutEdit><Title>Shortcut</Title><OK>OK</OK><Cancel>Cancella</Cancel><Label1>Valore=</Label1><Label2>Reset</Label2><Label3>Auto</Label3><Label4>Tempor.</Label4></ShortcutEdit>
+    <EditFilename><Title>Nome del file</Title><OK>OK</OK></EditFilename>
+    <RenameCue><Title>Nome del Cue</Title><OK>OK</OK></RenameCue>
+    <Error><Title>Errore generale</Title><OK>Ripristina</OK><Cancel>Chiudi</Cancel><Label1>Si è verificato un errore generale!\nVirtualDJ proverà a ripristinare automaticamente la situazione prima dell'errore.\n\nClicca su Ripristina e tutto dovrebbe tornare al suo posto.</Label1><Label2>Spedire il rapporto</Label2></Error>
+    <VScratch><Title>Virtual-Scratch</Title><OK>Attiva</OK><Label1>WebCam</Label1><Label2>Dispositivo</Label2><Label3>Sorgente...</Label3><Label4>Formato...</Label4><Label5>Aiuto</Label5></VScratch>
+    <VControl><Title>Vinyl-Control</Title><OK>Attiva</OK><Label1>WebCam</Label1><Label2>Dispositivo</Label2><Label3>Sorgente...</Label3><Label4>Formato...</Label4><Label5>Calibrazione</Label5><Label6>Aiuto</Label6></VControl>
+    <Settings><Title>Impostazioni</Title><OK>OK</OK><Cancel>Cancella</Cancel><Label1>Applica</Label1></Settings>
+    <EditBpm><Title>Correzione BPM</Title><OK>OK</OK><Cancel>Cancella</Cancel></EditBpm>
+    <EditBpmGrid><Title>Mod. Grid</Title><Label1>Anchor 1</Label1><Label2>Imposta battuta</Label2><Label3>Anchor 2</Label3><Label4>Imposta battuta</Label4><Label5>distanza anchors</Label5><Label6>battute</Label6><Label7>Conta battute\nmanuale</Label7></EditBpmGrid>
+    <EditBpmBpm><Title>Mod. Bpm</Title><Label1>Bpm</Label1><Label2>Fase</Label2><Label3>Copia\ndall'altro lettore</Label3></EditBpmBpm>
+    <EditBpmAutoMix><Title>Mod. AutoMix</Title><Label1>Liscio</Label1><Label2>Taglio</Label2><Label3>Tempo</Label3><Label4>punto\nd'ingresso</Label4><Label5>punto\nd'uscita</Label5><Label6>Permetti</Label6></EditBpmAutoMix>
+    <EditFilter><Title>Filtro</Title><OK>OK</OK><Cancel>Cancella</Cancel><Label1>Nome:</Label1><Label2>Filtro:</Label2><Label3>Errore di sintassi: %s</Label3><Label4>Esempi di filtri comuni:\n- top 20 nbplay\n- days since lastplay&lt;31\n- isscanned=0\n- top 20 nbplay and hascover=1 and (type=video or type=karaoke)\n- year&gt;=1980 and year&lt;1990\n- filepath starts with "c:\mp3\80s" or filepath starts with "d:\musics\eighties"\n</Label4></EditFilter>
+  </Windows>
+
+  <ContextMenu>
+    <Preview>Preascolto</Preview>
+    <FileInfos>Info sul File</FileInfos>
+    <LoadTitle>Titolo dal Tag</LoadTitle>
+    <ParseTitle>Titolo dal Nome del File</ParseTitle>
+    <ReloadTag>Ricaricare i Tags</ReloadTag>
+    <LoadComment>Commento dal Tag</LoadComment>
+    <EraseComment>Cancellare il Commento</EraseComment>
+    <BPM>BPM</BPM>
+    <ReAnalyze>Ri-Analizza</ReAnalyze>
+    <ManualBPM>Modifica Manualmente</ManualBPM>
+    <FilesOp>Operazioni sul File</FilesOp>
+    <Rename>Rinomina</Rename>
+    <Delete>Cancella</Delete>
+    <MoveTo>Muovi</MoveTo>
+    <CopyTo>Copia</CopyTo>
+    <OpenExplorer>Apri nell' Explorer</OpenExplorer>
+    <Rip>Converti in WAV/MP3</Rip>
+    <Remove>Remuovere</Remove>
+    <SearchDB>DB di Ricerca</SearchDB>
+    <AddSearchDB>Aggiungere al DB di Ricerca</AddSearchDB>
+    <RemoveSearchDB>Rimuovere dal DB di Ricerca</RemoveSearchDB>
+    <CleanSearchDB>Pulire il DB di Ricerca</CleanSearchDB>
+    <Unflag>Rimuovere il Flag Traccia Riprodotta</Unflag>
+    <GotoFolder>Aprire la Cartella del File</GotoFolder>
+    <RemoveVideoLink>Rimuovere il link video</RemoveVideoLink>
+    <GetCover>Scaricare le Copertine</GetCover>
+    <ScanBPM>Analizza Bpm</ScanBPM>
+    <ScanTag>Analizza i Tags</ScanTag>
+    <Recurse>Abilita Sottocartelle</Recurse>
+    <SetFavorite>Aggiungere ai Preferiti</SetFavorite>
+    <RemoveFavorite>Rimuovere dai Preferiti</RemoveFavorite>
+    <AddVFolder>Aggiungere la Cartella Virtuale</AddVFolder>
+    <MoveUp>Spostare Sù</MoveUp>
+    <MoveDown>Spostare Giù</MoveDown>
+    <ChangeFilter>Cambiare il Filtro</ChangeFilter>
+    <LoadPlaylist>Carica nella Playlist</LoadPlaylist>
+    <MergePlaylist>Unire alla Playlist</MergePlaylist>
+    <Load>Carica...</Load>
+    <Save>Salva...</Save>
+    <StartAutomix>Esegui Automix</StartAutomix>
+    <StopAutomix>Ferma Automix</StopAutomix>
+    <AutomixType>Tipo di Automix</AutomixType>
+    <AutomixNone>Nessuno</AutomixNone>
+    <AutomixSmart>Intelligente</AutomixSmart>
+    <AutomixSmartWillBe>Intelligente (sarà: %s)</AutomixSmartWillBe>
+    <AutomixFade>Dissolvenza (Elimina Intro/Outro)</AutomixFade>
+    <AutomixFadeEx>Dissolvenza (Conserva Intro/Outro)</AutomixFadeEx>
+    <AutomixRadio>Dissolvenza (Non Rimuove Nulla)</AutomixRadio>
+    <AutomixLength>Lungh. Automix</AutomixLength>
+    <Automix0s>0s</Automix0s>
+    <Automix1s>1s</Automix1s>
+    <Automix2s>2s</Automix2s>
+    <Automix4s>4s</Automix4s>
+    <Automix8s>8s</Automix8s>
+    <Automix16s>16s</Automix16s>
+    <Repeat>Ripetere la Playlist</Repeat>
+    <Clear>Cancella</Clear>
+    <Shuffle>Riordina</Shuffle>
+    <OnlyNew>Rimuovere i Brani Riprodotti</OnlyNew>
+    <NoDuplicate>Rimuovere i Brani Duplicati</NoDuplicate>
+    <SavePlaylist>Salva</SavePlaylist>
+    <Loop>Loop</Loop>
+    <Pitched>Pitch Uguale</Pitched>
+    <BeatLock>BeatLock</BeatLock>
+    <Sync>Sync on</Sync>
+    <Sync4>4 battute</Sync4>
+    <Sync1>Battuta</Sync1>
+    <SyncHalf>Mezza Battuta</SyncHalf>
+    <SyncQuarter>1/4 Battuta</SyncQuarter>
+    <AutoPlay>AutoPlay</AutoPlay>
+    <ReadOnly>Protetto in Scrittura</ReadOnly>
+    <AbortDownload>Annullare lo scaricamento</AbortDownload>
+    <Download>Scaricare</Download>
+    <Buy>Acquistare</Buy>
+    <SongRepeat>Ripetere i Brani</SongRepeat>
+    <ColumnsOrder>Ordine...</ColumnsOrder>
+    <ShowCovers>Mostra Copertine</showcovers>
+    <ShowMusic>Mostra Audio</showmusic>
+    <ShowVideo>Mostra Video</showvideo>
+    <ShowKaraoke>Mostra Karaoke</showkaraoke>
+    <SearchFolder>Ricerca nella cartella</SearchFolder>
+    <SearchDrives>Ricerca nei Drives</SearchDrives>
+    <NetSearchAudio>Ricerca Files Audio nella rete</NetSearchAudio>
+    <NetSearchVideo>Ricerca Files Video nella rete</NetSearchVideo>
+    <NetSearchAlways>Solo ricerca su rete quando non ci sono risultati locali</NetSearchAlways>
+    <RefreshCache>Aggiorna l' autorizzazione della cache</RefreshCache>
+    <DownloadCache>Scarica nella cache</DownloadCache>
+    <CancelCache>Cancella lo scaricamento nella cache</CancelCache>
+    <ShowConnected>Mostra solo i dispositivi connessi</ShowConnected>
+    <RescanDevices>Ricerca nuovi dispositivi</RescanDevices>
+    <InvertDevices>Cambia i dispositivi</InvertDevices>
+    <UseKeyboard>Usare i collegamenti da tastiera</UseKeyboard>
+    <UseMIDI>Usare i dispositivi MIDI</UseMIDI>
+    <UseHID>Usare i dispositivi HID</UseHID>
+    <UseSerial>Usare i dispositivi Seriali</UseSerial>
+    <Reload>Ricarica</Reload>
+  </ContextMenu>
+
+  <Options>
+    <SoundSetup>Configurazione Audio</SoundSetup>
+    <Skin>Skins</Skin>
+    <Mappers>Mappers</Mappers>
+    <Video>Video</Video>
+    <Options>Opzioni</Options>
+    <Internet>Internet</Internet>
+    <Codecs>Codecs</Codecs>
+    <Performances>Prestazioni</Performances>
+    <OSC>Multi-Instanza</OSC>
+    <Browser>Browser</Browser>
+    <Infos>Info</Infos>
+    <FullVersion>Versione completa</FullVersion>
+ 
+    <Security>Caricamento Protetto</Security>
+    <Charts>Invia Classifica</Charts>
+    <ToolTip>Help Contestuale</ToolTip>
+    <MSNPublish>Titoli su MSN</MSNPublish>
+    <MemoryLoad>Caricamento Massimo</MemoryLoad>
+    <AutoLoadPlaylist>Autoload Playlists</AutoLoadPlaylist>
+    <AutoSaveUnplayed>AutoSave non Riprod.</AutoSaveUnplayed>
+    <Scrolling>Scorrimento Wave</Scrolling>
+    <RPM>Rotazione Disco</RPM>
+    <PitchRange>Estensione del Pitch</PitchRange>
+    <AutoUpdate>Aggiornamento Auto</AutoUpdate>
+    <AutoPitchMatch>Auto Pitch Matching</AutoPitchMatch>
+    <AutoLevel>Guadagno Automatico</AutoLevel>
+    <PitchReset>Pitch Reset al Caric.</PitchReset>
+    <EqReset>Eq Reset al Caric.</EqReset>
+    <AutoCue>Auto Cue</AutoCue>
+    <AutoHeadphones>Preascolto Automat.</AutoHeadphones>
+    <AutoCrossfadeLength>Lunghezza  Automix</AutoCrossfadeLength>
+    <Crossfader>Crossfader</Crossfader>
+    <DisengageBeatlock>Disattiva BeatLock</DisengageBeatlock>
+    <SmartBeatTap>BeatTap Intelligente</SmartBeatTap>
+    <AllowSmallBpm>Consenti BPM&lt;80</AllowSmallBpm>
+    <FastSkinResize>Ridimensionamento Veloce dello Skin</FastSkinResize>
+    <ScratchSensitivity>Sensibilità del Jogwheel</ScratchSensitivity>
+    <EqInHeadphones>Eq. nelle Cuffie</EqInHeadphones>
+    <FXReset>Fx Reset alncaricamento</FXReset>
+
+    <Enabled>Abilitato</Enabled>
+    <Disabled>Disabilitato</Disabled>
+    <None>Disabilitato</None>
+    <Ask>Chiedere</Ask>
+    <Always>Sempre</Always>
+    <Limited>Limitato</Limited>
+    <_5mn>5mn</_5mn>
+    <_10mn>10mn</_10mn>
+    <_15mn>15mn</_15mn>
+    <_30mn>30mn</_30mn>
+    <Other>Altro</Other>
+    <Inverted>Invertito</Inverted>
+    <Normal>Normale</Normal>
+    <rpm33>33rpm</rpm33>
+    <rpm45>45rpm</rpm45>
+    <_6to6>-6% +6%</_6to6>
+    <_8to8>-8% +8%</_8to8>
+    <_10to10>-10% +10%</_10to10>
+    <_12to12>-12% +12%</_12to12>
+    <_20to20>-20% +20%</_20to20>
+    <_25to25>-25% +25%</_25to25>
+    <_33to33>-33% +33%</_33to33>
+    <_34to34>-34% +34%</_34to34>
+    <_50to50>-50% +50%</_50to50>
+    <_100to100>-100% +100%</_100to100>
+    <Smooth>Liscio</Smooth>
+    <Full>Completo</Full>
+    <Cut>Taglio</Cut>
+    <User>Utente</User>
+    <ScratchCross>Scratch</ScratchCross>
+    <Manual>Manuale</Manual>
+    <OnLoad>Al Caricamento</OnLoad>
+    <OnSwitch>Al Cambio</OnSwitch>
+    <AutoRemember>Auto+Memoria</AutoRemember>
+    <Remember>Memoria</Remember>
+    <Auto>Auto</Auto>
+    <Smart>Intelligente</Smart>
+
+    <SoundInputs>Ingressi :</SoundInputs>
+    <SoundOutputs>Uscite :</SoundOutputs>
+    <SoundCards>Scheda/e :</SoundCards>
+    <TimecodeConfig>Impostazioni\nTimecode...</TimecodeConfig>
+    <ASIOConfig>Config. ASIO</ASIOConfig>
+    <ASIOUltraLatency>Asio Ultra-latenza</ASIOUltraLatency>
+    <Chan12>Can.1&amp;2</Chan12>
+    <Chan34>Can.3&amp;4</Chan34>
+    <Chan56>Can.5&amp;6</Chan56>
+    <Chan1>Chan 1</Chan1>
+    <Chan2>Chan 2</Chan2>
+    <Input1>Ingresso 1</Input1>
+    <Input2>Ingresso 2</Input2>
+    <Output1>Uscita 1</Output1>
+    <Output2>Uscita 2</Output2>
+    <Output3>Uscita 3</Output3>
+    <LeftChan>Can.sin.</LeftChan>
+    <RightChan>Can.dest.</RightChan>
+    <FirstCard>Prima scheda</FirstCard>
+    <SecondCard>Seconda scheda</SecondCard>
+    <FrontOutput>Uscita frontale</FrontOutput>
+    <RearOutput>Uscita posteriore</RearOutput>
+    <CenterOutput>Uscita centrale</CenterOutput>
+    <Master>Master</Master>
+    <Headphones>Preascolto</Headphones>
+    <LeftDeck>Lett.sx</LeftDeck>
+    <RightDeck>Lett.dx</RightDeck>
+    <SamplesPreview>Samples/Preas.</SamplesPreview>
+    <SeratoPhono>livello Phono</SeratoPhono>
+    <SeratoLine>livello Linea</SeratoLine>
+    <Apply>Applica</Apply>
+
+
+    <Browser>Browser</Browser>
+    <ShowVolumes>Mostra Risorse Comp.</ShowVolumes>
+    <ShowDesktop>Mostra Desktop</ShowDesktop>
+    <ShowNapster>Mostra Napster</ShowNapster>
+    <ShowGenres>Mostra Generi</ShowGenres>
+    <ShowHistory>Mostra History</ShowHistory>
+    <ShowiTunes>Mostra iTunes</ShowiTunes>
+    <ShowCrates>Mostra Crates</ShowCrates>
+    <ShowPlaylists>Mostra Playlists</ShowPlaylists>
+    <ShowFavorites>Mostra Preferiti</ShowFavorites>
+    <ShowVirtualFolders>Mostra Cartelle Virtuali</ShowVirtualFolders>
+    <ShowFilterFolders>Mostra Cartelle Filtrate</ShowFilterFolders>
+    <InfosGathering>Info Gathering</InfosGathering>
+    <ReadTags>Leggere i Tags ID3</ReadTags>
+    <ReadTitleArtist>ID3 Artista/Titolo</ReadTitleArtist>
+    <ReadComment>ID3 Commento</ReadComment>
+    <Cover>Copertina</Cover>
+    <SearchDB>Db di Ricerca</SearchDB>
+    <CoverNever>Non Cercare</CoverNever>
+    <CoverLocal>Solo Ricerca Locale</CoverLocal>
+    <CoverDownloadMatch>Corrispondenza Esatta</CoverDownloadMatch>
+    <CoverDownloadAlways>Scaricare Qualsiasi</CoverDownloadAlways>
+    <SearchDBManual>Aggiungere Manualm.</SearchDBManual>
+    <SearchDBAuto>Aggiungere Automatic.</SearchDBAuto>
+    <Database>Database</Database>
+    <DBDrive>Drive:</DBDrive>
+    <DBCheck>Controllare</DBCheck>
+    <DBClean>Pulire</DBClean>
+    <DBFix>Riparare</DBFix>
+
+    <CheckUpdates>Controlla gli\nAggiornamenti</CheckUpdates>
+    <DownloadPlugins>Scaricare i\nPlugins</DownloadPlugins>
+    <ResetSettings>Resetta alle\nImpostazioni Predefinite</ResetSettings>
+
+    <OSCDisable>Sincronizzazione Disabilitata</OSCDisable>
+    <OSCLocal>Sincronizzazione Locale (multi-istanza)</OSCLocal>
+    <OSCNetwork>Sincronizzazione di Rete</OSCNetwork>
+    <OSCAddress>Indirizzo :</OSCAddress>
+    <OSCPort>Porta :</OSCPort>
+
+    <NetworkNetSearch>Usare la ricerca su rete</NetworkNetSearch>
+    <NetworkMusicGroups>Usare i Gruppi Musicali</NetworkMusicGroups>
+    <NetworkAnonymousSession>Disabilitare i Gruppi Musicali solo per questa sessione</NetworkAnonymousSession>
+    <NetworkLogin>VirtualDJ.com login :</NetworkLogin>
+    <NetworkPassword>VirtualDJ.com password :</NetworkPassword>
+    <NetworkConnect>Log in</NetworkConnect>
+
+    <VideoOutput>Uscita video</VideoOutput>
+    <VideoOptions>Opzioni</VideoOptions>
+    <VideoActivate>Attivare</VideoActivate>
+    <TVOutput>Uscita TV</TVOutput>
+    <HardwareAcceleration>Usare l'Accelerazione Hardware</HardwareAcceleration>
+    <AutoCrossfader>Video crossfader automatico</AutoCrossfader>
+
+
+    <LinkedCrossfaders>Crossfaders Audio/Video collegati</LinkedCrossfaders>
+    <DecodeHidden>Decodifica Finchè Nascosto</DecodeHidden>
+    <ActivateOnLoad>Abilita al Caricamento</ActivateOnLoad>
+    <LinkOnDrop>Collega i video quando trascinati nella finestra di anteprima</LinkOnDrop>
+    <NoLogo>Nascondi Logo VirtualDJ</NoLogo>
+    <EmptyFx>Usare Questo Plugin per i File Audio:</EmptyFx>
+    <FadeToBlack>Sfuma a nero con i cursori di volume</FadeToBlack>
+    <VideoKeepRatioCrop>Mant. le proporzioni(crop)</VideoKeepRatioCrop>
+    <VideoKeepRatioFull>Mant. le proporzioni(full)</VideoKeepRatioFull>
+    <EmptyFx>Usare questo plugins per i soli files audio:</EmptyFx>
+
+    <Presets>Preimpostazioni</Presets>
+    <Fastest>Velocità</Fastest>
+    <BestQuality>Qualità</BestQuality>
+    <SoundCardPerf>Scheda Audio</SoundCardPerf>
+    <Latency>Latenza :</Latency>
+    <SafeMode>Modalità Safe</SafeMode>
+    <Overclock>Overclock</Overclock>
+    <RateConvPerf>48kHz &lt;-&gt; 44kHz</RateConvPerf>
+    <BasicInterpolation>Interpolazione Base</BasicInterpolation>
+    <LowpassFilter>Filtro Passa-Basso</LowpassFilter>
+    <FilterTaps>Filtro Taps :</FilterTaps>
+    <FilterSmooth>Filtro Liscio</FilterSmooth>
+    <ScratchPerf>Scratch</ScratchPerf>
+    <ScratchOptimize>Ottimizzato per :</ScratchOptimize>
+    <OptimizeQuality>Qualità</OptimizeQuality>
+    <OptimizeLatency>Latenza</OptimizeLatency>
+    <SimpleAlgorithm>Algoritmo Semplice</SimpleAlgorithm>
+    <EnhancedAlgorithm>Algoritmo Avanzato</EnhancedAlgorithm>
+    <FilterSize>Dim. Filtro :</FilterSize>
+    <MasterTempoPerf>Master Tempo</MasterTempoPerf>
+    <FastMT>Veloce</FastMT>
+    <AdvancedMT>Avanzato</AdvancedMT>
+    <ComplexityMT>Complessità :</ComplexityMT>
+    <SpatializationMT>Spazializzaz. :</SpatializationMT>
+
+    <LEHelp>VirtualDJ LE è una Edizione Limitata della versione completa di VirtualDJ professional e presenta un set limitato di funzioni.\nSe sei interessato ti offriamo la possibilità di provare tutte le funzioni di VirtualDJ pro.\n\nE' sufficiente cliccare sul pulsante di attivazione, per espandere le funzioni di VirtualDJ LE in VirtualDJ Pro senza alcun limite per 7 giorni.\nDopo questo periodo di prova, tutte le funzioni "pro" verranno disabilitate riottenendo VirtualDJ LE.</LEHelp>
+    <LEActivate>Attivare\ni 20-giorni\n di prova della versione completa</LEActivate>
+    <LEBuy>Buy\nAcquista la versione completa</LEBuy>
+    <LENotActivated>I 20-giorni di prova non ancora stati usufruiti.</LENotActivated>
+    <LEActivated>%i giorni di prova trascorsi</LEActivated>
+    <LEOver>I 20-giorni di prova sono già stati utilizzati</LEOver>
+
+
+  	  <TCVinyl>Vinile :</TCVinyl>
+	  <TCMode>Modalità :</TCMode>
+	  <TCSmart>Intelligente relativo</TCSmart>
+	  <TCAbsolute>Assoluto</TCAbsolute>
+	  <TCRelative>Relativo</TCRelative>
+	  <TCLeftRight>Sinistra/ Destra :</TCLeftRight>
+	  <TCPhaseAnti>Fase / Anti :</TCPhaseAnti>
+	  <TCGain>Guadagno :</TCGain>
+	  <TCSilence>Silenzio :</TCSilence>
+	  <TCDebug>Debug...</TCDebug>
+	  <TCBothDeck>Entrambi</TCBothDeck>
+	  <TCLeftDeck>Lettore Sinistro</TCLeftDeck>
+	  <TCRightDeck>Lettore Destro</TCRightDeck>
+	  <TCInvertStereo>Invertire il Segnale Stereo</TCInvertStereo>
+	  <TCInvertPhase>Inverte la Fase del Segnale</TCInvertPhase>
+	  <TCRIAA>Applicare il filtro RIAA phono</TCRIAA>
+	  <TCNoiseFilter>Applicare il filtro LP </TCNoiseFilter>
+	  <TC45RPM>Regolare per 45 RPM</TC45RPM>
+	  <TCNoPitch>Disabilitare il Pitch</TCNoPitch>
+	  <TCNoClearSound>Disabilitare il ClearSound</TCNoClearSound>
+	  <TCNoAntiSkip>Disabilitare l' AntiSkip</TCNoAntiSkip>
+	  <TCPitchSensibility>Sensibilità del Pitch</TCPitchSensibility>
+	  <TCLeadTime>Lead time :</TCLeadTime>
+	  <TCSaveCapture>Save capture...</TCSaveCapture>
+
+
+<Tooltips>
+
+	<SoundInput>Selezionare gli ingressi timecode </SoundInput>
+	<SoundOutput>Selezionare le modalità audio d' uscita</SoundOutput>
+	<SoundCards>Selezionare quale scheda/e sonore VirtualDJ deve usare (nella lista sono visualizzare le schede audio disponibili)</SoundCards>
+	<SoundTimecode>Cliccare quì per calibrare i timecode vinyls</SoundTimecode>
+	<SoundInputChannels>Selezionare gli ingressi</SoundInputChannels>
+	<SoundOutputChannels>Selezionare le uscite</SoundOutputChannels>
+	<SoundOutputDriver>Selezionare la scheda audio principale</SoundOutputDriver>
+	<SoundOutputDriver2>Selezionare la scheda audio secondaria</SoundOutputDriver2>
+	<SoundOutputDriverASIO>Selezionare il driver ASIO da usare</SoundOutputDriverASIO>
+	<SoundDJC>Se è selezionata, la scheda audio della DJConsole sarà usata la modalità ASIO, e quando il bypass è attivo, l'ingresso sarà processato da VirtualDJ per applicare l' equalizzazione</SoundDJC>
+	<SoundSSLPhono>Selezionare questa opzione per usare la scheda SL1 con un piatto</SoundSSLPhono>
+	<SoundSSLLine>Selezionare questa opzione per usare  la scheda SL1 con un lettore CD</SoundSSLLine>
+	<SoundASIOUltra>In modalità ASIO Ultra-Latenza, la latenza sarà molto bassa, ma non tutti i driver ASIO supportano questa modalità</SoundASIOUltra>
+	<SoundApply>Cliccare quì per applicare le modifiche</SoundApply>
+
+	<SkinSkin>Per selezionare una nuova interfaccia grafica (è possibile scaricare skins addizionali da http://www.virtualdj.com/)</SkinSkin>
+	<SkinLanguage>Per cambiare il linguaggio predefinito (è possibile scaricare nuovi linguaggi addizionali da http://www.virtualdj.com/)</SkinLanguage>
+
+	<MapperWysiwyg>Ottiene l' azione da un' elemento della skin</MapperWysiwyg>
+	<MapperRevert>Resetta il mapper ai valori predefiniti</MapperRevert>
+	<MapperDel>Per cancellare questo pulsante</MapperDel>
+	<MapperOptions>Opzioni dei mappers...</MapperOptions>
+	<MapperAdd>Per aggiungere un nuovo pulsante</MapperAdd>
+	<MapperDevice>Selezionare un controller</MapperDevice>
+	<MapperAutolearn>L' autoapprendimento permette di ottenere il nome di un pulsante semplicemente premendolo sul controller</MapperAutolearn>
+	<MapperKey>Selezionare un pulsante</MapperKey>
+	<MapperAction>Inserire l' azione per questo pulsante usando il linguaggio VDJscript</MapperAction>
+
+
+	<CodecAdd>Aggiungere una nuova estensione</CodecAdd>
+	<CodecRemove>Cancellare l' estensione selezionata</CodecRemove>
+	<CodecList>Elenco delle estensioni conosciute (doppio-click per modificare)</CodecList>
+
+
+	<BrowserVolumes>mostra nel browser le risorse del computer</BrowserVolumes>
+	<BrowserDesktop>mostra nel browser le cartelle presenti sul Desktop</BrowserDesktop>
+	<BrowserNetSearch>mostra nel browser le cartelle della ricerca su rete</BrowserNetSearch>
+	<BrowserGenres>mostra nel browser i brani divisi per genere basandosi sull'ID3 tag</BrowserGenres>
+	<BrowserHistory>Mostra nel browser la cronologia divesa per data</BrowserHistory>
+	<BrowseriTunes>Mostra nel browser le cartelle di iTunes</BrowseriTunes>
+	<BrowserCrates>Mostra nel browser i Crates folder di Serato Scratch Live</BrowserCrates>
+	<BrowserPlaylists>Mostra nel browser le Playlist</BrowserPlaylists>
+	<BrowserFavorites>le cartelle preferite sono cartelle monitorate" folders</BrowserFavorites>
+        <BrowserVFolders> Mostra nel browser le cartelle virtuali</BrowserVFolders>
+	<BrowserFFolders>Mostra nel browser le cartelle filtrate</BrowserFFolders>
+	<BrowserCheck>Controlla quali brani presenti nel database non sono più presenti nel computer, quindi vengono rimossi del motore della ricerca</BrowserCheck>
+	<BrowserClean>Pulisce il database da tutti i brani non presenti nel computer</BrowserClean>
+	<BrowserFix>Ripara il database se è corrotto</BrowserFix>
+	<BrowserTag>VirtualDJ carica automaticamente dai brani i tags ID3</BrowserTag>
+	<BrowserTagTitle>Per ottenere le informazioni dei campi artista/titolo o dal ID3 tags oppure dal nome del file</BrowserTagTitle>
+	<BrowserTagComment>Per ottenere le informazioni del campo commento dai tags ID3</BrowserTagComment>
+	<BrowserCover>Per attivare la ricerca automatica delle copertine in Internet se non diponibili localmente</BrowserCover>
+	<BrowserSearch>Per aggiungere automaticamente i brani nel motore di ricerca mentre si compie il browsing</BrowserSearch>
+
+
+
+	<NetworkNetSearch>La ricerca sul network è una funzione che permette a VirtualDJ di ricercare automaticamente musica e video in Internet, e quindi riprodurla direttamente nei lettori.\nE' richiesta la registrazione come utente VirtualDJ per potere usare questa funzione.</NetworkNetSearch>
+	<NetworkMusicGroups>I Gruppi Musicali è una funzione che permette di condividere le playlist con gli altri utenti di VirtualDJ.com, e quindi ricevere suggerimenti per la propria sequenza musicale.\nE' richiesta la registrazione come utente VirtualDJ per potere usare questa funzione.</NetworkMusicGroups>
+	<NetworkAnonymousSession>Non invia alcuna playlist solo durante questa sessione. Questa impostazione si resetterà automaticamente al riavvio successivo di VirtualDJ.</NetworkAnonymousSession>
+	<NetworkLogin>Digitare il login di VirtualDJ.com. Se non si è ancora registrati, aprire la pagina www.virtualdj.com per creare un nuovo login.</NetworkLogin>
+	<NetworkPassword>Digitare la password di VirtualDJ.com. Lasciare in bianco questo campo e cliccare su "log in" se si vuole interrompere la connessione automatica.</NetworkPassword>
+	<NetworkConnect>Invia la tua login/password a VirtualDJ.com. Una volta effettuata la connessione, VirtualDJ si riconnetterà automaticamente per le successive sessioni.</NetworkConnect>
+	
+
+	<VideoDisable>Per abilitare o disabilitare il motore video</VideoDisable>
+	<VideoActivate>Per aprire o chiudere la finestra video.</VideoActivate>
+	<VideoTVOutput>Per usare l' uscita TV, la scheda video deve essere impostata in modalità "dual Display".</VideoTVOutput>
+	<VideoHardware>Se si verificano problemi con la scheda video, provare a disabilitare questa opzione (molti effetti e transizioni non potranno funzionare)</VideoHardware>
+        <VideoAutoCross>VirtualDJ muove il crossfader video automaticamente durante il mixing</VideoAutoCross>
+	<VideoLinked>Blocca il crossfader video con il crossfader audio</VideoLinked>
+	<VideoDecode>Decodifica il video quando il video è nascosto (transizioni veloci, ma usa molta CPU)</VideoDecode>
+	<VideoOnLoad>Attiva automaticamente la finestra video se viene caricato nel lettore un file video</VideoOnLoad>
+	<VideoNoLogo>Rimuove il Logo di VirtualDJ nell' uscita video</VideoNoLogo>
+	<VideoLinkOnDrop>Quando è attivata questa funzione, se si trascina un file video nella finestra di anteprima, la traccia video verrà sostituita alla traccia video del file interessato. Se la traccia è solo audio, verra aggiunta a tale traccia il video trascinato.</VideoLinkOnDrop>
+        <VideoFadeToBlack>Questa funzione sfuma a nero il video quando viene abbassato il volume del canale</VideoFadeToBlack>
+	<VideoKeepRatioCrop>Mantiene la proporzione del video a 16/9 o 4/3 ritagliando il video su entrambi i lati</VideoKeepRatioCrop>
+	<VideoKeepRatioFull>Mantiene la proporzione del video a 16/9 o 4/3 aggiungendo una barra nera su entrambi i lati</VideoKeepRatioFull>
+	<VideoEmptyFx>VirtualDJ usa automaticamente questo plugin video quando è riprodotta una traccia audio</VideoEmptyFx>
+
+
+	<PerfPresets>Re-imposta le impostazioni predefinite delle prestazioni. Procedere per gradi per stabilire la massima qualità che il sistema può gestire</PerfPresets>
+	<PerfLatency>Per cambiare la latenza della scheda audio in uso. Se non si usa la funzione timecodes, consigliamo di lasciare questa opzione su "auto".</PerfLatency>
+	<PerfSafeMode>La modalità "Safe" permette a VirtualDJ di elaborare qualche secondo prima il brano prima di inviarlo al buffer della scheda sonora. Questa funzione serve per prevenire interruzioni della traccia. Con questa funzione abilitata la cpu in uso è maggiore ogni volta che si varia il pitch, volume, scratch e altre azioni. Non usare la modalità "safe" con impostazioni avanzate del master tempo. (la modalità "safe" non ha effetto con le schede ASIO)</PerfSafeMode>
+	<PerfOverclock>Ottimizza il clock interno (utile per i laptop più datati)</PerfOverclock>
+	<PerfBasicInterpolation>Converte usando l'algoritmo di interpolazione algorithm</PerfBasicInterpolation>
+	<PerfLowpassFilter>Converte usando i filtri</PerfLowpassFilter>
+	<PerfOptimQuality>Ottimizza l' algoritmo dello scratch per una migliore qualità sonora</PerfOptimQuality>
+	<PerfOptimLatency>Ottimizza l' algoritmo dello scratch per una latenza migliore</PerfOptimLatency>
+	<PerfSimpleAlgorithm>Elabora lo scratch usando l' algoritmo semplice/veloce</PerfSimpleAlgorithm>
+	<PerfEnhancedAlgorithm>Elabora lo scratch usando l' algoritmo  realistico</PerfEnhancedAlgorithm>
+	<PerfFilterSize>Definisce la complessità del filtro usato nell' algoritmo</PerfFilterSize>
+	<PerfFilterSmooth>Usa l' algoritmo liscio, ma si impegna un maggiore consumo di CPU</PerfFilterSmooth>
+	<PerfFastMT>Usa l' algoritmo normale per il Master Tempo</PerfFastMT>
+	<PerfAdvancedMT>Usa l' algoritmo avanzato per il Master Tempo. Il suono sarà migliore con cambi di pitch estremi, ma si impegna un maggiore consumo di CPU</PerfAdvancedMT>
+	<PerfComplexityMT>Definisce la complessità dell' algoritmo per il master tempo avanzato</PerfComplexityMT>
+	<PerfSpatializationMT>Definisce la complessità dell' algoritmo per il master tempo avanzato</PerfSpatializationMT>
+
+	<TCVinyl>Seleziona il tipo di timecode in uso. Per prestazioni migliori consigliamo Serato vinyl o VirtualDJ v5 vinyl.</TCVinyl>
+	<TCLeftRight>Usare questo controllo se il grafico risulta ovale al posto di una figura circolare</TCLeftRight>
+	<TCPhaseAnti>Usare questo controllo se il grafico risulta come un ovale inclinato al posto di una figura circolare regolare</TCPhaseAnti>
+	<TCGain>Usare questo controllo se il grafico è troppo piccolo o troppo grande rispetto alla finestra</TCGain>
+	<TCSilence>Usare questo controllo per regolare la zona grigia nel grafico (rumore di fondo)</TCSilence>
+	<TCMode>Selezionare il tipo di timecode da usare. Nel dubbio usare "Smart Relative", che è l' opzione predefinita a meno che si hanno esigenze particolari</TCMode>
+	<TCDebug>Se si hanno problemi per ottenere una qualità del segnale del 100%, usare questi controlli per regolare il segnale timecode</TCDebug>
+	<TCInvertStereo>Inverte il segnale stereo sinistro con il destro (se sono invertiti i cavi rca rossi e neri dei piatti). Usare questa funzione se il brano è riprodotto in reverse.</TCInvertStereo>
+	<TCInvertPhase>Inverte la fase del segnale (se la testina ha qualche cavo invertito). Usare questa funzione se il brano è riprodotto in reverse.</TCInvertPhase>
+	<TCRIAA>Applica la correzione software RIAA. Usare questa funzione se si connettono i piatti ad una scheda audio che non ha gli ingressi "phono" ma solo "linea".</TCRIAA>
+	<TCNoiseFilter>Usare questa funzione se il grafico è sfocato, o se i punti sono dispersi, invece di formare una linea continua circolare</TCNoiseFilter>
+	<TC45RPM>Usare questa opzione se il piatto è settato a 45RPM al posto di 33RPM.</TC45RPM>
+	<TCNoPitch>Se si disattiva la funzione SmartPitch, lo slider del pitch di VirtualDJ non si muoverà rispettando il pitch del piatto.</TCNoPitch>
+	<TCNoClearSound>ClearSound usa una tecnologia che permette di migliorare il suono a discapito di un leggero ritardo, quindi non indicata per lo scratch</TCNoClearSound>
+	<TCNoAntiSkip>AntiSkip usa una tecnologia che permette di evitare salti della traccia quando la puntina salta nel vinile.</TCNoAntiSkip>
+	<TCPitchSensibility>La sensibilità del pitch è usata per regolare quanto velocemente lo slider del pitch di VirtualDJ deve seguire lo slider del piatto. Se il valore è basso, il pitch richiederà più tempo per aggiornarsi al valore del piatto. I valori alti sono indicati quando si vuole fare lo scratch quindi lo slider del pitch si muoverà velocemente.\n(bisogna ricordare, che con la tecnologia Timecode, il software non ha una via chiara per stabilire la differenza tra un vinile che è gira più velocemente perché il pitch è stato mosso oppure perché si sta’ facendo lo scratch.)</TCPitchSensibility> 
+	<TCLeadTime>Regola quanto bianco è usato nel vinile prima di riprodurre il brano.</TCLeadTime>
+	<TCSaveCapture>Usare questo pulsante per salvare un' immagine .bmp della tua configurazione. Puoi inviare questa immagine nel forum di www.virtualdj.com per chiedere suggerimenti per configurare/ottimizzare il segnale timecode.</TCSaveCapture>
+
+</Tooltips>
+  </Options>
+
+
+ <Actions>
+	<play>start the deck.</play>
+	<play_stutter>if paused, start the deck. if playing, restart from last stutter point.</play_stutter>
+	<play_pause>if paused, start the deck. if playing, pause the deck.</play_pause>
+	<pause_stop>if playing, pause the deck. if stopped, rewind to begining of the song, then cycle through all cue points each time pressed.</pause_stop>
+	<cue_stop>if playing, pause and go to the last cue point. if paused, set the current position as cue point, and preview the cue as long as pressed. you can specify a number ('cue_stop 1', 'cue_stop 57') to work with several cues. number 0 or no number works on the last used cue.</cue_stop>
+	<cue_play>if playing, pause and go to the last cue point. if paused, set the current position as cue point, and preview the cue as long as pressed. if you kept pressed more than 2s (or the time specified), it will continue playing once you release. syntax: 'cue_play 1 1000ms'</cue_play>
+	<cue>if playing, go to the last cue point and continue playing. if paused, set the current position as cue point, and preview the cue as long as pressed. if in loop, change loop_in to the cue point but keep the loop's length. you can specify a number ('cue 1', 'cue 57') to work with several cues. number 0 or no number works on the last used cue.</cue>
+	<hot_cue>if no cue point is set, set one at the current position. otherwise go to the cue point and start or continue playing. if in loop, set the cue point as new loop_in but keep loop_length. you can specify a number ('hot_cue 1', 'hot_cue 57') to work with several cues. number 0 or no number works on the last used cue.</hot_cue>
+	<cue_select>Select the nth cue point as default cue point for cue, hotcue, etc.. actions</cue_select>
+	<stop>stop to the last cue point, then on second press to the begining of the song, then cycle through the cue points.</stop>
+	<pause>pause the deck.</pause>
+	<play_button>depending on the play_mode, act like play_stutter (Numark way) or play_pause (Pioneer way).</play_button>
+	<stop_button>depending on the play_mode, act like pause_stop (Numark way) or stop (Pioneer way).</stop_button>
+	<cue_button>depending on the play_mode, act like cue_stop (Numark way) or cue (Pioneer way).</cue_button>
+	<crossfader>move the crossfader. crossfader 0% will only let the left deck out, crossfader 100% will only let the right deck out.</crossfader>
+	<volume>set the volume of the deck.</volume>
+	<pitch>set the pitch of the deck. used with a number, it gives the position on the slider (and therefore account for pitch_range). used with a percent it gives an absolute position.  'pitch 112%' set pitch at +12%, 'pitch 0.25' set pitch at -10% if pitch_range is 20.</pitch>
+	<pitch_slider>set the pitch of the deck, to be used by hardware controllers. if the pitch is changed by the software, the hardware slider will be unlinked from the real pitch until it reaches the actual pitch position again.</pitch_slider>
+	<pitch_relative>set the pitch of the deck, to be used by hardware controllers if you prefere the change to be relative to the software pitch position</pitch_relative>	  
+	<volume_slider>set the volume of the deck, but can be 'unlinked' from the actual volume if the slider position does not match the software volume position</volume_slider>
+	<volume_relative>set the volume of the deck, relative to the software volume position</volume_relative>	  
+	<crossfader_slider>move the crossfader, but can be 'unlinked' from the actual crossfader if the slider position does not match the software crossfader position</crossfader_slider>
+	<crossfader_relative>move the crossfader, relative to the software crossfader position</crossfader_relative>	  
+	<gain_slider>change the gain, but can be 'unlinked' from the actual gain if the slider position does not match the software gain position</gain_slider>
+	<gain_relative>change the gain, relative to the software gain position</gain_relative>	  
+	<jog_wheel>used for a jogwheel without touch sensitivity. 'jog_wheel +1.0' means a full rotation of the wheel.</jog_wheel>
+	<scratch_wheel>used for a jogwheel with touch sensitivity. 'scratch_wheel +1.0' means a full rotation of the wheel.</scratch_wheel>
+	<scratch_wheel_touch>use when the scratch_wheel is touched, to hold the song and start to scratch.</scratch_wheel_touch>
+	<select>select this deck as 'working deck'. the beat of the working deck will be shown in front in the display, and shortcuts and actions with no specified deck will affect this deck.</select>
+	<sync>synchronize the song with the other deck.</sync>
+	<sync_nocbg>synchronize the song with the other deck, using local beat information instead of the global beatgrid.</sync_nocbg>
+	<play_sync>play the song synchronized on the other deck.</play_sync>
+	<goto>change the position in the song. 'goto +10ms' jumps 10ms forward. 'goto -4' jumps 4 beats backward. 'goto 20%' goes at 20% of the song's length.</goto>
+	<goto_bar>put the song on its nth beat after the downbeat without loosing sync: 'goto_bar 4'</goto_bar>
+	<song_pos>position in the song. (the difference between song_pos and goto is that song_pos can be used as a slider).</song_pos>
+	<loop>set or remove a loop. 'loop 4', 'loop 0.5' set a loop in beats. 'loop 10ms' set a loop in ms. 'loop 200%' multiply by 2 the size of the loop. 'loop 50%' divides by 2. 'loop' alone set a loop at the actual position with the same beat size as the last set loop.</loop>
+	<loop_in>if not in loop, set the begining of a loop. if in loop, jump back to the begining of the loop.</loop_in>
+	<loop_out>if not in loop, set the deck in loop, starting from the last set loop_in point or stutter point. if in loop, exit the loop.</loop_out>
+	<loop_length>change the length of the loop. 'loop_length 15ms' set the length in ms, 'loop_length 0.5' set the length in beats, 'loop_length +100%' set the length in percentage of the actual length.</loop_length>
+	<loop_move>move the loop without changing its length. 'loop_move +10ms' set the distance in ms, 'loop_move +2' set the distance in beats, 'loop_move +50%' set the distance in percentage of the actual length.</loop_move>
+	<loop_double>double the size of the loop.</loop_double>
+	<loop_half>halve the size of the loop.</loop_half>
+	<loop_exit>remove the loop.</loop_exit>
+	<loop_select>set the loop size (or default loop size if no loop is active). If no parameter is provided, a popup list of loop values to choose from will be displayed.</loop_select>
+	<reloop>jump to the loop_in point.</reloop>
+	<reloop_exit>if in loop, remove the loop. otherwise, reactivate the last used loop.</reloop_exit>
+	<set_cue>store the current position in the cue. if one parameter is given, it's the number of the cue to use. if two parameters are given, the second is the position to store, in ms, in beats, or in percentage of the song length.</set_cue>
+	<goto_cue>jump to the specified cue.</goto_cue>
+	<delete_cue>delete the cue. a cue number can be specified.</delete_cue>
+	<cue_name>change the name of the cue.  if one parameter is given, it's the number of the cue to use. if two parameters are given, the second is the name to give to the cue. If no second parameter is given, a window will popup to ask for the name.</cue_name>
+	<goto_first_beat>automatically goes to the first beat in the song.</goto_first_beat>
+	<eq_high>set the trebble equalizer.</eq_high>
+	<eq_mid>set the medium equalizer.</eq_mid>
+	<eq_low>set the bass equalizer.</eq_low>
+	<eq_kill_high>mute the trebble.</eq_kill_high>
+	<eq_kill_mid>mute the medium.</eq_kill_mid>
+	<eq_kill_low>mute the bass.</eq_kill_low>
+	<eq_crossfader_high>crossfade the trebble between both decks.</eq_crossfader_high>
+	<eq_crossfader_mid>crossfade the medium between both decks.</eq_crossfader_mid>
+	<eq_crossfader_low>crossfade the bass between both decks.</eq_crossfader_low>
+	<eq_reset>reset the equalizer.</eq_reset>
+	<gain>set the gain, up to -30dB in the negative, and up to +7.5dB in the positive.</gain>
+	<power_gain>set the gain, allowing up to +30dB in the positive.</power_gain>
+	<match_gain>set the gain to match the other deck.</match_gain>
+	<match_bpm>set the pitch to mathc the BPM of the other deck.</match_bpm>
+	<key>change the key of the song, from -12 (one octave down) to +12 (one octave up), only in multiple of semitones.</key>
+	<key_smooth>change the key of the song, from -12 (one octave down) to +12 (one octave up), allowing not only multiple of semitones.</key_smooth>
+	<key_move>move the key up or down from the given amount of semitones.</key_move>
+	<match_key>change the key of the song to match the given key. you can use standard notation ('set_key "A#m"') or numeric ('set key "03A"'). if no given key, it will use the other deck. the change will be the smallest change to make it compatible with the given key.</match_key>
+	<set_key>change the key of the song to match the given key. you can use standard notation ('set_key "A#m"') or numeric ('set key "03A"'). if no given key, it will use the other deck. the change will match the exact key.</set_key>
+	<pitch_reset>slowly brings the pitch back to 0%. you can specify the speed in % per second (default 1% per second): 'pitch_reset 5%'</pitch_reset>
+	<pitch_range>set the range for the pitch slider. 'pitch 12%' set the range from -12% to +12%. 'pitch +1' scrolls through the defaut pitch ranges. 'pitch "12,16,25" +1' scrolls through the provided list of pitch ranges.</pitch_range>
+	<pitch_bend>slow down or speed up the song: 'pitch_bend +3%'. you can make the bend to increase slowly by specifying a second time parameter: 'pitch_bend +1% 500ms' will start at +1% and will double every 500ms.</pitch_bend>
+	<master_tempo>activate/deactivate the master tempo (to make the pitch slider change the speed of the song, but keep the original key of the song).</master_tempo>
+	<key_lock>activate/deactivate the key lock (to make the pitch slider change the speed of the song, but keep the key of the song like it is now).</key_lock>
+	<seek>move into the song while the button is pressed. 'seek +2' moves beat by beat, skipping 2 beats every 10ms. 'seek +420ms' moves from 420ms every 10ms. using skip with a beat number keep the song playing correctly while moving inside.</seek>
+	<reverse>play the song backward</reverse>
+	<dump>reverse the playback direction while dump is active, then when deactivated, start again forward from where the song should have been if it had been playing forward during the dump.</dump>
+	<minimize>minimize the application in the taskbar.</minimize>
+	<maximize>maximize the application full screen, or back to normal.</maximize>
+	<close>close the application.</close>
+	<settings>open the configuration window.</settings>
+	<page>change the page displayed in the browser window. 'page "browser"', 'page "sampler"', 'page "effects"', 'page "record"' set a specific page. 'page +1', 'page -1' scroll through the pages.</page>
+	<master_balance>change the left/right balance on the master output.</master_balance>
+	<master_volume>change the volume of the master output.</master_volume>
+	<headphone_volume>change the volume of the PFL output.</headphone_volume>
+	<headphone_gain>change the gain of the PFL output (from -30dB to +30dB)</headphone_gain>
+	<headphone_mix>change the mix of the PFL (0% is only the cued deck, 100% is the master output).</headphone_mix>
+	<headphone_crossfader>change the PFL fader (0% is only the left deck, 100% is only the right deck).</headphone_crossfader>
+	<mic_volume>change the volume of the microphone.</mic_volume>
+	<zoom>set the zoom level on the rhythm display. use 'zoom "near"', 'zoom "default"', 'zoom "far"' for the pre-set zoom levels, or use 'zoom 42%' to get to a precise zoom level.</zoom>
+	<smart_loop>when smart_loop is activated, loop are automagically adjusted to sound perfect.</smart_loop>
+	<smart_play>when smart_play is activated, songs are automagically synchronized when played.</smart_play>
+	<smart_cue>when smart_cue is activated, songs are automatigically re-synchronized when jumped to a new position or cue.</smart_cue>
+	<smart_scratch>when smart_scratch is activated, backward scratching is automatically muted, only forward scratching will be heard.</smart_scratch>
+	<vinyl_mode>set the jogwheel in vinyl mode (with scratch), or in cd mode (with pitchbend). 1 is vinyl mode (default), 0 is cd mode.</vinyl_mode>
+	<wheel_mode>change the mode of the jogwheel between: "jog", "search", "loop_move", "loop_out", "loop_in", "browser", or use +1 and -1 to cycle through all modes. You can select from a subset using a syntax like 'wheel_mode "loop_move,loop_in,loop_out" +1'.</wheel_mode>
+	<play_mode>set the mode for play/stop/cue buttons: 'play_mode "numark"', or 'play_mode "pioneer"'.</play_mode>
+	<display_time>set the mode to display time: "total", "remain", "elapsed", +1 or -1.</display_time>
+	<auto_cue>set the auto_cue mode: "off", "on", "always".</auto_cue>
+	<beatlock>activate/deactivate the beatlock (to keep the songs always in sync, even while moving the pitch).</beatlock>
+	<pitchlock>lock the pitch sliders on both decks so both will move together.</pitchlock>
+	<auto_crossfade>automatically crossfade to the other deck. You can specify the duration of the crossfade in ms: 'auto_crossfade 2000ms'</auto_crossfade>
+	<scratch>'scratch +120ms' to scratch 120ms forward.</scratch>
+	<scratch_hold>'scratch_hold on' or 'scratch_hold off' (or 'scratch_hold toggle') to stop the disc for scratching, or release it.</scratch_hold>
+	<nudge>'nudge +120ms' to nudge the song 120ms forward (using mastertempo if it's activated).</nudge>
+	<timecode_active>active or unactive the action of the timecoded vinyl.</timecode_active>
+	<timecode_bypass>bypass the timecoded input and play the vinyl directly through the soundoutput. all gain, RIAA and stereo correction are still applied. this mode works only if both the input and the output are on the same ASIO soundcard.</timecode_bypass>
+	<timecode_mode>set the timecode mode: "smart", "absolute", "relative".</timecode_mode>
+	<nothing>do nothing.</nothing>
+	<true>return true.</true>
+	<false>return false.</false>
+	<on>turn on the LED.</on>
+	<off>turn off the LED.</off>
+	<blink>turn on and off the LED, once per second. You can specify the speed: 'blink 1000ms'</blink>
+	<var>syntax: 'var "my_var" ? my_action1 : my_action2'. execute my_action1 if my_var is true (non zero), execute my_action2 otherwise.</var>
+	<var_equal>syntax: 'var_equal "my_var" 42 ? my_action1 : my_action2'. execute my_action1 if my_var equals 42, execute my_action2 otherwise.</var_equal>
+	<var_not_equal>syntax: 'var_not_equal "my_var" 42 ? my_action1 : my_action2'. execute my_action1 if my_var doesn't equal 42, execute my_action2 otherwise.</var_not_equal>
+	<var_smaller>syntax: 'var_smaller "my_var" 42 ? my_action1 : my_action2'. execute my_action1 if my_var is smaller than 42, execute my_action2 otherwise.</var_smaller>
+	<var_greater>syntax: 'var_greater "my_var" 42 ? my_action1 : my_action2'. execute my_action1 if my_var is greater than 42, execute my_action2 otherwise.</var_greater>
+	<set>syntax: 'set "my_var" 42'. set my_var to 42. if the variable name starts with '$', the variable is global (ie the same for all decks): 'set "$myglobalvar"'.</set>
+	<toggle>syntax: 'toggle "my_var"'. toggle my_var between true and false.</toggle>
+	<cycle>syntax: 'cycle "my_var" 42'. increment my_var, and goes back to 0 when it reaches 42. 'cycle "my_var" -42' decrements my_var, and goes to 41 after it reached 0.</cycle>
+	<param_equal>check if the value of the calling slider/encoder/button is equal to something.</param_equal>
+	<param_greater>check if the value of the calling slider/encoder/button is greater than something: 'param_greater 0 ? sampler loop 200% : sampler loop 50%'</param_greater>
+	<param_smaller>check if the value of the calling slider/encoder/button is smaller than something: 'param_smaller 0 ? sampler loop 200% : sampler loop 50%'</param_smaller>
+	<param_multiply>multiply the value of the calling slider/encoder/button by the given value: 'param_multiply 300% &amp; effect slider'</param_multiply>
+	<param_add>add the given value to the value of the calling slider/encoder/button</param_add>
+	<param_invert>invert the value of the calling slider/encoder/button: 'param_invert &amp; pitch_slider'</param_invert>
+	<param_mod>wrap the value of the calling slider/encoder if more than the given value</param_mod>
+	<param_pingpong>transform the value of the calling slider/encoder from a linear scale to a forth-and-back scale</param_pingpong>
+	<action_deck>return true if the button calling this action is on the specified deck: 'action_deck 1 ? actionA : actionB'</action_deck>
+	<loaded>return true if a song is loaded on the deck</loaded>
+	<holding>execute different actions depending if the key is pressed for a long time or not: 'holding ? automix : mix_now'. you can specify the time ('holding 1000ms'), by default it's 500ms.</holding>
+	<up>execute different actions depending if the key if pressed or released: 'up ? action1 : action2'</up>
+	<down>execute different actions depending if the key if pressed or released: 'down ? action1 : action2'</down>
+	<isrepeat>execute different actiosn depending if the key is being repeated or if it's the first message (only keyboard shortcuts are repeated while held down): 'isrepeat ? nothing : goto_cue')</isrepeat>
+	<video>open or close the video window</video>
+	<video_crossfader>set the position of the video crossfader</video_crossfader>
+	<video_crossfader_link>link or unlink the video crossfader to the audio crossfader</video_crossfader_link>
+	<video_crossfader_auto>move the video crossfader automatically according to which side is playing, cueing, scratching, etc...</video_crossfader_auto>
+	<video_transition>launch a transition from one video deck to the other. you can specify the duration of the transition: 'video_transition 1000ms'</video_transition>
+	<video_transition_select>select the plugin used for video transitions. you can specify by name ('video_transition_select "my_plugin"'), relative ('video_transition_select +1') or without parameters to open a popup window listing the available plugins</video_transition_select>
+	<video_transition_slider>move the n-th slider of the video transition plugin</video_transition_slider>
+	<video_transition_button>push the n-th button of the video transition plugin</video_transition_button>
+	<video_fx>activate/deactivate the selected video effect</video_fx>
+	<video_fx_select>select a video effect plugin. you can specify by name ('video_fx_select "my_plugin"'), relative ('video_fx_select +1') or without parameters to open a popup window listing the available plugins</video_fx_select>
+	<video_fx_slider>move the n-th slider of the video effect plugin</video_fx_slider>
+	<video_fx_button>push the n-th button of the video effect plugin</video_fx_button>
+	<video_fx_clear>deactivate all the active video effects</video_fx_clear>
+	<video_fadetoblack>activate/deactivate fade-to-black on volume sliders</video_fadetoblack>
+	<videofile_link>link a new video to be used as image for the audio song currently on the specified deck. you can specify a filename ('videofile_link "my_video"'). if you don't give a parameter, the file currently selected in the browser is used. use 'videofile_link off' to remove the link.</videofile_link>
+	<add_favoritefolder>make the selected folder a favorite folder (monitored folders).</add_favoritefolder>
+	<add_filterfolder>create a new filter folder.</add_filterfolder>
+	<add_virtualfolder>create a new virtual folder (unmonitored folder).</add_virtualfolder>
+	<goto_last_folder>go back to the last browsed folder.</goto_last_folder>
+	<browser_scroll>scroll through the songs or folders.</browser_scroll>
+	<browser_enter>if focus is on songs, load the selected song. if focus is on folders, change focus to songs.</browser_enter>
+	<browser_folder>if focus is on songs, change focus to folders. if focus is on folders, open or close the subfolders of the selected folder.</browser_folder>
+	<browser_window>change the active browser zone. 'browser_window "folders"', 'browser_window "songs"', 'browser_window "playlist"', 'browser_window "sidelist"', or 'browser_window +1'.</browser_window>
+	<search>put the keyboard focus in the search zone, or, if a text parameter is specified, search for this text (an empty text will empty the search box).</search>
+	<log_search>log the current search in the SearchLog.txt file, so you can easily search for your failed requests once the gig is over.</log_search>
+	<automix>start or stop the automatic playlist mixing.</automix>
+	<automix_skip>if automix is active, skip the actual song and mix to the next one in the playlist.</automix_skip>
+	<playlist_options>display a drop-down with the list of options for the playlist.</playlist_options>
+	<playlist_randomize>shuffle the order of the songs in the playlist.</playlist_randomize>
+	<playlist_remove_played>remove from the playlist all the songs that have already been played since the software was launched.</playlist_remove_played>
+	<playlist_repeat>repeat (or stop to repeat) the playlist while automixing.</playlist_repeat>
+	<playlist_clear>empty the playlist.</playlist_clear>
+	<playlist_save>save the playlist in a file.</playlist_save>
+	<playlist_remove_duplicates>remove duplicate songs from the playlist.</playlist_remove_duplicates>
+	<create_virtualfolder_from_playlist>save the playlist in a virtual folder.</create_virtualfolder_from_playlist>
+	<playlist_add>add to the playlist the songs selected in the browser.</playlist_add>
+	<playlist_load_and_keep>load the first song in the playlist on the deck, but keep it in the playlist.</playlist_load_and_keep>
+	<playlist_load_and_remove>load the first song in the playlist on the deck, and remove it from the playlist.</playlist_load_and_remove>
+	<switch_sidelist_playlist>exchange the content of the playlist and the sidelist.</switch_sidelist_playlist>
+	<sidelist_clear>clear the sidelist.</sidelist_clear>
+	<sidelist_add>add to the sidelist the songs selected in the browser.</sidelist_add>
+	<sidelist_load_and_keep>load the first song from the sidelist.</sidelist_load_and_keep>
+	<sidelist_load_and_remove>load the first song from the sidelist, and remove it from the sidelist.</sidelist_load_and_remove>
+	<virtualfolder_add>add to the specified virtualfolder the songs selected in the browser. 'virtualfolder_add "my_vfolder"'. if no folder name is given, add to the last one.</virtualfolder_add>
+	<load>load the selected song on the deck. you can also specify a fullpath to load 'load "path_to_my_song"'.</load>
+	<file_info>open a window to edit many informations about the selected track.</file_info>
+	<edit_comment>open a window to edit the comment on the selected track.</edit_comment>
+	<browser_sort>sort the browser files on the specified columne: 'browser_sort "smart"', 'browser_sort "author"', 'browser_sort "lastplay"', etc...</browser_sort>
+	<browser_gotofolder>'browser_gotofolder' goes to the folder containing the current file. 'browser_gotofolder "/my_path/my_folder"' goes to the specified folder. 'browser_gotofolder 4' goes to the fourth virtual/favorite folder.</browser_gotofolder>
+	<recurse_folder>display the content of both the selected folder and all its subfolders in the browser list.</recurse_folder>
+	<search_options>popup the list of search options. to set one directly, you can use 'search_options "composer" toggle' etc...</search_options>
+	<view_options>popup the list of view options. to set one directly, you can use 'view_options "showkaraoke" on' etc...</view_options>
+	<lock_pannel>'lock_pannel "folders"' or 'lock_pannel "playlist"'.</lock_pannel>
+	<beat_tap>tap on a few beats to set a new bpm for the song if the application didn't got it right on the first time.</beat_tap>
+	<set_bpm>set the bpm of the song to the set value: 'set_bpm 129.3', or relative to the actual value: 'set_bpm 50%'.</set_bpm>
+	<edit_bpm>open a window with tools to fine-tune the bpm of the song.</edit_bpm>
+	<adjust_cbg>adjust the beat grid. 'adjust_cbg +2' moves the start bar from 4:4. 'adjust_cbg +10%' moves the actual bars.</adjust_cbg>
+	<goto_mixpoint>go to the specified mix point, from "StartTempo", "EndTempo", "StartCut", "EndCut", "StartFade", "EndFade".</goto_mixpoint>
+	<set_mixpoint>set the specified mix point to the actual pos, or to the specified pos.</set_mixpoint>
+	<record>start recording the session.</record>
+	<record_cut>cut the current recording to a new file (or new track if recording to CD)</record_cut>
+	<record_config>open the record configuration pannel</record_config>
+	<crossfader_curve>select the curve of the crossfader. enter a value to adjust the slope from a X curve (0%) to a inverted-U curve (100%). you can also specify common curves by name ("smooth", "full", "scratch", "cut", "disabled"). or you can draw your own curve, using a syntax like 'crossfader_curve "0=[1,0]/0.5=[1,1]/1=[0,1]"'.</crossfader_curve>
+	<crossfader_hamster>invert the crossfader.</crossfader_hamster>
+	<show_pluginpage>show the specified plugin page: "Sound Effects", "Video Effects", "Video Transitions", "Others".</show_pluginpage>
+	<unload>unload the song from the deck.</unload>
+	<clone_deck>clone the deck (load the same song on the other deck, and play it from the same position, ready for beat-juggling).</clone_deck>
+	<clone_deck_nopitch>clone the deck (load the same song on the other deck, and play it from the same position, ready for beat-juggling), but do not match the pitch (for timecode turntable pitching).</clone_deck_nopitch>
+	<skin_pannel>show or hide the nammed pannel from the skin: 'skin_pannel "my_pannel" on'.</skin_pannel>
+	<multibutton>click on the named multibutton: 'multibutton "my_button"'.</multibutton>
+	<multibutton_select>open the selection menu for the named multibutton. if a second text parameter is provided after the name, use it as the new action to load in the multibutton: 'multibutton_select "my_button" "goto_cue 2 &amp; play"'.</multibutton_select>
+	<mix_now>Smoothly crossfade from one side to the other, using beatsync if both songs have enough beat.</mix_now>
+	<mix_now_nosync>Smoothly crossfade from one side to the other.</mix_now_nosync>
+	<mix_next>if the non-playing deck has a song loaded that's already been played, load a new one from the playlist. then, smoothly crossfade from the playing deck to the other, using beatsync if both songs have enough beat.</mix_next>
+	<mix_next_sidelist>if the non-playing deck has a song loaded that's already been played, load a new one from the sidelist. then, smoothly crossfade from the playing deck to the other, using beatsync if both songs have enough beat.</mix_next_sidelist>
+	<automix_dualdeck>enable or disable automix using both decks (deprecated).</automix_dualdeck>
+	<relay_play>enable or disable the decks to automatically start playing when the opposite deck reached its end</relay_play>
+	<fader_start>enable or disable fader start</fader_start>
+	<beat_juggle>alternatively jumps one beat forward and backward</beat_juggle>
+	<invert_controllers>invert the deck of the controllers.</invert_controllers>
+	<rescan_controllers>rescan for newly connected controllers.</rescan_controllers>
+	<refresh_controller>refresh the display of the specified controller (or all if none specified).</refresh_controller>
+	<reinit_controller>reinit the specified controller (or all if none specified), going through the exit and init sequences (you can specify a delay between exit and init: 'reinit_controllers "mycontroller" 200ms'.</reinit_controller>
+	<menu>display a menu on the controller's screen, that allows to change the behaviour of the menu_buttons. you can navigate through the menu using the browser_scroll action'.</menu>
+	<menu_button>defines a button whose behaviour can be changed by a menu. Syntax: 'menu_button 1 "hotcue,sampler,effect,loop"'.</menu_button>
+	<show_text>display the text provided for a limited time (default 3 seconds). '$myvar$' in the text are replaced by the value of myvar. '$?myvar$' are replaced by 'on' or 'off'. '|' goes to new line. syntax: 'show_text "Shift:|Value=$?shift$" 5000ms'</show_text>
+	<songpos_remain>get the remaining time in %. if used with a parameter (in % or ms), returns true if the time left is less or equal than the value: 'songpos_remain 500ms blink'.</songpos_remain>
+	<dmx>show/hide the lights control window</dmx>
+	<dmx_color>set the color program</dmx_color>
+	<dmx_chase>set the chase program</dmx_chase>
+	<dmx_black>black all lights</dmx_black>
+	<dmx_strobe>activate/deactivate the strobe</dmx_strobe>
+	<dmx_flash>flash all lights</dmx_flash>
+	<dmx_setvalue>Set an individual dmx value. first parameter is channel, second is value</dmx_setvalue>
+	<sampler_play>play the selected sample. syntax 'sampler play' plays the default sample. 'sampler 4 play' plays the fourth sampler slot.</sampler_play>
+	<sampler_play_stutter>play the selected sample. if already playing, restart from begining.</sampler_play_stutter>
+	<sampler_play_stop>play the selected sample if it's not already playing, or stop it if it's already playing.</sampler_play_stop>
+	<sampler_stop>stop the selected sample. syntax 'sampler stop' stops the default sample. 'sampler 4 stop' stops the fourth sampler slot. 'sampler all stop' stops all samples.</sampler_stop>
+	<sampler_volume>change the volume of the selected sample.</sampler_volume>
+	<sampler_rec>on first press, start to record a new sample in the selected slot. on second press, stop to record.</sampler_rec>
+	<sampler_start_rec>start to record a new sample in the selected slot.</sampler_start_rec>
+	<sampler_stop_rec>stop to record the new sample.</sampler_stop_rec>
+	<sampler_abort_rec>abort the recording of the sample.</sampler_abort_rec>
+	<sampler_loop>put the sample in loop, or change the size of the loop: 'sampler default loop on' or 'sampler default loop 50%'.</sampler_loop>
+	<sampler_pitched>lock or unlock the pitch of the sample on the current song.</sampler_pitched>
+	<sampler_beatlock>lock or unlock the phase of the sample on the current song.</sampler_beatlock>
+	<sampler_options>popup the sample menu.</sampler_options>
+	<sampler_select>select which sample is the default sampler slot for that deck. syntax 'sampler select 5' selects the fifth sampler slot. 'sampler select +1' scrolls through the sampler slots. 'sampler select' open a popup menu to select the new default sampler slot.</sampler_select>
+	<sampler_load>load a new sample in the selected slot. 'sampler load "my_sample.vds"' loads a specified file. 'sampler load' open a selection window.</sampler_load>
+	<sampler_save>save the current sample in a file. 'sampler save "my_sample.vds"' saves in a specified file. 'sampler_save' open a selection window.</sampler_save>
+	<sampler_position>get the current position of the sample</sampler_position>
+	<effect_active>start or stop the effect. you can also specify an effect by name ('effect "my_effect" active on'), or use a different effect slot ('effect 3 active').</effect_active>
+	<effect_select>select a new effect. you can specify the effect by name ('effect select "my_effect"'), or relative to the current effect ('effect select +1'). with no parameters ('effect select'), it will open a popup under the mouse with the list of available effects. you can also specify a different effect slot ('effect 4 select "my_effect"').</effect_select>
+	<effect_slider>move the n-th slider on the given effect</effect_slider>
+	<effect_button>push the n-th button on the given effect</effect_button>
+	<get_time_min>get the minutes of the elapsed time (or remaining or total, depending on "display_time"). use 'get time_min "absolute"' if you don't want to take the pitch variations in account.</get_time_min>
+	<get_time_sec>get the seconds of the elapsed time (or remaining or total, depending on "display_time").</get_time_sec>
+	<get_time_ms>get the miliseconds of the elapsed time (or remaining or total, depending on "display_time").</get_time_ms>
+	<get_totaltime_min>get the minutes of the length of the song.</get_totaltime_min>
+	<get_totaltime_sec>get the seconds of the length of the song.</get_totaltime_sec>
+	<get_totaltime_ms>get the miliseconds of the length of the song.</get_totaltime_ms>
+	<get_pitch>get the pitch from -100% to +100%, centered on 0%</get_pitch>
+	<get_pitch_value>get the pitch from 0% to 200%, centered on 100%</get_pitch_value>
+	<get_bpm>get the bpm of the song.</get_bpm>
+	<get_beat>get the intensity of the beat at the current position (0% to 100%).</get_beat>
+	<get_beat2>get the intensity of the beats from both decks at the same time.</get_beat2>
+	<get_text>get some text to display. depending on the latest action, it can be the name of an effect, the folder being browsed, the title of the current song, etc... for multiline text, you can add the line number: "get text 1", "get text 2".</get_text>
+	<get_level>get the value of the incoming vu-meter. don't specify a deck if you want the master mix vu-meter.</get_level>
+	<get_level_left>get the value of the incoming vu-meter for the left balance.</get_level_left>
+	<get_level_right>get the value of the incoming vu-meter for the right balance.</get_level_right>
+	<get_vu_meter>get the value of the outgoing vu-meter. don't specify a deck if you want the master output vu-meter.</get_vu_meter>
+	<get_vu_meter_left>get the value of the outgoing vu-meter for the left balance.</get_vu_meter_left>
+	<get_vu_meter_right>get the value of the outgoing vu-meter for the right balance.</get_vu_meter_right>
+	<get_rotation>get the angle of the disc</get_rotation>
+	<get_arm>get the position of the turntable arm</get_arm>
+	<get_position>get the position in the song</get_position>
+	<get_cpu>get the CPU usage</get_cpu>
+	<get_automix>get the position of the automix crossfader</get_automix>
+	<get_volume>get the volume applied by both the volume sliders and the crossfader</get_volume>
+	<get_timecode_quality>get the timecode quality</get_timecode_quality>
+	<get_deck>get the number of the deck.</get_deck>
+	<get_var>get the numeric value of the specified variable</get_var>
+	<get_custom_text>get the text provided: 'get custom_text "hello"'</get_custom_text>
+	<get_active_loop>get the number of beats in the current loop</get_active_loop>
+	<get_loop>get the number of beats in the current loop or the default loop size if no loop is active</get_loop>
+	<get_cue>get the number of the last used cue</get_cue>
+	<get_key_modifier>get the number of semitone up or down currently applied to the song</get_key_modifier>
+	<get_beat_num>get the number of the current beat in the 4:4 bar. 'get beat_num' returns the beat number from 1 to 4. 'get beat_num 2' return true if the song is on a second beat. 'get beat_num 2 16' returns true if the song is on the second beat of a 4:16 bar.</get_beat_num>
+	<get_beat_bar>get the position in % in the 4:4 bar (or in 4:16 if called with 'get beat_bar 16')</get_beat_bar>
+	<get_filepath>get the filepath of the song on the deck</get_filepath>
+	<get_filename>get the filename of the song on the deck</get_filename>
+	<get_filesize>get the filesize of the song on the deck</get_filesize>
+	<get_artist>get the artist of the song on the deck</get_artist>
+	<get_title>get the title of the song on the deck</get_title>
+	<get_artist-title>get the artist and title of the song on the deck, separated by a '-'</get_artist-title>
+	<get_title-artist>get the title and artist of the song on the deck, separated by a '-'</get_title-artist>
+	<get_album>get the album of the song on the deck</get_album>
+	<get_genre>get the genre of the song on the deck</get_genre>
+	<get_composer>get the composer of the song on the deck</get_composer>
+	<get_songlength>get the length in seconds of the song on the deck</get_songlength>
+	<get_comment>get the comment of the song on the deck</get_comment>
+	<get_version>get the version of VirtualDJ (in text)</get_version>
+	<get_build>get the version of VirtualDJ (in numeric)</get_build>
+	<get_hwnd>return the Windows handle to VirtualDJ's window</get_hwnd>
+	<get_vdj_folder>return the home folder of VirtualDJ.</get_vdj_folder>
+	<get_browsed_artist>get the artist of the selected song in the browser</get_browsed_artist>
+	<get_browsed_title>get the title of the selected song in the browser</get_browsed_title>
+	<get_browsed_album>get the album of the selected song in the browser</get_browsed_album>
+	<get_browsed_composer>get the composer of the selected song in the browser</get_browsed_composer>
+	<get_browsed_genre>get the genre of the selected song in the browser</get_browsed_genre>
+	<get_browsed_comment>get the comment of the selected song in the browser</get_browsed_comment>
+	<get_browsed_filepath>get the filepath of the selected song in the browser</get_browsed_filepath>
+	<get_browsed_bpm>get the bpm of the selected song in the browser</get_browsed_bpm>
+	<get_browsed_key>get the key of the selected song in the browser</get_browsed_key>
+	<get_sampler_slot>get the number of the sampler slot selected on this deck</get_sampler_slot>
+	<get_constant>return the given constant: 'get constant 75%' always returns 75%</get_constant>
+	<get_sampler_used>get the number of active sampler slots</get_sampler_used>
+	<get_effects_used>get the number of active effect plugins</get_effects_used>
+
+  </Actions>
+
+
+ <ToolTips>
+       <tooltip action="add_favoritefolder">Aggiunge la cartella ai Preferiti (monitorata)</tooltip>
+       <tooltip action="add_virtualfolder">Aggiunge una nuova cartella virtuale (non monitorata)</tooltip>
+       <tooltip action="add_filterfolder">Aggiunge una nuova cartella filtrata (automatica)</tooltip>
+       <tooltip action="playlist_options">Gestione della playlist</tooltip>
+       <tooltip action="automix">Abilita/Disabilita il mix Automatico</tooltip>
+       <tooltip action="log_search">Aggiungi questa ricerca nel file SearchLog.txt</tooltip>
+       <tooltip action="beat_tap">corregge il bpm manualmente</tooltip>
+  </ToolTips>
+</language>
+
+
+
+
+
