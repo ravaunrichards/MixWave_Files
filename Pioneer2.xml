@@ -1,11 +1,11 @@
-<Skin name="Pioneer CDJ 700S" version="2" width="1024" height="768">
-<copyright>
-  - (c)2002 - FABIO ZANARDINI (original AtomixMP3 skin) zanard1@virgilio.it -
-  ---- ATOMIX VIRTUAL DJ EDITION AND EMBEBDINGS BY RE aka FRUiT fruit94@msn.com WWW.VIRTUALDJ.COM ----
-</copyright>
+<Skin name="Pioneer CDJ 700S" version="1.0" width="1024" height="768">
+<copyright>- (c)2002 - FABIO ZANARDINI (original AtomixMP3 skin) zanard1@virgilio.it -</copyright>
 
+**** ATOMIX VIRTUAL DJ EDITION AND EMBEBDING BY RE aka FRUiT fruit94@noos.fr WWW.VIRTUALDJ.COM ****
 
-//*#09D4F86495ED
+****************************************************************************************************
+
+*#09D4F86495ED
 
 
 
@@ -70,10 +70,10 @@
     <up x="726" y="1627"/>
 </button>
 
-<browser pannel="12">
-    <size width="965" height="266"/>
-    <pos x="52" y="500"/>
-    <text font="tahoma" size="13" color="white"/>
+<browser>
+    <size width="984" height="260"/>
+    <pos x="39" y="503"/>
+    <text font="tahoma" size="17" color="white"/>
     <options font="system" size="17" color="#09D4F8" over="#0000FF"/>
     <widgets font="Virtual DJ" size="10" color="#99DDFF" facecolor="transparent" lightcolor="#0000FF" shadowcolor="#0000FF" darkshadowcolor="transparent" highlightcolor="transparent" trackcolor1="transparent" trackcolor2="transparent"/>
   <colormatrix 
@@ -81,7 +81,6 @@
       gr="0"   gg="255" gb="0"
       br="0"   bg=""    bb="255"/>
 </browser>
-<tooltip font="tahoma" size="14" color="cyan" back="black" shortcut="blue"/>
 
 
 
@@ -89,71 +88,7 @@
 
 
 
-<pannel visible="yes" id="8" group="4">
-    <size width="868" height="83"/>
-    <pos x="5" y="5"/>
-    <up x="5" y="5"/>
-</pannel>
-
-<pannel visible="no" id="9" group="4">
-    <size width="868" height="83"/>
-    <pos x="5" y="5"/>
-    <up x="5" y="5"/>
-</pannel>
-
-<pannel visible="no" id="10" group="4">
-    <size width="868" height="83"/>
-    <pos x="5" y="5"/>
-    <up x="5" y="4137"/>
-    <down x="5" y="4137"/>
-</pannel>
-
-<pannel visible="yes" id="12" group="10">
-    <size width="966" height="261"/>
-    <pos x="54" y="503"/>
-</pannel>
-
-<pannel visible="no" id="13" group="10">
-    <size width="966" height="261"/>
-    <pos x="55" y="503"/>
-    <up x="55" y="3857"/>
-    <down x="55" y="3857"/>
-</pannel>
-
-<button action="show_pannel" value="9" pannel="8">
-    <size width="23" height="13"/>
-    <pos x="397" y="7"/>
-    <selected x="503" y="2384"/>
-</button>
-
-<button action="show_pannel" value="10" pannel="9">
-    <size width="23" height="13"/>
-    <pos x="397" y="7"/>
-    <selected x="503" y="2384"/>
-</button>
-
-<button action="show_pannel" value="8" pannel="10">
-    <size width="23" height="13"/>
-    <pos x="100" y="7"/>
-    <up x="100" y="4139"/>
-    <selected x="503" y="2384"/>
-</button>
-
-<button action="show_pannel" value="12">
-    <size width="13" height="66"/>
-    <pos x="40" y="553"/>
-    <up x="40" y="553"/>
-    <selected x="40" y="840"/>
-</button>
-
-<button action="show_pannel" value="13">
-    <size width="13" height="74"/>
-    <pos x="40" y="636"/>
-    <up x="40" y="636"/>
-    <selected x="56" y="840"/>
-</button>
-
-<rhythm pannel="8">
+<rhythm>
     <size width="868" height="44"/>
     <pos x="5" y="20"/>
     <chan1 x="1" y="1299" />
@@ -185,84 +120,6 @@
 	</cue2>
 </rhythm>
 
-<rhythm pannel="9">
-    <size width="868" height="44"/>
-    <pos x="5" y="20"/>
-    <chan1 x="1" y="2988" />
-    <chan2 x="1" y="2910"/>
-    <both x="1" y="2832" />
-   <grid1 width="2" mainwidth="8">
-       <size width="868" height="7"/>
-       <pos x="5" y="66"/>
-       <down x="1" y="2988"/>
-   </grid1>
-   <grid2 width="2" mainwidth="8">
-       <size width="868" height="7"/>
-       <pos x="5" y="75"/>
-       <down x="1" y="2910"/>
-   </grid2>
-	<cue1>
-	  <size width="868" height="62"/>
-	  <pos x="4" y="20"/>
-	  <down x="1" y="2750"/>
-	  <mask x="941" y="2673" width="7" height="62"/>
-	  <text dx="6" dy="0" font="Virtual DJ" size="10" color="#09D4F8"/>
-	</cue1>
-	<cue2>
-	  <size width="868" height="62"/>
-	  <pos x="4" y="20"/>
-	  <down x="1" y="2673"/>
-	  <mask x="941" y="2673" width="7" height="62"/>
-	  <text dx="6" dy="0" font="Virtual DJ" size="10" color="white"/>
-	</cue2>
-</rhythm>
-
-<rhythm pannel="13">
-    <size width="966" height="219"/>
-    <pos x="55" y="503"/>
-    <up x="55" y="3857"/>
-    <chan1 x="55" y="3590" />
-    <chan2 x="55" y="3328"/>
-    <both x="55" y="3067" />
-   <grid1 width="2" mainwidth="8">
-       <size width="966" height="19"/>
-       <pos x="55" y="724"/>
-       <up x="55" y="4078"/>
-       <down x="5" y="2988"/>
-   </grid1>
-   <grid2 width="2" mainwidth="8">
-       <size width="966" height="19"/>
-       <pos x="55" y="744"/>
-       <up x="55" y="4099"/>
-       <down x="1" y="1270"/>
-   </grid2>
-	<cue1>
-	  <size width="966" height="49"/>
-	  <pos x="55" y="675"/>
-	  <down x="1" y="2750"/>
-	  <mask x="941" y="2673" width="7" height="49"/>
-	  <text dx="6" dy="0" font="Virtual DJ" size="10" color="#09D4F8"/>
-	</cue1>
-	<cue2>
-	  <size width="966" height="49"/>
-	  <pos x="55" y="675"/>
-	  <down x="1" y="2673"/>
-	  <mask x="941" y="2673" width="7" height="49"/>
-	  <text dx="6" dy="0" font="Virtual DJ" size="10" color="white"/>
-	</cue2>
-</rhythm>
-
-<button action="nothing" pannel="13">
-	  <size width="35" height="180"/>
-	  <pos x="3" y="504"/>
-	  <up x="2" y="3861"/>
-</button>
-
-<button action="nothing" pannel="12">
-	  <size width="35" height="180"/>
-	  <pos x="3" y="504"/>
-	  <up x="3" y="504"/>
-</button>
 
 
 ------------------ ZOOM BUTTONS -------------------------------------------------------------------
@@ -272,35 +129,35 @@
 <button action="zoom" value="0"> 
     <size width="23" height="13"/> 
     <pos x="369" y="7"/> 
-    //over x="530" y="1785"/> 
+    <over x="530" y="1785"/> 
     <down x="504" y="1785"/> 
 </button>
 
 <button action="zoom" value="-64"> 
     <size width="23" height="13"/> 
     <pos x="344" y="7"/> 
-    //over x="530" y="1801"/> 
+    <over x="530" y="1801"/> 
     <down x="504" y="1801"/> 
 </button>
 
 <button action="zoom" value="reset"> 
     <size width="23" height="13"/> 
     <pos x="319" y="7"/> 
-    //over x="530" y="1833"/> 
+    <over x="530" y="1833"/> 
     <down x="504" y="1833"/> 
 </button>
 
 <button action="zoom" value="+64"> 
     <size width="23" height="13"/> 
     <pos x="294" y="7"/> 
-    //over x="530" y="1817"/> 
+    <over x="530" y="1817"/> 
     <down x="504" y="1817"/> 
 </button>
 
 <button action="zoom" value="4096"> 
     <size width="23" height="13"/> 
     <pos x="269" y="7"/> 
-    //over x="477" y="1817"/> 
+    <over x="477" y="1817"/> 
     <down x="477" y="1801"/> 
 </button>
 
@@ -313,30 +170,32 @@
 <button action="adjust_cbg4" value="-1"> 
     <size width="23" height="13"/> 
     <pos x="178" y="7"/> 
-    //over x="647" y="1540"/> 
+    <over x="647" y="1540"/> 
     <down x="621" y="1540"/> 
 </button>
 
 <button action="adjust_cbg4" value="+1"> 
     <size width="23" height="13"/> 
     <pos x="203" y="7"/> 
-    //over x="647" y="1508"/> 
+    <over x="647" y="1508"/> 
     <down x="621" y="1508"/> 
 </button> 
 
 <button action="adjust_cbg" value="-32"> 
     <size width="23" height="13"/> 
     <pos x="128" y="7"/> 
-    //over x="647" y="1524"/> 
+    <over x="647" y="1524"/> 
     <down x="621" y="1524"/> 
 </button>
 
 <button action="adjust_cbg" value="+32"> 
     <size width="23" height="13"/> 
     <pos x="153" y="7"/> 
-    //over x="647" y="1492"/> 
+    <over x="647" y="1492"/> 
     <down x="621" y="1492"/>
 </button>
+
+
 
 
 ------------------ SAMPLES ------------------------------------------------------------------------
@@ -452,20 +311,13 @@
     <down x="741" y="1001" nb="12"/>
 </visual>
 
-<visual chan="both" source="beat" type="transparent" pannel="10">
-    <size width="120" height="77"/>
-    <pos x="417" y="5"/>
-    <up x="417" y="4137"/>
-    <down x="770" y="2220"/>
-</visual>
-
 <visual chan="both" source="beat" type="transparent">
-    <size width="67" height="16"/>
+    <size width="67" height="18"/>
     <pos x="6" y="6"/>
     <down x="6" y="1447"/>
 </visual>
 
-<visual chan="both" source="beat" type="transparent" pannel="12">
+<visual chan="both" source="beat" type="transparent">
     <size width="29" height="9"/>
     <pos x="853" y="756"/>
     <down x="853" y="1014"/>
@@ -554,14 +406,14 @@
 
 
 
-<comment> 
+ 
 <textzone resetcounter="true">
     <size width="97" height="10"/>
-    <pos x="428" y="7"/>
-    <text font="tahoma" size="11" weight="bold" color="gray" align="center" format="%0,0%fullhour"/>
-    <text2 font="tahoma" size="11" weight="bold" color="lightgray" align="center" format="%0,0%counter"/>
+    <pos x="463" y="191"/>
+    <text font="tahoma" size="11" weight="bold" color="#6495ED" align="center" format="%0,0%fullhour"/>
+    <text2 font="tahoma" size="11" weight="bold" color="#A5E6FF" align="center" format="%0,0%counter"/>
 </textzone>	
-</comment>
+
 
 
 
@@ -633,31 +485,6 @@
     <up x="264" y="1886"/>
 </button>
 
-<button action="crossfader_behavior" value="2" pannel="6">
-    <size width="22" height="9"/>
-    <pos x="275" y="486"/>
-    <up x="271" y="1915"/>
-    <down x="271" y="1842"/>
-    <selected x="271" y="1842"/>
-</button>
-
-<button action="crossfader_behavior" value="1" pannel="6">
-    <size width="22" height="9"/>
-    <pos x="303" y="486"/>
-    <up x="299" y="1915"/>
-    <down x="299" y="1842"/>
-    <selected x="299" y="1842"/>
-</button>
-
-<button action="crossfader_behavior" value="0" pannel="6">
-    <size width="22" height="9"/>
-    <pos x="331" y="486"/>
-    <up x="327" y="1915"/>
-    <down x="327" y="1842"/>
-    <selected x="327" y="1842"/>
-</button>
-
-
 <slider action="crossfader" orientation="horizontal" dblclick="reset" rightclick="temporary" pannel="5">
     <size width="110" height="43"/>
     <pos x="456" y="448"/>
@@ -702,50 +529,11 @@
 </button>
 
 <button action="mix">
-    <size width="45" height="11"/>
-    <pos x="466" y="256"/>
-    <selected x="466" y="2519"/>
+    <size width="31" height="13"/>
+    <pos x="495" y="282"/>
+    <selected x="670" y="1613"/>
 </button>
 
-<button action="master_tempo" value="0">
-    <size width="22" height="11"/>
-    <pos x="487" y="89"/>
-    <selected x="472" y="2501"/>
-</button>
-
-<button action="video_open" value="0" rigthclick="video_open" value="-1">
-    <size width="22" height="11"/>
-    <pos x="514" y="89"/>
-    <selected x="496" y="2501"/>
-    <down x="496" y="2501"/>
-</button>
-
-<button action="record">
-    <size width="22" height="11"/>
-    <pos x="512" y="256"/>
-    <down x="542" y="1519"/>
-    <selected x="542" y="1519"/>
-</button>
-
-<button action="record_cut">
-    <size width="21" height="11"/> 
-    <pos x="536" y="256"/> 
-    <down x="566" y="1519"/> 
-</button>
-
-<button action="timecode_active" chan="1">
-    <size width="44" height="11"/> 
-    <pos x="466" y="192"/> 
-    <down x="466" y="1849"/> 
-    <selected x="466" y="1849"/> 
-</button>
-
-<button action="timecode_active" chan="2">
-    <size width="44" height="11"/> 
-    <pos x="513" y="192"/> 
-    <down x="466" y="1849"/> 
-    <selected x="466" y="1849"/> 
-</button>
 
 
 
@@ -768,39 +556,35 @@
     <pos x="6" y="6"/>
 </grabzone>
 
-<button action="menu" value="0" pannel="12">
-    <size width="20" height="23"/>
-    <pos x="10" y="522"/>
-    <down x="1004" y="801"/>
-    <selected x="1004" y="801"/>
-    <standby x="1004" y="828"/>
+<button action="menu" value="0">
+    <size width="18" height="21"/>
+    <pos x="11" y="522"/>
+    <down x="1005" y="801"/>
+    <selected x="1005" y="801"/>
 </button>
 
-<button action="menu" value="1" pannel="12">
-    <size width="20" height="23"/>
-    <pos x="10" y="563"/>
-    <down x="1004" y="801"/>
-    <selected x="1004" y="801"/>
-    <standby x="1004" y="828"/>
+<button action="menu" value="3">
+    <size width="18" height="21"/>
+    <pos x="11" y="563"/>
+    <down x="1005" y="801"/>
+    <selected x="1005" y="801"/>
 </button>
 
-<button action="menu" value="2" pannel="12">
-    <size width="20" height="23"/>
-    <pos x="10" y="604"/>
-    <down x="1004" y="801"/>
-    <selected x="1004" y="801"/>
-    <standby x="1004" y="828"/>
+<button action="menu" value="2">
+    <size width="18" height="21"/>
+    <pos x="11" y="604"/>
+    <down x="1005" y="801"/>
+    <selected x="1005" y="801"/>
 </button>
 
-<button action="menu" value="3" pannel="12">
-    <size width="20" height="23"/>
-    <pos x="10" y="645"/>
-    <down x="1004" y="801"/>
-    <selected x="1004" y="801"/>
-    <standby x="1004" y="828"/>
+<button action="menu" value="4">
+    <size width="18" height="21"/>
+    <pos x="11" y="645"/>
+    <down x="1005" y="801"/>
+    <selected x="1005" y="801"/>
 </button>
 
-<button action="settings">
+<button action="menu" value="5">
     <size width="18" height="21"/>
     <pos x="11" y="726"/>
     <down x="1005" y="801"/>
@@ -891,16 +675,10 @@
 </visual>
 
 <visual chan="1" type="transparent" source="loop">
-    <size width="56" height="21"/>
+    <size width="27" height="33"/>
     <pos x="110" y="180"/>
     <down x="110" y="940"/>
     <clipmask x="110" y="975"/>
-</visual>
-
-<visual chan="1" type="transparent" source="loop">
-    <size width="17" height="10"/>
-    <pos x="115" y="202"/>
-    <down x="86" y="846"/>
 </visual>
 
 <visual chan="1" type="transparent" source="arm">
@@ -914,10 +692,6 @@
 
 
 ------------------ SCRATCH JOGWHEEL 1 -------------------------------------------------------------
-
-
-
-
 
 <pannel visible="yes" id="1" group="1">
     <size width="144" height="144"/>
@@ -1118,7 +892,7 @@
 
 <textzone chan="1" rightclick="edit_cuename" rightclickvalue="1" pannel="5">
     <size width="34" height="9"/>
-    <pos x="12" y="487"/>
+    <pos x="10" y="487"/>
     <text font="tahoma" size="11" color="white" align="right" format="%Ptocue1"/>
     <text2 font="tahoma" size="11" color="white" align="right" format="%Pcue1"/>
 </textzone>
@@ -1146,7 +920,7 @@
 
 <textzone chan="1" rightclick="edit_cuename" rightclickvalue="5" pannel="5">
     <size width="34" height="9"/>
-    <pos x="158" y="487"/>
+    <pos x="157" y="487"/>
     <text font="tahoma" size="11" color="white" align="right" format="%Ptocue5"/>
     <text2 font="tahoma" size="11" color="white" align="right" format="%Pcue5"/>
 </textzone>
@@ -1416,12 +1190,6 @@
     <text2 font="tahoma" size="11" color="white" align="right" format="%Pcue9"/>
 </textzone>
 
-<textzone chan="1" rightclick="loop" rightclickvalue="0">
-	<size width="22" height="10"/>
-	<pos x="142" y="202"/>
-	<text font="Virtual DJ" size="10" color="cyan" align="center" format="%loop"/>
-</textzone>
-
 
 
 
@@ -1484,14 +1252,14 @@
     <clipmask x="577" y="1717"/>
 </slider>
 
-<button action="pitch_bend" value="-256_temporary" chan="1" rightclick="-1024_temporary">
+<button action="skip_beat" value="-1" rightclick="-2" chan="1">
     <size width="13" height="42"/>
     <pos x="185" y="308"/>
     <down x="185" y="308"/>
     <over x="399" y="1000"/>
 </button>
 
-<button action="pitch_bend" value="+256_temporary" chan="1" rightclick="+1024_temporary">
+<button action="skip_beat" value="+1" rightclick="+2" chan="1">
     <size width="15" height="42"/>
     <pos x="381" y="310"/>
     <down x="381" y="310"/>
@@ -1542,7 +1310,7 @@
     <pos x="196" y="198"/>
 </button>
 
-<button chan="1" action="beat_juggle" value="0" rightclick="temporary">
+<button chan="2" action="sync">
     <size width="35" height="31"/>
     <pos x="245" y="198"/>
 </button>
@@ -1580,6 +1348,11 @@
     <reset value="50"/>
 </slider>
 
+<button action="sync" chan="1">
+    <size width="13" height="21"/>
+    <pos x="468" y="304"/>
+    <down x="466" y="1744"/>
+</button>
 
 
 ------------------ BUTTON SELECT ------------------------------------------------------------------
@@ -1595,33 +1368,6 @@
     <down x="81" y="801"/>
 </button>
 
-<button action="select" chan="1">
-    <size width="234" height="2"/>
-    <pos x="172" y="181"/>
-    <selected x="386" y="873"/>
-    <down x="386" y="873"/>
-</button>
-
-<button action="select" chan="1">
-    <size width="234" height="2"/>
-    <pos x="172" y="416"/>
-    <selected x="386" y="1108"/>
-    <down x="386" y="1108"/>
-</button>
-
-<button action="select" chan="1">
-    <size width="2" height="236"/>
-    <pos x="172" y="181"/>
-    <selected x="386" y="873"/>
-    <down x="386" y="873"/>
-</button>
-
-<button action="select" chan="1">
-    <size width="1" height="236"/>
-    <pos x="406" y="181"/>
-    <selected x="386" y="873"/>
-    <down x="386" y="873"/>
-</button>
 
 
 
@@ -1986,27 +1732,22 @@
 
 <button action="effect" value="1" chan="1" rightclick="temporary">
     <size width="13" height="21"/>
-    <pos x="468" y="304"/>
+    <pos x="468" y="344"/>
     <selected x="451" y="1744"/>	
 </button>
  
 <button action="effect" value="2" chan="1" rightclick="temporary">
     <size width="13" height="21"/>
-    <pos x="468" y="326"/>
+    <pos x="468" y="366"/>
     <selected x="451" y="1766"/>
 </button>
 
 <button action="effect" value="3" chan="1" rightclick="temporary">
     <size width="13" height="21"/>
-    <pos x="468" y="348"/>
+    <pos x="468" y="388"/>
     <selected x="451" y="1788"/>
 </button>
 
-<button action="auto_scratch" chan="1">
-    <size width="13" height="21"/>
-    <pos x="468" y="388"/>
-    <selected x="466" y="1744"/>
-</button>
 
 
 
@@ -2015,20 +1756,16 @@
 
 
 
-<button action="loop" chan="1" rightclick="-1">
-    <size width="46" height="16"/>
-    <pos x="115" y="183"/>
-    <selected x="115" y="183"/>
-    <down x="115" y="182"/>
-    <mouserect x="115" y="183" width="23" height="16"/>
+<button action="loop" value="0" chan="1">
+    <size width="18" height="25"/>
+    <pos x="115" y="186"/>
+    <down x="328" y="877"/>
 </button>
 
-<button action="loop" chan="1" rightclick="+1">
-    <size width="46" height="16"/>
-    <pos x="115" y="183"/>
-    <selected x="115" y="183"/>
-    <down x="115" y="182"/>
-    <mouserect x="138" y="183" width="23" height="16"/>
+<button action="loop" value="-2" chan="1" rightclick="temporary">
+    <size width="16" height="20"/>
+    <pos x="143" y="186"/>
+    <selected x="357" y="877"/>
 </button>
 
 <button action="loop" value="1" chan="1" rightclick="temporary">
@@ -2091,7 +1828,7 @@
     <down x="80" y="238"/>
 </button>
 
-<slider action="loop_move" chan="1" orientation="round" relative="true" mouse="circ">
+<slider action="loop_in" chan="1" orientation="round" relative="true" mouse="circ">
     <size width="20" height="21"/>
     <pos x="56" y="211"/>
   <fader sensibility="4096">
@@ -2187,16 +1924,10 @@
 </visual>
 
 <visual chan="2" type="transparent" source="loop">
-    <size width="56" height="21"/>
+    <size width="27" height="33"/>
     <pos x="569" y="180"/>
     <down x="110" y="940"/>
     <clipmask x="110" y="975"/>
-</visual>
-
-<visual chan="2" type="transparent" source="loop">
-    <size width="17" height="10"/>
-    <pos x="574" y="202"/>
-    <down x="86" y="846"/>
 </visual>
 
 <visual chan="2" type="transparent" source="arm">
@@ -2423,35 +2154,35 @@
 
 <textzone chan="2" rightclick="edit_cuename" rightclickvalue="1" pannel="5">
     <size width="34" height="9"/>
-    <pos x="835" y="487"/>
+    <pos x="832" y="487"/>
     <text font="tahoma" size="11" color="white" align="right" format="%Ptocue1"/>
     <text2 font="tahoma" size="11" color="white" align="right" format="%Pcue1"/>
 </textzone>
 
 <textzone chan="2" rightclick="edit_cuename" rightclickvalue="2" pannel="5">
     <size width="34" height="9"/>
-    <pos x="871" y="487"/>
+    <pos x="869" y="487"/>
     <text font="tahoma" size="11" color="white" align="right" format="%Ptocue2"/>
     <text2 font="tahoma" size="11" color="white" align="right" format="%Pcue2"/>
 </textzone>
 
 <textzone chan="2" rightclick="edit_cuename" rightclickvalue="3" pannel="5">
     <size width="34" height="9"/>
-    <pos x="907" y="487"/>
+    <pos x="906" y="487"/>
     <text font="tahoma" size="11" color="white" align="right" format="%Ptocue3"/>
     <text2 font="tahoma" size="11" color="white" align="right" format="%Pcue3"/>
 </textzone>
 
 <textzone chan="2" rightclick="edit_cuename" rightclickvalue="4" pannel="5">
     <size width="34" height="9"/>
-    <pos x="944" y="487"/>
+    <pos x="942" y="487"/>
     <text font="tahoma" size="11" color="white" align="right" format="%Ptocue4"/>
     <text2 font="tahoma" size="11" color="white" align="right" format="%Pcue4"/>
 </textzone>
 
 <textzone chan="2" rightclick="edit_cuename" rightclickvalue="5" pannel="5">
     <size width="34" height="9"/>
-    <pos x="981" y="487"/>
+    <pos x="979" y="487"/>
     <text font="tahoma" size="11" color="white" align="right" format="%Ptocue5"/>
     <text2 font="tahoma" size="11" color="white" align="right" format="%Pcue5"/>
 </textzone>
@@ -2720,12 +2451,6 @@
     <text2 font="tahoma" size="11" color="white" align="right" format="%Pcue9"/>
 </textzone>
 
-<textzone chan="2" rightclick="loop" rightclickvalue="0">
-	<size width="22" height="10"/>
-	<pos x="601" y="202"/>
-	<text font="Virtual DJ" size="10" color="cyan" align="center" format="%loop"/>
-</textzone>
-
 
 
 
@@ -2767,14 +2492,14 @@
     <over x="588" y="1044"/>
 </button>
 
-<button action="pitch_bend" value="-256_temporary" chan="2" rightclick="-1024_temporary">
+<button action="skip_beat" value="-1" rightclick="-2" chan="2">
     <size width="13" height="40"/>
     <pos x="643" y="309"/>
     <down x="643" y="309"/>
     <over x="399" y="1000"/>
 </button>
 
-<button action="pitch_bend" value="+256_temporary" chan="2" rightclick="+1024_temporary">
+<button action="skip_beat" value="+1" rightclick="+2" chan="2">
     <size width="15" height="42"/>
     <pos x="840" y="310"/>
     <down x="840" y="310"/>
@@ -2825,7 +2550,7 @@
     <pos x="654" y="198"/>
 </button>
 
-<button action="beat_juggle" value="0" rightclick="temporary" chan="2">
+<button action="sync" chan="1">
     <size width="35" height="31"/>
     <pos x="703" y="198"/>
 </button>
@@ -2863,6 +2588,12 @@
     <reset value="50"/>
 </slider>
 
+<button action="sync" chan="2">
+    <size width="13" height="21"/>
+    <pos x="542" y="304"/>
+    <down x="466" y="1744"/>
+</button>
+
 
 
 
@@ -2878,33 +2609,6 @@
     <down x="81" y="801"/>
 </button>
 
-<button action="select" chan="2">
-    <size width="234" height="2"/>
-    <pos x="631" y="181"/>
-    <selected x="386" y="873"/>
-    <down x="386" y="873"/>
-</button>
-
-<button action="select" chan="2">
-    <size width="234" height="2"/>
-    <pos x="631" y="416"/>
-    <selected x="386" y="1108"/>
-    <down x="386" y="1108"/>
-</button>
-
-<button action="select" chan="2">
-    <size width="2" height="236"/>
-    <pos x="631" y="181"/>
-    <selected x="386" y="873"/>
-    <down x="386" y="873"/>
-</button>
-
-<button action="select" chan="2">
-    <size width="1" height="236"/>
-    <pos x="864" y="181"/>
-    <selected x="386" y="873"/>
-    <down x="386" y="873"/>
-</button>
 
 
 ------------------ SONG POSITION CHANNEL 2 --------------------------------------------------------
@@ -3264,28 +2968,21 @@
 
 <button action="effect" value="1" chan="2" rightclick="temporary">
     <size width="13" height="21"/>
-    <pos x="542" y="304"/>
+    <pos x="542" y="344"/>
     <selected x="451" y="1744"/>
 </button>
 
 <button action="effect" value="2" chan="2" rightclick="temporary">
     <size width="13" height="21"/>
-    <pos x="542" y="326"/>
+    <pos x="542" y="366"/>
     <selected x="451" y="1766"/>
 </button>
 
 <button action="effect" value="3" chan="2" rightclick="temporary">
     <size width="13" height="21"/>
-    <pos x="542" y="348"/>
+    <pos x="542" y="388"/>
     <selected x="451" y="1788"/>
 </button>
-
-<button action="auto_scratch" chan="2">
-    <size width="13" height="21"/>
-    <pos x="542" y="388"/>
-    <down x="466" y="1744"/>
-</button>
-
 
 
 
@@ -3294,20 +2991,16 @@
 
 
 
-<button action="loop" chan="2" rightclick="-1">
-    <size width="46" height="16"/>
-    <pos x="574" y="183"/>
-    <selected x="574" y="183"/>
-    <down x="574" y="182"/>
-    <mouserect x="574" y="183" width="23" height="16"/>
+<button action="loop" value="0" chan="2">
+    <size width="17" height="25"/>
+    <pos x="574" y="186"/>
+    <down x="328" y="877"/>
 </button>
 
-<button action="loop" chan="2" rightclick="+1">
-    <size width="46" height="16"/>
-    <pos x="574" y="183"/>
-    <selected x="574" y="183"/>
-    <down x="574" y="182"/>
-    <mouserect x="596" y="183" width="23" height="16"/>
+<button action="loop" value="-2" chan="2" rightclick="temporary">
+    <size width="16" height="25"/>
+    <pos x="602" y="186"/>
+    <selected x="357" y="877"/>
 </button>
 
 <button action="loop" value="1" chan="2" rightclick="temporary">
@@ -3370,7 +3063,7 @@
     <down x="952" y="238"/>
 </button>
 
-<slider action="loop_move" chan="2" orientation="round" relative="true" mouse="circ">
+<slider action="loop_in" chan="2" orientation="round" relative="true" mouse="circ">
     <size width="20" height="21"/>
     <pos x="928" y="211"/>
   <fader sensibility="4096">
