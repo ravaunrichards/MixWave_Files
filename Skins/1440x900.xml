@@ -1,0 +1,4159 @@
+<Skin name="VirtualDJ 7 - 4 Full Decks 4 Colors" version="7" width="1440" height="900" nbdecks="4">
+<copyright>- (c)2010 - Atomix Productions -</copyright>
+
+************************************************************
+  Top Part (close open config etc) 
+************************************************************
+
+<grabzone>
+	<size width="1152" height="28"></size>
+	<pos x="0" y="0"></pos>
+</grabzone>
+<logo os="pc">
+  <size width="68" height="17"></size>
+  <pos x="12" y="6"></pos>
+</logo>
+<logo os="mac">
+  <size width="68" height="17"></size>
+  <pos x="1352" y="6"></pos>
+</logo>
+<button action="settings" visible="force">
+	<size width="65" height="21"></size>
+	<pos x="1186" y="0"></pos>
+	<over x="+0" y="+1301"></over>	
+	<selected x="+0" y="+1301"></selected>
+	<down x="+0" y="+1300"></down>
+		<up x="+0" y="+1814"/>
+</button>
+<textzone>
+	<pos x="141" y="7"/>
+	<size width="79" height="20"/>
+	<text font="LCD" size="16" align="center" weight="bold" color="#d1d3d4" format="%fullhour"/>
+	<text2 font="LCD" size="16" align="center" weight="bold" color="#d1d3d4" format="%hour12"/>
+</textzone>
+<visual type="linear" source="get cpu" orientation="horizontal">
+	<size width="145" height="8"/>
+	<pos x="331" y="11"/>
+	<down x="+0" y="+1301"/>	
+</visual>
+
+Microphone
+-------------
+<pannel id="nomic" group="mic" visible="get hasmic ? off : on">
+	<size width="55" height="25"/>
+	<pos x="1114" y="2"/>
+	<up x="+0" y="+0"/>
+	<up x="+0" y="+0"/>
+</pannel>
+<pannel id="hasmic" group="mic" visible="get hasmic">
+	<size width="55" height="25"/>
+	<pos x="1119" y="2"/>
+	<up x="+0" y="+0"/>
+	<up x="+0" y="+0"/>
+</pannel>
+
+<button pannel="hasmic" action="mic" visible="force" >
+	<pos x="1119" y="5"/>
+	<size width="23" height="19"/>
+  <over x="170" y="1305"/>
+  <down x="196" y="1305"/>
+  <up x="222" y="1305"/>
+  <selected x="196" y="1305"/>
+</button>
+
+<slider pannel="hasmic" action="mic_volume" orientation="round">
+	<pos x="1150" y="2"/>
+	<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+		<up x="127" y="3130"/>
+	<down x="127" y="3130"/>
+	<fader anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider>
+
+
+ --- Minimize ---
+ <button os="pc" action="minimize">
+	<pos x="1322" y="0"/>
+	<size width="32" height="20"/>
+	<over x="+0" y="+1301"/>
+	<down x="+0" y="+1301"/>
+		<up x="+0" y="+1814"/>
+</button>
+
+--- Maximize ---
+<button os="pc" action="maximize" rightclick="maximize off">
+	<pos x="1353" y="0"/>
+	<size width="32" height="20"/>
+	<over x="+0" y="+1301"/>
+	<down x="+0" y="+1301"/>
+		<up x="+0" y="+1814"/>
+</button>
+
+--- Close ---
+<button os="pc" action="close">
+	<pos x="1385" y="0"/>
+	<size width="45" height="20"/>
+	<over x="+0" y="+1301"/>
+	<down x="+0" y="+1301"/>
+	<up x="+0" y="+1814"/>
+</button>
+
+
+ --- Minimize ---
+ <button os="mac" action="minimize">
+	<pos x="33" y="5"/>
+	<size width="21" height="21"/>
+	<over x="977" y="1818"/>
+	<down x="977" y="1818"/>
+	<up x="1058" y="1818" />
+</button>
+
+--- Maximize ---
+<button os="mac" action="maximize" rightclick="maximize off">
+	<pos x="54" y="5"/>
+	<size width="21" height="21"/>
+		<over x="1002" y="1818"/>
+	<down x="1002" y="1818"/>
+	<up x="1083" y="1818" />
+</button>
+
+--- Close ---
+<button os="mac" action="close">
+	<pos x="11" y="5"/>
+	<size width="21" height="21"/>
+	<over x="952" y="1818"/>
+	<down x="952" y="1818"/>
+	<up x="1033" y="1818" />
+</button>
+
+
+BEATKEEPER
+------------------------------------------------------------
+
+<button action="deck 1 goto_bar 1">
+	<size width="25" height="7"></size>
+	<pos x="602" y="6"></pos>
+	<over x="+0" y="+1863"></over>	
+	<selected x="+0" y="+1301"></selected>
+</button>
+<button action="deck 1 goto_bar 2">
+	<size width="25" height="7"></size>
+	<pos x="633" y="6"></pos>
+	<over x="+0" y="+1863"></over>	
+	<selected x="+0" y="+1301"></selected>
+</button>
+<button action="deck 1 goto_bar 3">
+	<size width="25" height="7"></size>
+	<pos x="663" y="6"></pos>
+	<over x="+0" y="+1863"></over>	
+	<selected x="+0" y="+1301"></selected>
+</button>
+<button action="deck 1 goto_bar 4">
+	<size width="25" height="7"></size>
+	<pos x="694" y="6"></pos>
+	<over x="+0" y="+1863"></over>	
+	<selected x="+0" y="+1301"></selected>
+</button>
+
+<button action="deck 3 goto_bar 1">
+	<size width="25" height="7"></size>
+	<pos x="602" y="17"></pos>
+	<over x="+0" y="+1863"></over>	
+	<selected x="+0" y="+1301"></selected>
+</button>
+<button action="deck 3 goto_bar 2">
+	<size width="25" height="7"></size>
+	<pos x="633" y="17"></pos>
+	<over x="+0" y="+1863"></over>	
+	<selected x="+0" y="+1301"></selected>
+</button>
+<button action="deck 3 goto_bar 3">
+	<size width="25" height="7"></size>
+	<pos x="663" y="17"></pos>
+	<over x="+0" y="+1863"></over>	
+	<selected x="+0" y="+1301"></selected>
+</button>
+<button action="deck 3 goto_bar 4">
+	<size width="25" height="7"></size>
+	<pos x="694" y="17"></pos>
+	<over x="+0" y="+1863"></over>	
+	<selected x="+0" y="+1301"></selected>
+</button>
+
+
+
+<button action="deck 2 goto_bar 1">
+	<size width="25" height="7"></size>
+	<pos x="722" y="6"></pos>
+	<over x="+0" y="+1863"></over>	
+	<selected x="+0" y="+1301"></selected>
+</button>
+<button action="deck 2 goto_bar 2">
+	<size width="25" height="7"></size>
+	<pos x="754" y="6"></pos>
+	<over x="+0" y="+1863"></over>	
+	<selected x="+0" y="+1301"></selected>
+</button>
+<button action="deck 2 goto_bar 3">
+	<size width="25" height="7"></size>
+	<pos x="783" y="6"></pos>
+	<over x="+0" y="+1863"></over>	
+	<selected x="+0" y="+1301"></selected>
+</button>
+<button action="deck 2 goto_bar 4">
+	<size width="25" height="7"></size>
+	<pos x="815" y="6"></pos>
+	<over x="+0" y="+1863"></over>	
+	<selected x="+0" y="+1301"></selected>
+</button>
+
+<button action="deck 4 goto_bar 1">
+	<size width="25" height="7"></size>
+	<pos x="722" y="17"></pos>
+	<over x="+0" y="+1863"></over>	
+	<selected x="+0" y="+1301"></selected>
+</button>
+<button action="deck 4 goto_bar 2">
+	<size width="25" height="7"></size>
+	<pos x="754" y="17"></pos>
+	<over x="+0" y="+1863"></over>	
+	<selected x="+0" y="+1301"></selected>
+</button>
+<button action="deck 4 goto_bar 3">
+	<size width="25" height="7"></size>
+	<pos x="783" y="17"></pos>
+	<over x="+0" y="+1863"></over>	
+	<selected x="+0" y="+1301"></selected>
+</button>
+<button action="deck 4 goto_bar 4">
+	<size width="25" height="7"></size>
+	<pos x="815" y="17"></pos>
+	<over x="+0" y="+1863"></over>	
+	<selected x="+0" y="+1301"></selected>
+</button>
+
+
+
+
+************************************************************
+  BROWSER
+************************************************************
+	<browser>
+		<size width="1415" height="394" />
+		<pos x="12" y="492"></pos>
+		<text font="Segoe" size="16"  color="#ffffff" selected="#678930" stripes="#171717"/>
+		<options font="Segoe" size="14" color="#000000" over="#000000"/>
+		<widgets font="Segoe" size="14" color="#ffffff"
+			facecolor="#2E2E2E"
+			lightcolor="#2E2E2E" 
+			shadowcolor="#2E2E2E" 
+			darkshadowcolor="transparent" 
+			highlightcolor="transparent" 
+			trackcolor1="transparent" 
+			trackcolor2="transparent" />
+	</browser>	
+<tooltip font="Segoe" size="13" color="#FFFFFF" back="#000000" shortcut="#808080" />
+--- Browser ---
+<button action="page 'browser'">
+	<pos x="487" y="473"/>
+	<size width="110" height="18"/>
+	<selected x="+1" y="+1301"/>
+	<over x="+1" y="+1863"/>
+	<tooltip>Show Browser</tooltip>
+</button>
+
+--- Sampler ---
+<button action="page 'sampler'">
+	<pos x="608" y="473"/>
+	<size width="110" height="18"/>
+	<selected x="+1" y="+1301"/>
+	<over x="+1" y="+1863"/>
+	<tooltip>Show Sampler</tooltip>
+</button>
+
+--- Effects ---
+<button action="page 'effects'">
+	<pos x="727" y="473"/>
+	<size width="110" height="18"/>
+	<selected x="+1" y="+1301"/>
+	<over x="+1" y="+1863"/>
+	<tooltip>Show Effects</tooltip>
+</button>
+
+--- Recording ---
+<button action="page 'record'">
+	<pos x="848" y="473"/>
+	<size width="110" height="18"/>
+	<selected x="+1" y="+1301"/>
+	<over x="+1" y="+1863"/>
+	<tooltip>Show Recording Options</tooltip>
+</button>
+************************************************************
+  STATUSBAR
+************************************************************
+<textzone>
+	<pos x="1037" y="473"/>
+	<size width="390" height="18"/>
+	<text font="Arial" size="13" align="right" color="#d1d3d4" format="%status"/>
+</textzone>
+************************************************************
+  DROPZONES
+************************************************************
+<dropzone chan="1">
+	<size width="569" height="172"></size>
+	<pos x="15" y="118"></pos>
+</dropzone>
+<dropzone chan="2">
+	<size width="569" height="172"></size>
+	<pos x="863" y="118"></pos>
+</dropzone>
+<dropzone chan="3">
+	<size width="569" height="172"></size>
+	<pos x="15" y="294"></pos>
+</dropzone>
+<dropzone chan="4">
+	<size width="569" height="172"></size>
+	<pos x="863" y="294"></pos>
+</dropzone>
+************************************************************
+  RHYTHM WAVE
+************************************************************
+
+<pannel id="4waves" group="topwave" visible="yes">
+	<size width="1350" height="79"/>
+	<pos x="45" y="29"/>
+  <down x="+0" y="+1863"/>
+  <up x="+0" y="+1863"/>
+  <selected x="+0" y="+1863"/>
+</pannel>
+<pannel id="2waves" group="topwave" visible="no">
+	<size width="1350" height="79"/>
+	<pos x="45" y="29"/>
+  <down x="+0" y="+1863"/>
+  <up x="+0" y="+1863"/>
+  <selected x="+0" y="+1863"/>
+</pannel>
+<pannel id="inverted" group="topwave" visible="no">
+	<size width="1350" height="79"/>
+	<pos x="45" y="29"/>
+		  <down x="+0" y="+1863"/>
+  <up x="+0" y="+1863"/>
+  <selected x="+0" y="+1863"/>
+</pannel>
+<pannel id="double" group="topwave" visible="no">
+	<size width="1350" height="79"/>
+	<pos x="45" y="29"/>
+		  <down x="+0" y="+1863"/>
+  <up x="+0" y="+1863"/>
+  <selected x="+0" y="+1863"/>
+</pannel>
+<pannel id="topscratch" group="topwave" visible="no">
+	<size width="1350" height="79"/>
+	<pos x="45" y="29"/>
+		  <down x="+0" y="+1863"/>
+  <up x="+0" y="+1863"/>
+  <selected x="+0" y="+1863"/>
+</pannel>
+<pannel id="grouped" group="topwave" visible="no">
+	<size width="1350" height="79"/>
+	<pos x="45" y="29"/>
+		  <down x="+0" y="+1863"/>
+  <up x="+0" y="+1863"/>
+  <selected x="+0" y="+1863"/>
+</pannel>
+<pannel id="groupedparts" group="topwave" visible="no">
+	<size width="1350" height="79"/>
+	<pos x="45" y="29"/>
+		  <down x="+0" y="+1863"/>
+  <up x="+0" y="+1863"/>
+  <selected x="+0" y="+1863"/>
+</pannel>
+
+
+2 waves auto left right pannels
+------------------------------
+<pannel pannel="2waves" id="1-2" group="show2" visible="skin_pannel '2waves' on ? deck 1 leftdeck ? deck 2 rightdeck ? deck 1 leftdeck  : no">
+  <pos x="1" y="1"/>
+  <size width="1" height="1"/>
+  <down x="+0" y="+1863"/>
+  <up x="+0" y="+1863"/>
+  <selected x="+0" y="+1863"/>
+</pannel>
+<pannel pannel="2waves" id="1-4" group="show2" visible="skin_pannel '2waves' on ? deck 1 leftdeck ? deck 4 rightdeck ? deck 4 rightdeck : no">
+  <pos x="1" y="1"/>
+  <size width="1" height="1"/>
+  <down x="+0" y="+1863"/>
+  <up x="+0" y="+1863"/>
+  <selected x="+0" y="+1863"/>
+</pannel>
+<pannel pannel="2waves" id="3-2" group="show2" visible="skin_pannel '2waves' on ? deck 3 leftdeck ? deck 2 rightdeck ? deck 3 leftdeck  : no">
+  <pos x="1" y="1"/>
+  <size width="1" height="1"/>
+  <down x="+0" y="+1863"/>
+  <up x="+0" y="+1863"/>
+  <selected x="+0" y="+1863"/>
+</pannel>
+<pannel pannel="2waves" id="3-4" group="show2" visible="skin_pannel '2waves' on ? deck 3 leftdeck ? deck 4 rightdeck ? deck 4 rightdeck : no">
+  <pos x="1" y="1"/>
+  <size width="1" height="1"/>
+   <down x="+0" y="+1863"/>
+  <up x="+0" y="+1863"/>
+  <selected x="+0" y="+1863"/>
+</pannel>
+
+Top scratch auto left right pannels
+------------------------------
+<pannel pannel="topscratch" id="l1" group="showscratch1" visible="skin_pannel 'topscratch' on ? deck 1 leftdeck  ? deck 1 leftdeck  : no">
+  <pos x="1" y="1"/>
+  <size width="1" height="1"/>
+  <down x="+0" y="+1863"/>
+  <up x="+0" y="+1863"/>
+  <selected x="+0" y="+1863"/>
+</pannel>
+<pannel pannel="topscratch" id="r2" group="showscratch2" visible="skin_pannel 'topscratch' on ? deck 2 rightdeck  ? deck 2 rightdeck : no">
+  <pos x="1" y="1"/>
+  <size width="1" height="1"/>
+  <down x="+0" y="+1863"/>
+  <up x="+0" y="+1863"/>
+  <selected x="+0" y="+1863"/>
+</pannel>
+<pannel pannel="topscratch" id="l3" group="showscratch1" visible="skin_pannel 'topscratch' on ? deck 3 leftdeck  ? deck 3 leftdeck  : no">
+  <pos x="1" y="1"/>
+  <size width="1" height="1"/>
+  <down x="+0" y="+1863"/>
+  <up x="+0" y="+1863"/>
+  <selected x="+0" y="+1863"/>
+</pannel>
+<pannel pannel="topscratch" id="r4" group="showscratch2" visible="skin_pannel 'topscratch' on ? deck 4 rightdeck  ? deck 4 rightdeck : no">
+  <pos x="1" y="1"/>
+  <size width="1" height="1"/>
+   <down x="+0" y="+1863"/>
+  <up x="+0" y="+1863"/>
+  <selected x="+0" y="+1863"/>
+</pannel>
+
+Grouped waves up and down whole
+------------------------------
+<pannel pannel="grouped" id="rw1" group="realwave" visible="skin_pannel 'grouped' on ? deck 1 leftdeck ? deck 2 rightdeck ? deck 2 rightdeck : no">
+  <pos x="1" y="1"/>
+  <size width="1" height="1"/>
+  <down x="+0" y="+1863"/>
+  <up x="+0" y="+1863"/>
+  <selected x="+0" y="+1863"/>
+</pannel>
+<pannel pannel="grouped" id="rw2" group="realwave" visible="skin_pannel 'grouped' on ? deck 3 leftdeck ? deck 2 rightdeck ? deck 3 leftdeck : no">
+  <pos x="1" y="1"/>
+  <size width="1" height="1"/>
+  <down x="+0" y="+1863"/>
+  <up x="+0" y="+1863"/>
+  <selected x="+0" y="+1863"/>
+</pannel>
+<pannel pannel="grouped" id="rw3" group="realwave" visible="skin_pannel 'grouped' on ? deck 1 leftdeck ? deck 4 rightdeck ? deck 4 rightdeck : no">
+  <pos x="1" y="1"/>
+  <size width="1" height="1"/>
+  <down x="+0" y="+1863"/>
+  <up x="+0" y="+1863"/>
+  <selected x="+0" y="+1863"/>
+</pannel>
+<pannel pannel="grouped" id="rw4" group="realwave" visible="skin_pannel 'grouped' on ? deck 3 leftdeck ? deck 4 rightdeck ? deck 3 leftdeck : no">
+  <pos x="1" y="1"/>
+  <size width="1" height="1"/>
+  <down x="+0" y="+1863"/>
+  <up x="+0" y="+1863"/>
+  <selected x="+0" y="+1863"/>
+</pannel>
+
+
+Grouped waves up and down parts
+------------------------------
+<pannel pannel="groupedparts" id="g1" group="groupedpart1" visible="skin_pannel 'groupedparts' on ? deck 1 leftdeck  ? deck 1 leftdeck  : no">
+	<size width="1" height="1"/>
+	<pos x="1" y="1"/>
+</pannel>
+<pannel pannel="groupedparts" id="g3" group="groupedpart1" visible="skin_pannel 'groupedparts' on ? deck 3 leftdeck  ? deck 3 leftdeck  : no">
+	<size width="1" height="1"/>
+	<pos x="1" y="1"/>
+</pannel>
+<pannel pannel="groupedparts" id="g2" group="groupedpart2" visible="skin_pannel 'groupedparts' on ? deck 2 rightdeck  ? deck 2 rightdeck  : no">
+	<size width="1" height="1"/>
+	<pos x="1" y="1"/>
+</pannel>
+<pannel pannel="groupedparts" id="g4" group="groupedpart2" visible="skin_pannel 'groupedparts' on ? deck 4 rightdeck  ? deck 4 rightdeck  : no">
+	<size width="1" height="1"/>
+	<pos x="1" y="1"/>
+</pannel>
+
+ 
+Pannel selectors
+----------------------------
+<button action="skin_pannel '4waves' on ? skin_pannel '2waves' on : skin_pannel '2waves' on ? skin_pannel 'double' on : skin_pannel 'double' on ? skin_pannel 'inverted' on : skin_pannel 'inverted' on ?  skin_pannel 'grouped' on :  skin_pannel 'grouped' on ?  skin_pannel 'groupedparts' on  :  skin_pannel 'groupedparts' on ?  skin_pannel 'topscratch' on : skin_pannel '4waves' on">
+	<pos x="519" y="6"/>
+	<size width="46" height="17"/>
+<tooltip>Change Waveform</tooltip>	
+</button>
+
+GROUPED REAL WAVE OVERLAPPING
+ chan1_active="#28acff"  chan1="#007ca9"
+ chan2_active="#ed1c24"	 chan2="#7d0607"		
+ chan3_active="#18fe27"  chan3="#067d0d"
+ chan4_active="#ffc935"  chan4="#895c07"
+
+---- ALL decks
+- deck 1+2
+<rhythmzone pannel="rw1" upsidedown="yes">
+	<size width="1350" height="40"/>
+	<pos x="45" y="69"/>
+	<mask x="45" y="1184"/>
+<colors
+ chan1_active="#28acff"  chan1="#007ca9"
+ chan2_active="#ed1c24"	 chan2="#7d0607"	
+/>
+  <grid height="6" width="6" mainwidth="12">
+    <pos y1="102" y2="98"/>
+  </grid>
+</rhythmzone>
+<rhythmzone pannel="rw1" upsidedown="no">
+	<size width="1350" height="40"/>
+	<pos x="45" y="29"/>
+	<mask x="45" y="1184"/>
+<colors	
+ chan1_active="#28acff"  chan1="#007ca9"
+ chan2_active="#ed1c24"	 chan2="#7d0607"		
+/>
+  <cue y="29" height="20">
+	<mask x="821" y="2757" width="15" height="16"/>
+	<text dx="10" dy="0" font="Helvetica" size="13" color="#B0E0FF"/>
+  </cue>
+</rhythmzone>
+
+- deck 3+2
+<rhythmzone pannel="rw2" upsidedown="yes">
+	<size width="1350" height="40"/>
+	<pos x="45" y="69"/>
+	<mask x="45" y="1184"/>
+<colors
+ chan2_active="#ed1c24"	 chan2="#7d0607"
+  chan3_active="#18fe27"  chan3="#067d0d"		
+/>
+  <grid height="6" width="6" mainwidth="12">
+    <pos y2="102" y3="98"/>
+  </grid>
+</rhythmzone>
+<rhythmzone pannel="rw2" upsidedown="no">
+	<size width="1350" height="40"/>
+	<pos x="45" y="29"/>
+	<mask x="45" y="1184"/>
+<colors	
+ chan2_active="#ed1c24"	 chan2="#7d0607"
+  chan3_active="#18fe27"  chan3="#067d0d"		
+/>
+  <cue y="29" height="20">
+	<mask x="821" y="2757" width="15" height="16"/>
+	<text dx="10" dy="0" font="Helvetica" size="13" color="#B0E0FF"/>
+  </cue>
+</rhythmzone>
+
+- deck 1+4
+<rhythmzone pannel="rw3" upsidedown="yes">
+	<size width="1350" height="40"/>
+	<pos x="45" y="69"/>
+	<mask x="45" y="1184"/>
+<colors
+ chan1_active="#28acff"  chan1="#007ca9"
+  chan4_active="#ffc935"  chan4="#895c07"	
+/>
+  <grid height="6" width="6" mainwidth="12">
+    <pos y1="102" y4="98"/>
+  </grid>
+</rhythmzone>
+<rhythmzone pannel="rw3" upsidedown="no">
+	<size width="1350" height="40"/>
+	<pos x="45" y="29"/>
+	<mask x="45" y="1184"/>
+<colors	
+ chan1_active="#28acff"  chan1="#007ca9"
+  chan4_active="#ffc935"  chan4="#895c07"		
+/>
+  <cue y="29" height="16">
+	<mask x="821" y="2757" width="15" height="16"/>
+	<text dx="10" dy="0" font="Helvetica" size="13" color="#B0E0FF"/>
+  </cue>
+</rhythmzone>
+
+- deck 3+4
+<rhythmzone pannel="rw4" upsidedown="yes">
+	<size width="1350" height="40"/>
+	<pos x="45" y="69"/>
+	<mask x="45" y="1184"/>
+<colors
+ chan3_active="#18fe27"  chan3="#067d0d"
+  chan4_active="#ffc935"  chan4="#895c07"	
+/>
+  <grid height="6" width="6" mainwidth="12">
+    <pos y3="102" y4="98"/>
+  </grid>
+</rhythmzone>
+<rhythmzone pannel="rw4" upsidedown="no">
+	<size width="1350" height="40"/>
+	<pos x="45" y="29"/>
+	<mask x="45" y="1184"/>
+<colors	
+ chan3_active="#18fe27"  chan3="#067d0d"
+  chan4_active="#ffc935"  chan4="#895c07"		
+/>
+  <cue y="29" height="20">
+	<mask x="821" y="2757" width="15" height="16"/>
+	<text dx="10" dy="0" font="Helvetica" size="13" color="#B0E0FF"/>
+  </cue>
+</rhythmzone>
+
+
+GROUPED REAL WAVE SINGLE
+ chan1_active="#28acff"  chan1="#007ca9"
+ chan2_active="#ed1c24"	 chan2="#7d0607"		
+ chan3_active="#18fe27"  chan3="#067d0d"
+ chan4_active="#ffc935"  chan4="#895c07"
+---- deck 1
+<rhythmzone pannel="g1" upsidedown="yes">
+	<size width="675" height="40"/>
+	<pos x="45" y="69"/>
+	<mask x="720" y="1330"/>
+		  <down x="45" y="1330"/>
+ 	 <up x="44" y="1330"/>
+  	 <selected x="44" y="1330"/>
+<colors
+ chan1_active="#28acff"  chan1="#28acff"	
+/>
+  <grid height="6" width="6" mainwidth="12">
+    <pos y1="100"/>
+  </grid>
+</rhythmzone>
+
+<rhythmzone pannel="g1" upsidedown="no">
+	<size width="675" height="40"/>
+	<pos x="45" y="29"/>
+	<mask x="720" y="1330"/>
+		  <down x="45" y="1330"/>
+ 	 <up x="44" y="1330"/>
+  	 <selected x="44" y="1330"/>
+<colors	
+ chan1_active="#28acff"  chan1="#28acff"
+/>
+  <cue y="29" height="20">
+	<mask x="821" y="2757" width="15" height="16"/>
+	<text dx="10" dy="0" font="Helvetica" size="13" color="#B0E0FF"/>
+  </cue>
+</rhythmzone>
+---- deck 3
+<rhythmzone pannel="g3" upsidedown="yes">
+	<size width="675" height="40"/>
+	<pos x="45" y="69"/>
+	<mask x="720" y="1330"/>
+		  <down x="42" y="1330"/>
+ 	 <up x="44" y="1330"/>
+  	 <selected x="44" y="1330"/>
+<colors
+ chan3_active="#18fe27"  chan3="#18fe27"
+/>
+  <grid height="6" width="6" mainwidth="12">
+    <pos y3="100"/>
+  </grid>
+</rhythmzone>
+<rhythmzone pannel="g3" upsidedown="no">
+	<size width="675" height="40"/>
+	<pos x="45" y="29"/>
+	<mask x="720" y="1330"/>
+		  <down x="45" y="1330"/>
+ 	 <up x="44" y="1330"/>
+  	 <selected x="44" y="1330"/>
+<colors	
+ chan3_active="#18fe27"  chan3="#18fe27"
+/>
+  <cue y="29" height="20">
+	<mask x="821" y="2757" width="15" height="16"/>
+	<text dx="10" dy="0" font="Helvetica" size="13" color="#B0E0FF"/>
+  </cue>
+</rhythmzone>
+---- deck 2
+<rhythmzone pannel="g2" upsidedown="yes">
+	<size width="675" height="40"/>
+	<pos x="721" y="69"/>
+	<mask x="720" y="1330"/>
+		  <down x="45" y="1330"/>
+ 	 <up x="44" y="1330"/>
+  	 <selected x="44" y="1330"/>
+<colors
+ chan2_active="#ed1c24"	 chan2="#ed1c24"	
+/>
+  <grid height="6" width="6" mainwidth="12">
+    <pos y2="100"/>
+  </grid>
+</rhythmzone>
+<rhythmzone pannel="g2" upsidedown="no">
+	<size width="675" height="40"/>
+	<pos x="721" y="29"/>
+	<mask x="720" y="1330"/>
+		  <down x="42" y="1330"/>
+ 	 <up x="44" y="1330"/>
+  	 <selected x="44" y="1330"/>
+<colors	
+ chan2_active="#ed1c24"	 chan2="#ed1c24"	
+/>
+  <cue y="29" height="20">
+	<mask x="821" y="2757" width="15" height="16"/>
+	<text dx="10" dy="0" font="Helvetica" size="13" color="#B0E0FF"/>
+  </cue>
+</rhythmzone>
+---- deck 4
+<rhythmzone pannel="g4" upsidedown="yes">
+	<size width="675" height="40"/>
+	<pos x="721" y="69"/>
+	<mask x="720" y="1330"/>
+	  <down x="45" y="1330"/>
+  <up x="44" y="1330"/>
+   <selected x="44" y="1330"/>
+<colors
+ chan4_active="#ffc935"  chan4="#ffc935"
+/>
+  <grid height="6" width="6" mainwidth="12">
+    <pos y4="100"/>
+  </grid>
+</rhythmzone>
+<rhythmzone pannel="g4" upsidedown="no">
+	<size width="675" height="40"/>
+	<pos x="721" y="29"/>
+	<mask x="720" y="1330"/>
+	  <down x="45" y="1330"/>
+ 	 <up x="44" y="1330"/>
+  	 <selected x="44" y="1330"/>
+<colors	
+ chan4_active="#ffc935"  chan4="#ffc935"
+/>
+  <cue y="29" height="20">
+	<mask x="821" y="2757" width="15" height="16"/>
+	<text dx="10" dy="0" font="Helvetica" size="13" color="#B0E0FF"/>
+  </cue>
+</rhythmzone>
+
+
+
+SCRATCH 
+<rhythmzone pannel="topscratch" upsidedown="no">
+	<size width="1" height="1"/>
+	<pos x="45" y="69"/>
+	<mask x="45" y="1184"/>
+<colors	
+/>
+</rhythmzone>
+- left deck
+<scratchwave pannel="l1" deck="left" orientation="horizontal" length="5000" >
+	<pos x="45" y="34"/>
+	<size width="669" height="68"/>
+  <down x="588" y="3885"/>
+  <up x="48" y="1330"/>
+</scratchwave>
+<scratchwave pannel="l3" deck="left" orientation="horizontal" length="5000" >
+	<pos x="45" y="34"/>
+	<size width="669" height="68"/>
+  <down x="588" y="4046"/>
+  <up x="48" y="1330"/>
+</scratchwave>
+- right deck
+<scratchwave pannel="r2" deck="right" orientation="horizontal" length="5000" >
+	<pos x="722" y="34"/>
+	<size width="669" height="68"/>
+  <down x="588" y="3965"/>
+  <up x="48" y="1330"/>
+</scratchwave>
+<scratchwave pannel="r4" deck="right" orientation="horizontal" length="5000" >
+	<pos x="722" y="34"/>
+	<size width="669" height="68"/>
+  <down x="588" y="4127"/>
+ <up x="48" y="1330"/>
+</scratchwave>
+
+INVERTED
+<rhythmzone pannel="inverted" upsidedown="no">
+	<size width="1350" height="39"/>
+	<pos x="45" y="69"/>
+	<mask x="45" y="1184"/>
+<colors
+ chan3_active="#18fe27"  chan3="#067d0d"
+ chan4_active="#ffc935"  chan4="#895c07"	
+/>
+</rhythmzone>
+<rhythmzone pannel="inverted" upsidedown="yes">
+	<size width="1350" height="39"/>
+	<pos x="45" y="32"/>
+	<mask x="45" y="1184"/>
+<colors	
+ chan1_active="#28acff"  chan1="#007ca9"
+ chan2_active="#ed1c24"	 chan2="#7d0607"	
+/>
+</rhythmzone>
+
+DOUBLE 1-2
+<rhythmzone pannel="double" upsidedown="no">
+	<size width="1350" height="39"/>
+	<pos x="45" y="69"/>
+	<mask x="45" y="1184"/>
+<colors
+ chan3_active="#18fe27"  chan3="#067d0d"
+ chan4_active="#ffc935"  chan4="#895c07"		
+/>
+<rhythm y="69" height="25"/>
+  <grid height="6" width="6" mainwidth="12">
+    <pos y3="97" y4="100"/>
+  </grid>
+  <cue y="69" height="20">
+	<mask x="821" y="2757" width="15" height="16"/>
+	<text dx="10" dy="0" font="Helvetica" size="13" color="#B0E0FF"/>
+  </cue>
+</rhythmzone>
+
+DOUBLE 3-4
+<rhythmzone pannel="double" upsidedown="no">
+	<size width="1350" height="39"/>
+	<pos x="45" y="29"/>
+	<mask x="45" y="1184"/>
+<colors	
+ chan1_active="#28acff"  chan1="#007ca9"
+ chan2_active="#ed1c24"	 chan2="#7d0607"
+
+/>
+<rhythm y="29" height="25"/>
+  <grid height="6" width="6" mainwidth="12">
+    <pos y1="55" y2="57"/>
+  </grid>
+  <cue y="34" height="20">
+	<mask x="821" y="2757" width="15" height="16"/>
+	<text dx="10" dy="0" font="Helvetica" size="13" color="#B0E0FF"/>
+  </cue>
+</rhythmzone>
+
+
+4 WAVES
+<rhythmzone pannel="4waves">
+	<size width="1350" height="79"/>
+	<pos x="45" y="29"/>
+	<mask x="45" y="1184"/>
+<colors
+ chan1_active="#28acff"  chan1="#007ca9"
+ chan2_active="#ed1c24"	 chan2="#7d0607"		
+ chan3_active="#18fe27"  chan3="#067d0d"
+ chan4_active="#ffc935"  chan4="#895c07"
+/>
+<rhythm y="46" height="43"/>
+  <grid height="6" width="6" mainwidth="12">
+    <pos y1="91" y2="94" y3="97" y4="100"/>
+  </grid>
+  <cue y="34" height="20">
+	<mask x="821" y="2757" width="15" height="16"/>
+	<text dx="10" dy="0" font="Helvetica" size="13" color="#B0E0FF"/>
+  </cue>
+</rhythmzone>
+
+
+2 WAVES
+
+<rhythmzone pannel="1-2">
+	<size width="1350" height="79"/>
+	<pos x="45" y="29"/>
+	<mask x="45" y="1184"/>
+<colors
+ chan1_active="#28acff"  chan1="#007ca9"
+ chan2_active="#ed1c24"	 chan2="#7d0607"		
+/>
+<rhythm y="46" height="43"/>
+  <grid height="6" width="6" mainwidth="12">
+    <pos y1="91" y2="94" y3="97" y4="100"/>
+  </grid>
+  <cue y="34" height="20">
+	<mask x="821" y="2757" width="15" height="16"/>
+	<text dx="10" dy="0" font="Helvetica" size="13" color="#B0E0FF"/>
+  </cue>
+</rhythmzone>
+<rhythmzone pannel="1-4">
+	<size width="1350" height="79"/>
+	<pos x="45" y="29"/>
+	<mask x="45" y="1184"/>
+<colors
+ chan1_active="#28acff"  chan1="#007ca9"
+ chan4_active="#ffc935"  chan4="#895c07"	
+/>
+<rhythm y="46" height="43"/>
+  <grid height="6" width="6" mainwidth="12">
+    <pos y1="91" y2="94" y3="97" y4="100"/>
+  </grid>
+  <cue y="34" height="20">
+	<mask x="821" y="2757" width="15" height="16"/>
+	<text dx="10" dy="0" font="Helvetica" size="13" color="#B0E0FF"/>
+  </cue>
+</rhythmzone>
+
+<rhythmzone pannel="3-2">
+	<size width="1350" height="79"/>
+	<pos x="45" y="29"/>
+	<mask x="45" y="1184"/>
+<colors
+ chan2_active="#ed1c24"	 chan2="#7d0607"	
+ chan3_active="#18fe27"  chan3="#067d0d"	
+/>
+<rhythm y="46" height="43"/>
+  <grid height="6" width="6" mainwidth="12">
+    <pos y1="91" y2="94" y3="97" y4="100"/>
+  </grid>
+  <cue y="34" height="20">
+	<mask x="821" y="2757" width="15" height="16"/>
+	<text dx="10" dy="0" font="Helvetica" size="13" color="#B0E0FF"/>
+  </cue>
+</rhythmzone>
+
+<rhythmzone pannel="3-4">
+	<size width="1350" height="79"/>
+	<pos x="45" y="29"/>
+	<mask x="45" y="1184"/>
+<colors	
+ chan3_active="#18fe27"  chan3="#067d0d"
+  chan4_active="#ffc935"  chan4="#895c07"	
+/>
+<rhythm y="46" height="43"/>
+  <grid height="6" width="6" mainwidth="12">
+    <pos y1="91" y2="94" y3="97" y4="100"/>
+  </grid>
+  <cue y="34" height="20">
+	<mask x="821" y="2757" width="15" height="16"/>
+	<text dx="10" dy="0" font="Helvetica" size="13" color="#B0E0FF"/>
+  </cue>
+</rhythmzone>
+
+---- ZOOM BUTTONS ------
+<button action="zoom 'far'" rightclick="temporary">
+	<pos x="1397" y="41"/>
+	<size width="19" height="16"/>
+	<selected x="+0" y="+1863"/>
+	<over x="+0" y="+1301"/>
+	<down x="+0" y="+1863"/>
+</button>
+
+<button action="zoom 'default'" rightclick="temporary">
+	<pos x="1397" y="59"/>
+	<size width="19" height="16"/>
+	<selected x="+0" y="+1863"/>
+	<over x="+0" y="+1301"/>
+	<down x="+0" y="+1863"/>
+</button>
+
+<button action="zoom 'near'" rightclick="temporary">
+	<pos x="1397" y="77"/>
+	<size width="19" height="16"/>
+	<selected x="+0" y="+1863"/>
+	<over x="+0" y="+1301"/>
+	<down x="+0" y="+1863"/>
+</button>
+
+ZOOM SLIDER
+---------------------------
+<slider action="zoom" orientation="vertical" dblclick="reset" rightclick="temporary" direction="down">
+	<size width="7" height="51"/>
+	<pos x="28" y="42"/>
+	<fader>
+		<size width="5" height="8"/>
+		<pos x="575" y="2813"/>
+	</fader>
+</slider>
+
+		
+************************************************************
+  DECK 1
+************************************************************
+SONG POSITION 
+--------------------------------------------------------------------
+<songpos deck="1" orientation="horizontal" waveform="yes">
+	<size width="356" height="26"/>
+	<pos x="171" y="200"/>
+	<up x="+0" y="+0"/>
+	<down x="14" y="2811"/>
+	<volume x="14" y="2838"/>
+	<selected x="14" y="2733"/>
+	<volumeselected x="12" y="2760"/>
+	<upselected x="14" y="1778"/>
+	<cues>
+	  <size width="5" height="27"/>
+	  <up x="692" y="2783"/>
+	  <clipmask x="827" y="2784" width="5" height="27" />
+	  <over x="867" y="2865"/>
+	  <down x="692" y="2783"/>
+	</cues>
+</songpos>
+
+Author / Title Textzone
+--------------------------------------------------------------------
+
+  <textzone chan="1">
+   <size width="248" height="18" geterrormessage="true"/>
+   <pos x="170" y="120"></pos>
+   <text font="ARIAL GREEK" size="18" color="#FFFFFF" weight="bold" format="%Author" scroll="no"/>
+   <text2 font="ARIAL GREEK" size="18" color="#FFFFFF" weight="bold" format="%Author" scroll="yes"/>
+   <text3 font="ARIAL GREEK" size="18" color="#28acff" weight="bold" format="%Author" scroll="no"/>
+   <text4 font="ARIAL GREEK" size="18" color="#28acff" weight="bold" format="%Author" scroll="yes"/>
+  </textzone>
+  <textzone chan="1">
+   <size width="248" height="18" geterrormessage="true"/>
+   <pos x="170" y="141"></pos>
+   <text font="ARIAL GREEK" size="18" color="#28acff" weight="bold" format="%Title" scroll="no"/>
+   <text2 font="ARIAL GREEK" size="18" color="#28acff" weight="bold" format="%Title" scroll="yes"/>
+   <text3 font="ARIAL GREEK" size="18" color="#d1d3d4" weight="bold" format="%Title" scroll="no"/>
+   <text4 font="ARIAL GREEK" size="18" color="#d1d3d4" weight="bold" format="%Title" scroll="yes"/>
+  </textzone>
+  
+Spent / Remain / Gain / Key Textzone
+-------------------------------------------------------------------- 
+<textzone deck="1">
+	<pos x="170" y="167"/>
+	<size width="113" height="12"/>
+	<text font="ARIAL GREEK" size="15" color="#FFFFFF" weight="bold" align="left" format="ELAPSED %Pspent"/>
+	<text2 font="ARIAL GREEK" size="15" color="#908f8d" weight="bold" align="left" format="ELAPSED %Pspent"/>
+	<text3 font="ARIAL GREEK" size="15" color="#28acff" weight="bold" align="left" format="ELAPSED %Pspent"/>
+</textzone>
+<textzone deck="1">
+	<pos x="288" y="167"/>
+	<size width="113" height="12"/>
+	<text font="ARIAL GREEK" size="15" color="#FFFFFF"  weight="bold" align="left" format="REMAIN %Pleft"/>
+	<text2 font="ARIAL GREEK" size="15" color="#908f8d" weight="bold" align="left" format="REMAIN %Pleft"/>
+	<text3 font="ARIAL GREEK" size="15" color="#28acff" weight="bold" align="left" format="REMAIN %Pleft"/>
+</textzone>
+<textzone deck="1">
+	<pos x="170" y="180"/>
+	<size width="90" height="12"/>
+	<text font="ARIAL GREEK" size="15" color="#908f8d" weight="bold" align="left" format="GAIN %PleveldB"/>
+	<text2 font="ARIAL GREEK" size="15" color="#FFFFFF" weight="bold" align="left" format="GAIN %PleveldB"/>
+	<text3 font="ARIAL GREEK" size="15" color="#28acff" weight="bold" align="left" format="GAIN %PleveldB"/>
+</textzone>
+<textzone deck="1">
+	<pos x="288" y="180"/>
+	<size width="56" height="12"/>
+	<text font="ARIAL GREEK" size="15" color="#908f8d" weight="bold" align="left" format="KEY %Pkey"/>
+	<text2 font="ARIAL GREEK" size="15" color="#FFFFFF" weight="bold" align="left" format="KEY %Pkey"/>
+	<text3 font="ARIAL GREEK" size="15" color="#908f8d" weight="bold" align="left" format="KEY %Pcamelot"/>
+	<text4 font="ARIAL GREEK" size="15" color="#FFFFFF" weight="bold" align="left" format="KEY %Pcamelot"/>
+	<text5 font="ARIAL GREEK" size="15" color="#28acff" weight="bold" align="left" format="KEY %Pcamelot"/>
+</textzone>
+<textzone deck="1">
+	<pos x="344" y="180"/>
+	<size width="73" height="12"/>
+	<text font="ARIAL GREEK" size="15" color="#908f8d" weight="bold" align="left" format="PITCH %Ppitch"/>
+	<text2 font="ARIAL GREEK" size="15" color="#FFFFFF" weight="bold" align="left" format="PITCH %Ppitch"/>
+	<text3 font="ARIAL GREEK" size="15" color="#28acff" weight="bold" align="left" format="PITCH %Ppitch"/>
+</textzone>
+  
+BPM
+--------------------------------------------------------------------
+<button action="deck 1 beat_tap" rightclick="deck 1 edit_bpm">
+	<pos x="489" y="124"/>
+	<size width="34" height="17"/>
+	<up x="+0" y="+0"/>
+	<down x="538" y="1430"/>
+</button>
+<textzone deck="1">
+	<pos x="422" y="120"/>
+	<size width="68" height="23"/>
+	<text font="ARIAL GREEK" size="22" color="#FFFFFF" align="center" weight="bold" format="%Pbpmex"/>
+	<text2 font="ARIAL GREEK" size="22" color="#28acff" align="center" weight="bold" format="%Pbpmex"/>
+	<text3 font="ARIAL GREEK" size="22" color="#908f8d" align="center" weight="bold" format="%Pbpmex"/>
+</textzone>
+
+Play_Stutter 
+------------------------------------------------------------
+<button pannel="deck1a" action="deck 1 play_button" rightclick=" deck 1 reverse while_pressed">
+	<pos x="259" y="251"></pos>
+	<size width="44" height="26"></size>
+	<selected x="425" y="1728"></selected>
+	<over x="425" y="2290"></over>
+	<down x="424" y="1727"></down>
+</button>
+			
+
+Pause_Stop 
+--------------------------------------------------------------------
+<button pannel="deck1a" action="deck 1 pause_stop" rightclick="holding 500ms ?  deck 1 unload :  deck 1 goto_first_beat">
+	<pos x="216" y="251"></pos>
+	<size width="41" height="26"></size>
+	<selected x="382" y="1728"></selected>
+	<over x="382" y="2290"></over>
+	<down x="381" y="1727"></down>
+</button>
+
+Cue 
+-------------------------------------------------------------------
+<button pannel="deck1a" action="deck 1 cue_button" rightclick="deck 1 set_cue">
+	<pos x="173" y="251"></pos>
+	<size width="41" height="26"></size>
+	<selected x="339" y="1728"></selected>
+	<over x="339" y="2290"></over>
+	<down x="339" y="1727"></down>
+</button>
+
+Sync 
+-------------------------------------------------------------------
+<button pannel="deck1a" action="deck 1 sync" rightclick="deck 1 sync while_pressed">
+	<pos x="305" y="251"></pos>
+	<size width="41" height="26"></size>
+	<over x="471" y="2290"/>
+	<down x="470" y="1727"/>
+</button>
+
+
+HotCue 
+-------------------------------------------------------------------
+<button action="deck 1 smart_cue">
+	<pos x="501" y="154"/>
+	<size width="9" height="11"/>
+	<selected x="449" y="1477"/>
+	<over x="449" y="2039"/>
+	<down x="449" y="1476"/>
+</button>
+<button action="deck 1 hot_cue 1" rightclick="deck 1 set_cue 1" >
+	<pos x="421" y="171"/>
+	<size width="32" height="21"/>
+	<selected x="465" y="1472"/>
+	<over x="465" y="2034"/>
+	<down x="465" y="1471"/>
+</button>
+<button action="deck 1 hot_cue 2" rightclick="deck 1 set_cue 2" >
+	<pos x="455" y="171"/>
+	<size width="35" height="21"/>
+	<selected x="499" y="1472"/>
+	<over x="499" y="2034"/>
+	<down x="499" y="1471"/>
+</button>
+<button action="deck 1 hot_cue 3" rightclick="deck 1 set_cue 3" >
+	<pos x="492" y="171"/>
+	<size width="33" height="21"/>
+	<selected x="536" y="1472"/>
+	<over x="536" y="2034"/>
+	<down x="536" y="1471"/>
+</button>
+
+
+Pitch 
+-------------------------------------------------------------------
+<slider action="deck 1 pitch" orientation="vertical" direction="down" dblclick="deck 1 pitch 100%" rightclick="temporary" >
+	<size width="27" height="100"/>
+	<pos x="534" y="123"/>
+	<fader>
+		<size width="27" height="10"/>
+		<pos x="531" y="1636"/>
+	</fader>
+	<reset value="50"/>
+</slider>
+<button action="deck 1 pitch_bend -5% 500ms" rightclick="deck 1 pitch_bend -5% 500ms">
+	<pos x="524" y="249"/>
+  <size width="23" height="19"/>
+  <over x="523" y="2298"/>
+  <down x="523" y="1736"/>
+</button>
+<button action="deck 1 pitch_bend +5% 500ms" rightclick="deck 1 pitch_bend +5% 500ms">
+	<pos x="549" y="249"/>
+  <size width="23" height="19"/>
+  <over x="548" y="2298"/>
+  <down x="548" y="1736"/>
+</button>
+--- Pitch Reset ---
+<button action="deck 1 pitch_reset" dblclick="deck 1 pitch 100%" rightclick="deck 1 pitch 100%">
+	<pos x="565" y="167"/>
+	<size width="12" height="11"/>
+	<selected x="564" y="1636"/>
+	<over x="564" y="2199"/>
+	<down x="563" y="1635"/>
+</button>
+
+--- Key Lock ---
+<button action="deck 1 key_lock">
+	<pos x="567" y="186"/>
+	<size width="9" height="11"/>
+	<selected x="564" y="1539"/>
+	<over x="564" y="2102"/>
+	<down x="564" y="1539"/>
+</button>
+
+
+
+Loop In Out 
+-------------------------------------------------------------------
+<button pannel="deck1a" action="deck 1 loop_in" rightclick="deck 1 reloop">
+	<pos x="365" y="250"/>
+	<size width="41" height="26"/>
+	<over x="131" y="2286"/>
+	<selected x="131" y="1724"/>
+	<down x="130" y="1722"/>
+</button>
+<button pannel="deck1a" action="deck 1 loop_out" rightclick="deck 1 loop_half">
+	<pos x="407" y="250"/>
+	<size width="44" height="26"/>
+	<selected x="173" y="1724"></selected>
+	<over x="173" y="2286"></over>
+	<down x="172" y="1722"/>
+</button>
+
+--- Smart Loop ---
+<button pannel="deck1a" action="deck 1 smart_loop">
+	<pos x="425" y="233"/>
+	<size width="9" height="11"/>
+	<selected x="564" y="1539"/>
+	<over x="564" y="2102"/>
+	<down x="564" y="1539"/>
+</button>
+
+<button pannel="deck1b" action="deck 1 loop_in" rightclick="deck 1 reloop">
+	<pos x="365" y="250"/>
+	<size width="41" height="26"/>
+	<over x="131" y="2286"/>
+	<selected x="131" y="1724"/>
+	<down x="129" y="1722"/>
+</button>
+<button pannel="deck1b" action="deck 1 loop_out" rightclick="deck 1 loop_half">
+	<pos x="407" y="250"/>
+	<size width="44" height="26"/>
+	<selected x="173" y="1724"></selected>
+	<over x="173" y="2286"></over>
+	<down x="172" y="1722"/>
+</button>
+
+--- Smart Loop ---
+<button pannel="deck1b" action="deck 1 smart_loop">
+	<pos x="425" y="233"/>
+	<size width="9" height="11"/>
+	<selected x="564" y="1539"/>
+	<over x="564" y="2102"/>
+	<down x="564" y="1539"/>
+</button>
+
+
+		
+************************************************************
+  DECK 3 +157
+************************************************************
+SONG POSITION 
+--------------------------------------------------------------------
+<songpos deck="3" orientation="horizontal" waveform="yes">
+	<size width="356" height="26"/>
+	<pos x="171" y="377"/>
+	<up x="+0" y="+0"/>
+	<down x="14" y="2811"/>
+	<volume x="858" y="2838"/>
+	<selected x="858" y="2991"/>
+	<volumeselected x="858" y="3020"/>
+	<upselected x="14" y="1778"/>
+	<cues>
+	  <size width="5" height="27"/>
+	  <up x="692" y="2783"/>
+	  <clipmask x="827" y="2784" width="5" height="27" />
+	  <over x="867" y="2865"/>
+	  <down x="692" y="2783"/>
+	</cues>
+</songpos>
+
+Author / Title Textzone
+--------------------------------------------------------------------
+
+  <textzone chan="3">
+   <size width="248" height="18" geterrormessage="true"/>
+   <pos x="170" y="297"></pos>
+   <text font="ARIAL GREEK" size="18" color="#FFFFFF" weight="bold" format="%Author" scroll="no"/>
+   <text2 font="ARIAL GREEK" size="18" color="#FFFFFF" weight="bold" format="%Author" scroll="yes"/>
+   <text3 font="ARIAL GREEK" size="18" color="#18fe27" weight="bold" format="%Author" scroll="no"/>
+   <text4 font="ARIAL GREEK" size="18" color="#18fe27" weight="bold" format="%Author" scroll="yes"/>
+  </textzone>
+  <textzone chan="3">
+   <size width="248" height="18" geterrormessage="true"/>
+   <pos x="170" y="317"></pos>
+   <text font="ARIAL GREEK" size="18" color="#18fe27" weight="bold" format="%Title" scroll="no"/>
+   <text2 font="ARIAL GREEK" size="18" color="#18fe27" weight="bold" format="%Title" scroll="yes"/>
+   <text3 font="ARIAL GREEK" size="18" color="#d1d3d4" weight="bold" format="%Title" scroll="no"/>
+   <text4 font="ARIAL GREEK" size="18" color="#d1d3d4" weight="bold" format="%Title" scroll="yes"/>
+  </textzone>
+  
+Spent / Remain / Gain / Key Textzone
+-------------------------------------------------------------------- 
+<textzone deck="3">
+	<pos x="170" y="343"/>
+	<size width="113" height="12"/>
+	<text font="ARIAL GREEK" size="15" color="#FFFFFF" weight="bold" align="left" format="ELAPSED %Pspent"/>
+	<text2 font="ARIAL GREEK" size="15" color="#908f8d" weight="bold" align="left" format="ELAPSED %Pspent"/>
+	<text3 font="ARIAL GREEK" size="15" color="#18fe27" weight="bold" align="left" format="ELAPSED %Pspent"/>
+</textzone>
+<textzone deck="3">
+	<pos x="288" y="343"/>
+	<size width="113" height="12"/>
+	<text font="ARIAL GREEK" size="15" color="#FFFFFF"  weight="bold" align="left" format="REMAIN %Pleft"/>
+	<text2 font="ARIAL GREEK" size="15" color="#908f8d" weight="bold" align="left" format="REMAIN %Pleft"/>
+	<text3 font="ARIAL GREEK" size="15" color="#18fe27" weight="bold" align="left" format="REMAIN %Pleft"/>
+</textzone>
+<textzone deck="3">
+	<pos x="170" y="357"/>
+	<size width="90" height="12"/>
+	<text font="ARIAL GREEK" size="15" color="#908f8d" weight="bold" align="left" format="GAIN %PleveldB"/>
+	<text2 font="ARIAL GREEK" size="15" color="#FFFFFF" weight="bold" align="left" format="GAIN %PleveldB"/>
+	<text3 font="ARIAL GREEK" size="15" color="#18fe27" weight="bold" align="left" format="GAIN %PleveldB"/>
+</textzone>
+<textzone deck="3">
+	<pos x="288" y="357"/>
+	<size width="56" height="12"/>
+	<text font="ARIAL GREEK" size="15" color="#908f8d" weight="bold" align="left" format="KEY %Pkey"/>
+	<text2 font="ARIAL GREEK" size="15" color="#FFFFFF" weight="bold" align="left" format="KEY %Pkey"/>
+	<text3 font="ARIAL GREEK" size="15" color="#908f8d" weight="bold" align="left" format="KEY %Pcamelot"/>
+	<text4 font="ARIAL GREEK" size="15" color="#FFFFFF" weight="bold" align="left" format="KEY %Pcamelot"/>
+	<text5 font="ARIAL GREEK" size="15" color="#18fe27" weight="bold" align="left" format="KEY %Pcamelot"/>
+</textzone>
+<textzone deck="3">
+	<pos x="344" y="357"/>
+	<size width="73" height="12"/>
+	<text font="ARIAL GREEK" size="15" color="#908f8d" weight="bold" align="left" format="PITCH %Ppitch"/>
+	<text2 font="ARIAL GREEK" size="15" color="#FFFFFF" weight="bold" align="left" format="PITCH %Ppitch"/>
+	<text3 font="ARIAL GREEK" size="15" color="#18fe27" weight="bold" align="left" format="PITCH %Ppitch"/>
+</textzone>
+  
+BPM
+--------------------------------------------------------------------
+<button action="deck 3 beat_tap" rightclick="deck 3 edit_bpm">
+	<pos x="489" y="300"/>
+	<size width="34" height="17"/>
+	<up x="+0" y="+0"/>
+	<down x="538" y="1430"/>
+</button>
+<textzone deck="3">
+	<pos x="422" y="297"/>
+	<size width="68" height="23"/>
+	<text font="ARIAL GREEK" size="22" color="#FFFFFF" align="center" weight="bold" format="%Pbpmex"/>
+	<text2 font="ARIAL GREEK" size="22" color="#18fe27" align="center" weight="bold" format="%Pbpmex"/>
+	<text3 font="ARIAL GREEK" size="22" color="#908f8d" align="center" weight="bold" format="%Pbpmex"/>
+</textzone>
+
+Play_Stutter 
+------------------------------------------------------------
+<button pannel="deck3a" action="deck 3 play_button" rightclick=" deck 3 reverse while_pressed">
+	<pos x="259" y="428"></pos>
+	<size width="44" height="26"></size>
+	<selected x="231" y="1467"></selected>
+	<over x="231" y="2030"></over>
+	<down x="231" y="1466"></down>
+</button>
+			
+
+Pause_Stop 
+--------------------------------------------------------------------
+<button pannel="deck3a" action="deck 3 pause_stop" rightclick="holding 500ms ?  deck 3 unload :  deck 3 goto_first_beat">
+	<pos x="216" y="428"></pos>
+	<size width="41" height="26"></size>
+	<selected x="187" y="1467"></selected>
+	<over x="187" y="2030"></over>
+	<down x="187" y="1466"></down>
+</button>
+
+Cue 
+-------------------------------------------------------------------
+<button pannel="deck3a" action="deck 3 cue_button" rightclick="deck 3 set_cue">
+	<pos x="173" y="428"></pos>
+	<size width="41" height="26"></size>
+	<selected x="144" y="1467"></selected>
+	<over x="144" y="2030"></over>
+	<down x="144" y="1466"></down>
+</button>
+
+Sync 
+-------------------------------------------------------------------
+<button pannel="deck3a" action="deck 3 sync" rightclick="deck 3 sync while_pressed">
+	<pos x="305" y="428"></pos>
+	<size width="41" height="26"></size>
+	<over x="276" y="2030"/>
+	<down x="276" y="1466"/>
+</button>
+
+
+HotCue 
+-------------------------------------------------------------------
+<button action="deck 3 smart_cue">
+	<pos x="501" y="331"/>
+	<size width="9" height="11"/>
+	<selected x="449" y="1477"/>
+	<over x="449" y="2039"/>
+	<down x="449" y="1476"/>
+</button>
+<button action="deck 3 hot_cue 1" rightclick="deck 3 set_cue 1" >
+	<pos x="421" y="348"/>
+	<size width="32" height="21"/>
+	<selected x="333" y="1472"/>
+	<over x="333" y="2034"/>
+	<down x="333" y="1471"/>
+</button>
+<button action="deck 3 hot_cue 2" rightclick="deck 3 set_cue 2" >
+	<pos x="455" y="348"/>
+	<size width="35" height="21"/>
+	<selected x="367" y="1472"/>
+	<over x="367" y="2034"/>
+	<down x="367" y="1471"/>
+</button>
+<button action="deck 3 hot_cue 3" rightclick="deck 3 set_cue 3" >
+	<pos x="492" y="348"/>
+	<size width="33" height="21"/>
+	<selected x="404" y="1472"/>
+	<over x="404" y="2034"/>
+	<down x="404" y="1471"/>
+</button>
+
+
+Pitch 
+-------------------------------------------------------------------
+<slider action="deck 3 pitch" orientation="vertical" direction="down" dblclick="deck 3 pitch 100%" rightclick="temporary" >
+	<size width="27" height="100"/>
+	<pos x="534" y="299"/>
+	<fader>
+		<size width="27" height="10"/>
+		<pos x="531" y="1636"/>
+	</fader>
+	<reset value="50"/>
+</slider>
+<button action="deck 3 pitch_bend -5% 500ms" rightclick="deck 3 pitch_bend -5% 500ms">
+	<pos x="524" y="426"/>
+  <size width="23" height="19"/>
+  <over x="387" y="2003"/>
+  <down x="387" y="1440"/>
+</button>
+<button action="deck 3 pitch_bend +5% 500ms" rightclick="deck 3 pitch_bend +5% 500ms">
+	<pos x="549" y="426"/>
+  <size width="23" height="19"/>
+  <over x="412" y="2003"/>
+  <down x="412" y="1440"/>
+</button>
+--- Pitch Reset ---
+<button action="deck 3 pitch_reset" dblclick="deck 3 pitch 100%" rightclick="deck 3 pitch 100%">
+	<pos x="565" y="343"/>
+	<size width="12" height="11"/>
+	<selected x="564" y="1636"/>
+	<over x="564" y="2198"/>
+	<down x="563" y="1635"/>
+</button>
+
+--- Key Lock ---
+<button action="deck 3 key_lock">
+	<pos x="567" y="362"/>
+	<size width="9" height="11"/>
+	<selected x="564" y="1539"/>
+	<over x="564" y="2102"/>
+	<down x="564" y="1539"/>
+</button>
+
+
+
+Loop In Out 
+-------------------------------------------------------------------
+<button pannel="deck3a" action="deck 3 loop_in" rightclick="deck 3 reloop">
+	<pos x="365" y="426"/>
+	<size width="41" height="27"/>
+	<over x="40" y="2027"/>
+	<selected x="40" y="1464"/>
+	<down x="40" y="2026"/>
+</button>
+<button pannel="deck3a" action="deck 3 loop_out" rightclick="deck 3 loop_half">
+	<pos x="407" y="426"/>
+	<size width="44" height="27"/>
+	<selected x="82" y="1464"></selected>
+	<over x="82" y="2027"></over>
+	<down x="81" y="2026"/>
+</button>
+
+--- Smart Loop ---
+<button pannel="deck3a" action="deck 3 smart_loop">
+	<pos x="425" y="410"/>
+	<size width="9" height="11"/>
+	<selected x="564" y="1539"/>
+	<over x="564" y="2102"/>
+	<down x="564" y="1539"/>
+</button>
+
+
+<button pannel="deck3b" action="deck 3 loop_in" rightclick="deck 3 reloop">
+	<pos x="365" y="426"/>
+	<size width="41" height="27"/>
+	<over x="40" y="2027"/>
+	<selected x="40" y="1464"/>
+	<down x="40" y="2026"/>
+</button>
+<button pannel="deck3b" action="deck 3 loop_out" rightclick="deck 3 loop_half">
+	<pos x="407" y="426"/>
+	<size width="44" height="27"/>
+	<selected x="82" y="1464"></selected>
+	<over x="82" y="2027"></over>
+	<down x="81" y="2026"/>
+</button>
+
+--- Smart Loop ---
+<button pannel="deck3b" action="deck 3 smart_loop">
+	<pos x="425" y="410"/>
+	<size width="9" height="11"/>
+	<selected x="564" y="1539"/>
+	<over x="564" y="2102"/>
+	<down x="564" y="1539"/>
+</button>
+
+
+
+************************************************************
+  DECK 2 +754
+************************************************************
+SONG POSITION 
+--------------------------------------------------------------------
+<songpos deck="2" orientation="horizontal" waveform="yes">
+	<size width="356" height="26"/>
+	<pos x="1019" y="200"/>
+	<up x="+0" y="+0"/>
+	<down x="864" y="2811"/>
+	<volume x="864" y="2838"/>
+	<selected x="864" y="2733"/>
+	<volumeselected x="864" y="2760"/>
+	<upselected x="864" y="2066"/>
+	<cues>
+	  <size width="5" height="27"/>
+	  <up x="692" y="2783"/>
+	  <clipmask x="827" y="2784" width="5" height="27" />
+	  <over x="867" y="2865"/>
+	  <down x="692" y="2783"/>
+	</cues>
+</songpos>
+
+Author / Title Textzone
+--------------------------------------------------------------------
+
+  <textzone chan="2">
+   <size width="248" height="18" geterrormessage="true"/>
+   <pos x="1018" y="120"></pos>
+   <text font="ARIAL GREEK" size="18" color="#FFFFFF" weight="bold" format="%Author" scroll="no"/>
+   <text2 font="ARIAL GREEK" size="18" color="#FFFFFF" weight="bold" format="%Author" scroll="yes"/>
+   <text3 font="ARIAL GREEK" size="18" color="#ed1c24" weight="bold" format="%Author" scroll="no"/>
+   <text4 font="ARIAL GREEK" size="18" color="#ed1c24" weight="bold" format="%Author" scroll="yes"/>
+  </textzone>
+  <textzone chan="2">
+   <size width="248" height="18" geterrormessage="true"/>
+   <pos x="1018" y="141"></pos>
+   <text font="ARIAL GREEK" size="18" color="#ed1c24" weight="bold" format="%Title" scroll="no"/>
+   <text2 font="ARIAL GREEK" size="18" color="#ed1c24" weight="bold" format="%Title" scroll="yes"/>
+   <text3 font="ARIAL GREEK" size="18" color="#d1d3d4" weight="bold" format="%Title" scroll="no"/>
+   <text4 font="ARIAL GREEK" size="18" color="#d1d3d4" weight="bold" format="%Title" scroll="yes"/>
+  </textzone>
+  
+Spent / Remain / Gain / Key Textzone
+-------------------------------------------------------------------- 
+<textzone deck="2">
+	<pos x="1018" y="167"/>
+	<size width="113" height="12"/>
+	<text font="ARIAL GREEK" size="15" color="#FFFFFF" weight="bold" align="left" format="ELAPSED %Pspent"/>
+	<text2 font="ARIAL GREEK" size="15" color="#908f8d" weight="bold" align="left" format="ELAPSED %Pspent"/>
+	<text3 font="ARIAL GREEK" size="15" color="#28acff" weight="bold" align="left" format="ELAPSED %Pspent"/>
+</textzone>
+<textzone deck="2">
+	<pos x="1136" y="167"/>
+	<size width="113" height="12"/>
+	<text font="ARIAL GREEK" size="15" color="#FFFFFF"  weight="bold" align="left" format="REMAIN %Pleft"/>
+	<text2 font="ARIAL GREEK" size="15" color="#908f8d" weight="bold" align="left" format="REMAIN %Pleft"/>
+	<text3 font="ARIAL GREEK" size="15" color="#ed1c24" weight="bold" align="left" format="REMAIN %Pleft"/>
+</textzone>
+<textzone deck="2">
+	<pos x="1018" y="180"/>
+	<size width="90" height="12"/>
+	<text font="ARIAL GREEK" size="15" color="#908f8d" weight="bold" align="left" format="GAIN %PleveldB"/>
+	<text2 font="ARIAL GREEK" size="15" color="#FFFFFF" weight="bold" align="left" format="GAIN %PleveldB"/>
+	<text3 font="ARIAL GREEK" size="15" color="#ed1c24" weight="bold" align="left" format="GAIN %PleveldB"/>
+</textzone>
+<textzone deck="2">
+	<pos x="1136" y="180"/>
+	<size width="56" height="12"/>
+	<text font="ARIAL GREEK" size="15" color="#908f8d" weight="bold" align="left" format="KEY %Pkey"/>
+	<text2 font="ARIAL GREEK" size="15" color="#FFFFFF" weight="bold" align="left" format="KEY %Pkey"/>
+	<text3 font="ARIAL GREEK" size="15" color="#908f8d" weight="bold" align="left" format="KEY %Pcamelot"/>
+	<text4 font="ARIAL GREEK" size="15" color="#FFFFFF" weight="bold" align="left" format="KEY %Pcamelot"/>
+	<text5 font="ARIAL GREEK" size="15" color="#ed1c24" weight="bold" align="left" format="KEY %Pcamelot"/>
+</textzone>
+<textzone deck="2">
+	<pos x="1193" y="180"/>
+	<size width="73" height="12"/>
+	<text font="ARIAL GREEK" size="15" color="#908f8d" weight="bold" align="left" format="PITCH %Ppitch"/>
+	<text2 font="ARIAL GREEK" size="15" color="#FFFFFF" weight="bold" align="left" format="PITCH %Ppitch"/>
+	<text3 font="ARIAL GREEK" size="15" color="#ed1c24" weight="bold" align="left" format="PITCH %Ppitch"/>
+</textzone>
+  
+BPM
+--------------------------------------------------------------------
+<button action="deck 2 beat_tap" rightclick="deck 2 edit_bpm">
+	<pos x="1338" y="124"/>
+	<size width="34" height="17"/>
+	<up x="+0" y="+0"/>
+	<down x="538" y="1430"/>
+</button>
+<textzone deck="2">
+	<pos x="1270" y="120"/>
+	<size width="68" height="23"/>
+	<text font="ARIAL GREEK" size="22" color="#FFFFFF" align="center" weight="bold" format="%Pbpmex"/>
+	<text2 font="ARIAL GREEK" size="22" color="#28acff" align="center" weight="bold" format="%Pbpmex"/>
+	<text3 font="ARIAL GREEK" size="22" color="#908f8d" align="center" weight="bold" format="%Pbpmex"/>
+</textzone>
+
+Play_Stutter  +471
+------------------------------------------------------------
+<button pannel="deck2a" action="deck 2 play_button" rightclick=" deck 2 reverse while_pressed">
+	<pos x="1107" y="251"></pos>
+	<size width="44" height="26"></size>
+	<selected x="955" y="1728"></selected>
+	<over x="955" y="2290"></over>
+	<down x="954" y="1727"></down>
+</button>
+			
+
+Pause_Stop 
+--------------------------------------------------------------------
+<button pannel="deck2a" action="deck 2 pause_stop" rightclick="holding 500ms ?  deck 2 unload :  deck 2 goto_first_beat">
+	<pos x="1064" y="251"></pos>
+	<size width="41" height="26"></size>
+	<selected x="912" y="1728"></selected>
+	<over x="912" y="2290"></over>
+	<down x="911" y="1727"></down>
+</button>
+
+Cue 
+-------------------------------------------------------------------
+<button pannel="deck2a" action="deck 2 cue_button" rightclick="deck 2 set_cue">
+	<pos x="1022" y="251"></pos>
+	<size width="41" height="26"></size>
+	<selected x="870" y="1728"></selected>
+	<over x="870" y="2290"></over>
+	<down x="869" y="1727"></down>
+</button>
+
+Sync 
+-------------------------------------------------------------------
+<button pannel="deck2a" action="deck 2 sync" rightclick="deck 2 sync while_pressed">
+	<pos x="1153" y="251"></pos>
+	<size width="41" height="26"></size>
+	<over x="1001" y="2290"/>
+	<down x="1000" y="1727"/>
+</button>
+
+
+HotCue 
+-------------------------------------------------------------------
+<button action="deck 2 smart_cue">
+	<pos x="1349" y="154"/>
+	<size width="9" height="11"/>
+	<selected x="449" y="1477"/>
+	<over x="449" y="2039"/>
+	<down x="449" y="1476"/>
+</button>
+<button action="deck 2 hot_cue 1" rightclick="deck 2 set_cue 1" >
+	<pos x="1269" y="171"/>
+	<size width="32" height="21"/>
+	<selected x="1315" y="1472"/>
+	<over x="1315" y="2034"/>
+	<down x="1315" y="1471"/>
+</button>
+<button action="deck 2 hot_cue 2" rightclick="deck 2 set_cue 2" >
+	<pos x="1303" y="171"/>
+	<size width="35" height="21"/>
+	<selected x="1349" y="1472"/>
+	<over x="1349" y="2034"/>
+	<down x="1349" y="1471"/>
+</button>
+<button action="deck 2 hot_cue 3" rightclick="deck 2 set_cue 3" >
+	<pos x="1340" y="171"/>
+	<size width="33" height="21"/>
+	<selected x="1386" y="1472"/>
+	<over x="1386" y="2034"/>
+	<down x="1386" y="1471"/>
+</button>
+
+
+Pitch 
+-------------------------------------------------------------------
+<slider action="deck 2 pitch" orientation="vertical" direction="down" dblclick="deck 2 pitch 100%" rightclick="temporary" >
+	<size width="27" height="100"/>
+	<pos x="1383" y="123"/>
+	<fader>
+		<size width="27" height="10"/>
+		<pos x="531" y="1636"/>
+	</fader>
+	<reset value="50"/>
+</slider>
+<button action="deck 2 pitch_bend -5% 500ms" rightclick="deck 2 pitch_bend -5% 500ms">
+	<pos x="1373" y="249"/>
+  <size width="23" height="19"/>
+  <over x="1054" y="2298"/>
+  <down x="1054" y="1736"/>
+</button>
+
+<button action="deck 2 pitch_bend +5% 500ms" rightclick="deck 2 pitch_bend +5% 500ms">
+	<pos x="1397" y="249"/>
+  <size width="23" height="19"/>
+  <over x="1078" y="2298"/>
+  <down x="1078" y="1736"/>
+</button>
+--- Pitch Reset ---
+<button action="deck 2 pitch_reset" dblclick="deck 2 pitch 100%" rightclick="deck 2 pitch 100%">
+	<pos x="1413" y="167"/>
+	<size width="12" height="11"/>
+	<selected x="564" y="1636"/>
+	<over x="564" y="2198"/>
+	<down x="563" y="1635"/>
+</button>
+
+--- Key Lock ---
+<button action="deck 2 key_lock">
+	<pos x="1415" y="186"/>
+	<size width="9" height="11"/>
+	<selected x="564" y="1539"/>
+	<over x="564" y="2102"/>
+	<down x="564" y="1539"/>
+</button>
+
+
+
+Loop In Out +471
+-------------------------------------------------------------------
+<button pannel="deck2a" action="deck 2 loop_in" rightclick="deck 2 reloop">
+	<pos x="1213" y="250"/>
+	<size width="41" height="26"/>
+	<over x="1235" y="2286"/>
+	<selected x="1235" y="1724"/>
+	<down x="1234" y="1722"/>
+</button>
+<button pannel="deck2a" action="deck 2 loop_out" rightclick="deck 2 loop_half">
+	<pos x="1256" y="250"/>
+	<size width="44" height="26"/>
+	<selected x="1277" y="1724"></selected>
+	<over x="1277" y="2286"></over>
+	<down x="1277" y="1722"/>
+</button>
+
+--- Smart Loop ---
+<button pannel="deck2a" action="deck 2 smart_loop">
+	<pos x="1274" y="233"/>
+	<size width="9" height="11"/>
+	<selected x="565" y="1539"/>
+	<over x="565" y="2102"/>
+	<down x="565" y="1539"/>
+</button>
+
+
+<button pannel="deck2b" action="deck 2 loop_in" rightclick="deck 2 reloop">
+	<pos x="1213" y="250"/>
+	<size width="41" height="26"/>
+	<over x="1235" y="2286"/>
+	<selected x="1235" y="1724"/>
+	<down x="1234" y="1722"/>
+</button>
+<button pannel="deck2b" action="deck 2 loop_out" rightclick="deck 2 loop_half">
+	<pos x="1256" y="250"/>
+	<size width="44" height="26"/>
+	<selected x="1277" y="1724"></selected>
+	<over x="1277" y="2286"></over>
+	<down x="1277" y="1722"/>
+</button>
+
+--- Smart Loop ---
+<button pannel="deck2b" action="deck 2 smart_loop">
+	<pos x="1274" y="233"/>
+	<size width="9" height="11"/>
+	<selected x="565" y="1539"/>
+	<over x="565" y="2102"/>
+	<down x="565" y="1539"/>
+</button>
+
+
+
+************************************************************
+  DECK 4 +157
+************************************************************
+SONG POSITION 
+--------------------------------------------------------------------
+<songpos deck="4" orientation="horizontal" waveform="yes">
+	<size width="356" height="26"/>
+	<pos x="1019" y="377"/>
+	<up x="+0" y="+0"/>
+	<down x="864" y="2811"/>
+	<volume x="864" y="2838"/>
+	<selected x="864" y="2903"/>
+	<volumeselected x="864" y="2930"/>
+	<upselected x="864" y="2066"/>
+	<cues>
+	  <size width="5" height="27"/>
+	  <up x="692" y="2783"/>
+	  <clipmask x="827" y="2784" width="5" height="27" />
+	  <over x="867" y="2865"/>
+	  <down x="692" y="2783"/>
+	</cues>
+</songpos>
+
+Author / Title Textzone
+--------------------------------------------------------------------
+
+  <textzone chan="4">
+   <size width="248" height="18" geterrormessage="true"/>
+   <pos x="1018" y="297"></pos>
+   <text font="ARIAL GREEK" size="18" color="#FFFFFF" weight="bold" format="%Author" scroll="no"/>
+   <text2 font="ARIAL GREEK" size="18" color="#FFFFFF" weight="bold" format="%Author" scroll="yes"/>
+   <text3 font="ARIAL GREEK" size="18" color="#ed1c24" weight="bold" format="%Author" scroll="no"/>
+   <text4 font="ARIAL GREEK" size="18" color="#ed1c24" weight="bold" format="%Author" scroll="yes"/>
+  </textzone>
+  <textzone chan="4">
+   <size width="248" height="18" geterrormessage="true"/>
+   <pos x="1018" y="317"></pos>
+   <text font="ARIAL GREEK" size="18" color="#ffc21a" weight="bold" format="%Title" scroll="no"/>
+   <text2 font="ARIAL GREEK" size="18" color="#ffc21a" weight="bold" format="%Title" scroll="yes"/>
+   <text3 font="ARIAL GREEK" size="18" color="#d1d3d4" weight="bold" format="%Title" scroll="no"/>
+   <text4 font="ARIAL GREEK" size="18" color="#d1d3d4" weight="bold" format="%Title" scroll="yes"/>
+  </textzone>
+  
+Spent / Remain / Gain / Key Textzone
+-------------------------------------------------------------------- 
+<textzone deck="4">
+	<pos x="1018" y="343"/>
+	<size width="113" height="12"/>
+	<text font="ARIAL GREEK" size="15" color="#FFFFFF" weight="bold" align="left" format="ELAPSED %Pspent"/>
+	<text2 font="ARIAL GREEK" size="15" color="#908f8d" weight="bold" align="left" format="ELAPSED %Pspent"/>
+	<text3 font="ARIAL GREEK" size="15" color="#28acff" weight="bold" align="left" format="ELAPSED %Pspent"/>
+</textzone>
+<textzone deck="4">
+	<pos x="1136" y="343"/>
+	<size width="113" height="12"/>
+	<text font="ARIAL GREEK" size="15" color="#FFFFFF"  weight="bold" align="left" format="REMAIN %Pleft"/>
+	<text2 font="ARIAL GREEK" size="15" color="#908f8d" weight="bold" align="left" format="REMAIN %Pleft"/>
+	<text3 font="ARIAL GREEK" size="15" color="#ed1c24" weight="bold" align="left" format="REMAIN %Pleft"/>
+</textzone>
+<textzone deck="4">
+	<pos x="1018" y="357"/>
+	<size width="90" height="12"/>
+	<text font="ARIAL GREEK" size="15" color="#908f8d" weight="bold" align="left" format="GAIN %PleveldB"/>
+	<text2 font="ARIAL GREEK" size="15" color="#FFFFFF" weight="bold" align="left" format="GAIN %PleveldB"/>
+	<text3 font="ARIAL GREEK" size="15" color="#ed1c24" weight="bold" align="left" format="GAIN %PleveldB"/>
+</textzone>
+<textzone deck="4">
+	<pos x="1136" y="357"/>
+	<size width="56" height="12"/>
+	<text font="ARIAL GREEK" size="15" color="#908f8d" weight="bold" align="left" format="KEY %Pkey"/>
+	<text2 font="ARIAL GREEK" size="15" color="#FFFFFF" weight="bold" align="left" format="KEY %Pkey"/>
+	<text3 font="ARIAL GREEK" size="15" color="#908f8d" weight="bold" align="left" format="KEY %Pcamelot"/>
+	<text4 font="ARIAL GREEK" size="15" color="#FFFFFF" weight="bold" align="left" format="KEY %Pcamelot"/>
+	<text5 font="ARIAL GREEK" size="15" color="#ed1c24" weight="bold" align="left" format="KEY %Pcamelot"/>
+</textzone>
+<textzone deck="4">
+	<pos x="1193" y="357"/>
+	<size width="73" height="12"/>
+	<text font="ARIAL GREEK" size="15" color="#908f8d" weight="bold" align="left" format="PITCH %Ppitch"/>
+	<text2 font="ARIAL GREEK" size="15" color="#FFFFFF" weight="bold" align="left" format="PITCH %Ppitch"/>
+	<text3 font="ARIAL GREEK" size="15" color="#ed1c24" weight="bold" align="left" format="PITCH %Ppitch"/>
+</textzone>
+  
+BPM
+--------------------------------------------------------------------
+<button action="deck 4 beat_tap" rightclick="deck 4 edit_bpm">
+	<pos x="1338" y="300"/>
+	<size width="34" height="17"/>
+	<up x="+0" y="+0"/>
+	<down x="538" y="1430"/>
+</button>
+<textzone deck="4">
+	<pos x="1270" y="297"/>
+	<size width="68" height="23"/>
+	<text font="ARIAL GREEK" size="22" color="#FFFFFF" align="center" weight="bold" format="%Pbpmex"/>
+	<text2 font="ARIAL GREEK" size="22" color="#28acff" align="center" weight="bold" format="%Pbpmex"/>
+	<text3 font="ARIAL GREEK" size="22" color="#908f8d" align="center" weight="bold" format="%Pbpmex"/>
+</textzone>
+
+Play_Stutter 
+------------------------------------------------------------
+<button pannel="deck4a" action="deck 4 play_button" rightclick=" deck 4 reverse while_pressed">
+	<pos x="1107" y="428"></pos>
+	<size width="44" height="26"></size>
+	<selected x="1078" y="1467"></selected>
+	<over x="1078" y="2030"></over>
+	<down x="1078" y="1466"></down>
+</button>
+	
+
+Pause_Stop 
+--------------------------------------------------------------------
+<button pannel="deck4a" action="deck 4 pause_stop" rightclick="holding 500ms ?  deck 4 unload :  deck 4 goto_first_beat">
+	<pos x="1064" y="428"></pos>
+	<size width="41" height="26"></size>
+	<selected x="1035" y="1467"></selected>
+	<over x="1035" y="2030"></over>
+	<down x="8508" y="1466"></down>
+</button>
+
+Cue 
+-------------------------------------------------------------------
+<button pannel="deck4a" action="deck 4 cue_button" rightclick="deck 4 set_cue">
+	<pos x="1022" y="428"></pos>
+	<size width="41" height="26"></size>
+	<selected x="993" y="1467"></selected>
+	<over x="993" y="2030"></over>
+	<down x="993" y="1466"></down>
+</button>
+
+Sync 
+-------------------------------------------------------------------
+<button pannel="deck4a" action="deck 4 sync" rightclick="deck 4 sync while_pressed">
+	<pos x="1153" y="428"></pos>
+	<size width="41" height="26"></size>
+	<over x="1124" y="2030"/>
+	<down x="1124" y="1466"/>
+</button>
+
+
+HotCue 
+-------------------------------------------------------------------
+<button action="deck 4 smart_cue">
+	<pos x="1349" y="331"/>
+	<size width="9" height="11"/>
+	<selected x="449" y="1477"/>
+	<over x="449" y="2039"/>
+	<down x="449" y="1476"/>
+</button>
+<button action="deck 4 hot_cue 1" rightclick="deck 4 set_cue 1" >
+	<pos x="1269" y="348"/>
+	<size width="32" height="21"/>
+	<selected x="1181" y="1472"/>
+	<over x="1181" y="2034"/>
+	<down x="1181" y="1471"/>
+</button>
+<button action="deck 4 hot_cue 2" rightclick="deck 4 set_cue 2" >
+	<pos x="1303" y="348"/>
+	<size width="35" height="21"/>
+	<selected x="1215" y="1472"/>
+	<over x="1215" y="2034"/>
+	<down x="1215" y="1471"/>
+</button>
+<button action="deck 4 hot_cue 3" rightclick="deck 4 set_cue 3" >
+	<pos x="1340" y="348"/>
+	<size width="33" height="21"/>
+	<selected x="1252" y="1472"/>
+	<over x="1252" y="2034"/>
+	<down x="1252" y="1471"/>
+</button>
+
+
+Pitch 
+-------------------------------------------------------------------
+<slider action="deck 4 pitch" orientation="vertical" direction="down" dblclick="deck 4 pitch 100%" rightclick="temporary" >
+	<size width="27" height="100"/>
+	<pos x="1383" y="299"/>
+	<fader>
+		<size width="27" height="10"/>
+		<pos x="531" y="1636"/>
+	</fader>
+	<reset value="50"/>
+</slider>
+<button action="deck 4 pitch_bend -5% 500ms" rightclick="deck 4 pitch_bend -5% 500ms">
+	<pos x="1373" y="426"/>
+  <size width="23" height="19"/>
+  <over x="1236" y="2003"/>
+  <down x="1236" y="1440"/>
+</button>
+<button action="deck 4 pitch_bend +5% 500ms" rightclick="deck 4 pitch_bend +5% 500ms">
+	<pos x="1397" y="426"/>
+  <size width="23" height="19"/>
+  <over x="1260" y="2003"/>
+  <down x="1260" y="1440"/>
+</button>
+--- Pitch Reset ---
+<button action="deck 4 pitch_reset" dblclick="deck 4 pitch 100%" rightclick="deck 4 pitch 100%">
+	<pos x="1413" y="343"/>
+	<size width="12" height="11"/>
+	<selected x="564" y="1636"/>
+	<over x="564" y="2198"/>
+	<down x="563" y="1635"/>
+</button>
+
+--- Key Lock ---
+<button action="deck 4 key_lock">
+	<pos x="1415" y="362"/>
+	<size width="9" height="11"/>
+	<selected x="564" y="1539"/>
+	<over x="564" y="2102"/>
+	<down x="564" y="1539"/>
+</button>
+
+
+
+Loop In Out
+-------------------------------------------------------------------
+<button pannel="deck4a" action="deck 4 loop_in" rightclick="deck 4 reloop">
+	<pos x="1213" y="426"/>
+	<size width="41" height="26"/>
+	<over x="888" y="2027"/>
+	<selected x="888" y="1465"/>
+	<down x="888" y="2026"/>
+</button>
+<button pannel="deck4a" action="deck 4 loop_out" rightclick="deck 4 loop_half">
+	<pos x="1256" y="426"/>
+	<size width="44" height="26"/>
+	<selected x="931" y="1465"></selected>
+	<over x="931" y="2027"></over>
+	<down x="931" y="2026"/>
+</button>
+
+--- Smart Loop ---
+<button pannel="deck4a" action="deck 4 smart_loop">
+	<pos x="1274" y="410"/>
+	<size width="9" height="11"/>
+	<selected x="565" y="1539"/>
+	<over x="565" y="2102"/>
+	<down x="565" y="1539"/>
+</button>
+
+<button pannel="deck4b" action="deck 4 loop_in" rightclick="deck 4 reloop">
+	<pos x="1213" y="426"/>
+	<size width="41" height="26"/>
+	<over x="888" y="2027"/>
+	<selected x="888" y="1465"/>
+	<down x="888" y="2026"/>
+</button>
+<button pannel="deck4b" action="deck 4 loop_out" rightclick="deck 4 loop_half">
+	<pos x="1256" y="426"/>
+	<size width="44" height="26"/>
+	<selected x="931" y="1465"></selected>
+	<over x="931" y="2027"></over>
+	<down x="931" y="2026"/>
+</button>
+
+--- Smart Loop ---
+<button pannel="deck4b" action="deck 4 smart_loop">
+	<pos x="1274" y="410"/>
+	<size width="9" height="11"/>
+	<selected x="564" y="1539"/>
+	<over x="564" y="2102"/>
+	<down x="564" y="1539"/>
+</button>
+
+
+
+************************************************************
+  DOMES & RADAR/SPINNER 
+************************************************************
+--- Deck 1 ---
+<visual type="rotation" source="deck 1 get rotation">
+	<size width="154" height="154"/>
+	<pos x="14" y="124"/>
+	<down x="644" y="2913"/>
+	<clipmask x="308" y="2913"/>
+	<mask x="476" y="2913"/>
+</visual>
+<songpos deck="1" orientation="circle" waveform="no" >
+	<circle/>
+	<size width="154" height="154"/>
+	<pos x="14" y="124"/>
+	<volume x="349" y="2116"/>
+	<selected x="349" y="1554"/>
+	<clipmask x="639" y="2742"/>
+	<mousemask x="639" y="2742"/>
+</songpos>
+<scratch deck="1">
+	<size width="154" height="154"/>
+	<pos x="14" y="124"/>
+	<mousemask x="307" y="2913"/>
+</scratch>
+
+--- Deck 2 ---
+<visual type="rotation" source="deck 2 get rotation">
+	<size width="154" height="154"/>
+	<pos x="862" y="124"/>
+	<down x="644" y="2913"/>
+	<clipmask x="308" y="2913"/>
+	<mask x="476" y="2913"/>
+</visual>
+<songpos deck="2" orientation="circle" waveform="no" >
+	<circle/>
+	<size width="154" height="154"/>
+	<pos x="862" y="124"/>
+	<volume x="879" y="2116"/>
+	<selected x="879" y="1554"/>
+	<clipmask x="639" y="2742"/>
+	<mousemask x="639" y="2742"/>
+</songpos>
+<scratch deck="2">
+	<size width="154" height="154"/>
+	<pos x="862" y="124"/>
+	<mousemask x="307" y="2913"/>
+</scratch>
+
+--- Deck 4 ---
+<visual type="rotation" source="deck 4 get rotation">
+	<size width="154" height="154"/>
+	<pos x="862" y="300"/>
+	<down x="644" y="2913"/>
+	<clipmask x="308" y="2913"/>
+	<mask x="476" y="2913"/>
+</visual>
+<songpos deck="4" orientation="circle" waveform="no" >
+	<circle/>
+	<size width="154" height="154"/>
+	<pos x="862" y="300"/>
+	<volume x="879" y="2116"/>
+	<selected x="10" y="3372"/>
+	<clipmask x="639" y="2742"/>
+	<mousemask x="639" y="2742"/>
+</songpos>
+<scratch deck="4">
+	<size width="154" height="154"/>
+	<pos x="862" y="300"/>
+	<mousemask x="307" y="2913"/>
+</scratch>
+
+
+
+--- Deck 3 ---
+<visual type="rotation" source="deck 3 get rotation">
+	<size width="154" height="154"/>
+	<pos x="14" y="300"/>
+	<down x="644" y="2913"/>
+	<clipmask x="308" y="2913"/>
+	<mask x="476" y="2913"/>
+</visual>
+<songpos deck="3" orientation="circle" waveform="no" >
+	<circle/>
+	<size width="154" height="154"/>
+	<pos x="14" y="300"/>
+	<volume x="349" y="2116"/>
+	<selected x="10" y="3213"/>
+	<clipmask x="639" y="2742"/>
+	<mousemask x="639" y="2742"/>
+</songpos>
+<scratch deck="3">
+	<size width="154" height="154"/>
+	<pos x="14" y="300"/>
+	<mousemask x="307" y="2913"/>
+</scratch>
+
+
+
+
+************************************************************
+ PANNELS
+************************************************************
+<pannel id="mixer" group="center_pannel" visible="yes">
+	  <pos x="587" y="116"/>
+	  <size width="267" height="345"/>
+	  <down x="587" y="116"/>
+</pannel>
+<pannel id="video" group="center_pannel" visible="no">
+	  <pos x="587" y="116"/>
+	  <size width="267" height="345"/>
+	  <down x="+0" y="3214"/>
+</pannel>
+<pannel id="scratch" group="center_pannel" visible="no">
+	  <pos x="587" y="116"/>
+	  <size width="267" height="345"/>
+	  <down x="224" y="3214"/>
+</pannel>
+
+
+************************************************************
+ PANNEL SELECTORS
+************************************************************
+--- In Mixer ---
+<button pannel="mixer" action="skin_pannel 'mixer' on">
+	<pos x="629" y="122"/>
+	<size width="56" height="19"/>
+	<selected x="989" y="3233"/>
+	<over x="989" y="3193"/>
+	<up x="989" y="3213"/>
+		<tooltip>Show Audio Mixer</tooltip>	
+</button>
+<button pannel="mixer" action="skin_pannel 'video' on">
+	<pos x="693" y="122"/>
+	<size width="56" height="19"/>
+	<selected x="1053" y="3233"/>
+	<over x="1053" y="3193"/>
+	<up x="1053" y="3213"/>
+	<tooltip>Show Video Mixer</tooltip>	
+</button>
+<button pannel="mixer" action="skin_pannel 'scratch' on">
+	<pos x="757" y="122"/>
+	<size width="56" height="19"/>
+	<selected x="1116" y="3233"/>
+	<over x="1116" y="3193"/>
+	<up x="1116" y="3213"/>
+	<tooltip>Show Scratch Mixer</tooltip>
+</button>
+
+--- In Video ---
+<button pannel="video" action="skin_pannel 'mixer' on">
+	<pos x="629" y="122"/>
+	<size width="56" height="19"/>
+	<selected x="989" y="3233"/>
+	<over x="989" y="3193"/>
+	<up x="989" y="3213"/>
+		<tooltip>Show Audio Mixer</tooltip>	
+</button>
+<button pannel="video" action="skin_pannel 'video' on">
+	<pos x="693" y="122"/>
+	<size width="56" height="19"/>
+	<selected x="1053" y="3233"/>
+	<over x="1053" y="3193"/>
+	<up x="1053" y="3213"/>
+	<tooltip>Show Video Mixer</tooltip>	
+</button>
+<button pannel="video" action="skin_pannel 'scratch' on">
+	<pos x="757" y="122"/>
+	<size width="56" height="19"/>
+	<selected x="1116" y="3233"/>
+	<over x="1116" y="3193"/>
+	<up x="1116" y="3213"/>
+	<tooltip>Show Scratch Mixer</tooltip>
+</button>
+--- In Scratch ---
+<button pannel="scratch" action="skin_pannel 'mixer' on">
+	<pos x="629" y="122"/>
+	<size width="56" height="19"/>
+	<selected x="989" y="3233"/>
+	<over x="989" y="3193"/>
+	<up x="989" y="3213"/>
+	<tooltip>Show Audio Mixer</tooltip>	
+</button>
+<button pannel="scratch" action="skin_pannel 'video' on">
+	<pos x="693" y="122"/>
+	<size width="56" height="19"/>
+	<selected x="1053" y="3233"/>
+	<over x="1053" y="3193"/>
+	<up x="1053" y="3213"/>
+	<tooltip>Show Video Mixer</tooltip>	
+</button>
+<button pannel="scratch" action="skin_pannel 'scratch' on">
+	<pos x="757" y="122"/>
+	<size width="56" height="19"/>
+	<selected x="1116" y="3233"/>
+	<over x="1116" y="3193"/>
+	<up x="1116" y="3213"/>
+	<tooltip>Show Scratch Mixer</tooltip>
+</button>
+
+
+************************************************************
+  AUDIO MIXER  
+************************************************************
+--- Crossfader ---
+<slider pannel="mixer" action="crossfader" orientation="horizontal" dblclick="crossfader 50%" rightclick="temporary">
+	<pos x="653" y="417"/>
+	<size width="138" height="39"/>
+	<fader>
+	  <pos x="713" y="1711"/>
+		<size width="17" height="39"/>
+	</fader>
+</slider>
+
+--- Gain Deck 1 ---
+<slider pannel="mixer" action="deck 1 gain" orientation="round" dblclick="deck 1 gain 50%" rightclick="deck 1 match_gain">
+	<pos x="617" y="160"/>
+		<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+	<fader sensibility="250" anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider>
+
+--- EQ Deck 1 ---
+<slider pannel="mixer" action="deck 1 eq_high" orientation="round" dblclick="deck 1 eq_high 50%" rightclick="deck 1 eq_high 0% ? deck 1 eq_high 50% : deck 1 eq_high 0%">
+	<pos x="617" y="204"/>
+	<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+	<fader anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider>
+
+
+<slider pannel="mixer" action="deck 1 eq_mid" orientation="round" dblclick="deck 1 eq_mid 50%" rightclick="deck 1 eq_mid 0% ? deck 1 eq_mid 50% : deck 1 eq_mid 0%">
+	<pos x="617" y="244"/>
+	<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+	<fader anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider>
+
+<slider pannel="mixer" action="deck 1 eq_low" orientation="round" dblclick="deck 1 eq_low 50%" rightclick="deck 1 eq_low 0% ? deck 1 eq_low 50% : deck 1 eq_low 0%">
+	<pos x="617" y="285"/>
+	<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+	<fader anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider>
+
+
+--- Gain Deck 2 --- +59
+<slider pannel="mixer" action="deck 2 gain" orientation="round" dblclick="deck 2 gain 50%" rightclick="deck 2 match_gain">
+	<pos x="683" y="160"/>
+		<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+	<fader sensibility="250" anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider>
+
+--- EQ Deck 2 ---
+<slider pannel="mixer" action="deck 2 eq_high" orientation="round" dblclick="deck 2 eq_high 50%" rightclick="deck 2 eq_high 0% ? deck 2 eq_high 50% : deck 2 eq_high 0%">
+	<pos x="683" y="204"/>
+	<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+	<fader anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider>
+
+
+<slider pannel="mixer" action="deck 2 eq_mid" orientation="round" dblclick="deck 2 eq_mid 50%" rightclick="deck 2 eq_mid 0% ? deck 2 eq_mid 50% : deck 2 eq_mid 0%">
+	<pos x="683" y="244"/>
+	<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+	<fader anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider>
+
+<slider pannel="mixer" action="deck 2 eq_low" orientation="round" dblclick="deck 2 eq_low 50%" rightclick="deck 2 eq_low 0% ? deck 2 eq_low 50% : deck 2 eq_low 0%">
+	<pos x="683" y="285"/>
+	<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+	<fader anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider>
+
+
+--- Gain Deck 3 --- +61
+<slider pannel="mixer" action="deck 3 gain" orientation="round" dblclick="deck 3 gain 50%" rightclick="deck 3 match_gain">
+	<pos x="752" y="160"/>
+		<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+	<fader sensibility="250" anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider> 
+
+-
+--- EQ Deck 3 --- +61
+<slider pannel="mixer" action="deck 3 eq_high" orientation="round" dblclick="deck 3 eq_high 50%" rightclick="deck 3 eq_high 0% ? deck 3 eq_high 50% : deck 3 eq_high 0%">
+	<pos x="752" y="204"/>
+	<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+	<fader anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider>
+
+
+<slider pannel="mixer" action="deck 3 eq_mid" orientation="round" dblclick="deck 3 eq_mid 50%" rightclick="deck 3 eq_mid 0% ? deck 3 eq_mid 50% : deck 3 eq_mid 0%">
+	<pos x="752" y="244"/>
+	<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+	<fader anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider>
+
+<slider pannel="mixer" action="deck 3 eq_low" orientation="round" dblclick="deck 3 eq_low 50%" rightclick="deck 3 eq_low 0% ? deck 3 eq_low 50% : deck 3 eq_low 0%">
+	<pos x="752" y="285"/>
+	<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+	<fader anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider>
+
+
+
+--- Gain Deck 4 --- +58
+<slider pannel="mixer" action="deck 4 gain" orientation="round" dblclick="deck 4 gain 50%" rightclick="deck 4 match_gain">
+	<pos x="817" y="160"/>
+		<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+	<fader sensibility="250" anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider> 
+
+-
+--- EQ Deck 4 --- +58
+<slider pannel="mixer" action="deck 4 eq_high" orientation="round" dblclick="deck 4 eq_high 50%" rightclick="deck 4 eq_high 0% ? deck 3 eq_high 50% : deck 4 eq_high 0%">
+	<pos x="817" y="204"/>
+	<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+	<fader anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider>
+
+
+<slider pannel="mixer" action="deck 4 eq_mid" orientation="round" dblclick="deck 4 eq_mid 50%" rightclick="deck 4 eq_mid 0% ? deck 4 eq_mid 50% : deck 4 eq_mid 0%">
+	<pos x="817" y="244"/>
+	<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+	<fader anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider>
+
+<slider pannel="mixer" action="deck 4 eq_low" orientation="round" dblclick="deck 4 eq_low 50%" rightclick="deck 4 eq_low 0% ? deck 4 eq_low 50% : deck 4 eq_low 0%">
+	<pos x="817" y="285"/>
+	<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+	<fader anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider>
+
+
+VU-METERS
+------------------------------------------------------------
+<visual pannel="mixer" chan="1" source="deck 1 get level" type="linear" orientation="vertical" direction="up">
+	<size width="10" height="232"/>
+	<pos x="597" y="153"/>
+	<down x="948" y="3383"/>	
+</visual>
+<visual pannel="mixer" chan="2" source="deck 2 get level" type="linear" orientation="vertical" direction="up">
+	<size width="10" height="232"/>
+	<pos x="664" y="153"/>
+		<down x="1083" y="3383"/>
+</visual>
+<visual pannel="mixer" chan="3" source="deck 3 get level" type="linear" orientation="vertical" direction="up">
+	<size width="10" height="232"/>
+	<pos x="732" y="153"/>
+	<down x="1015" y="3383"/>		
+</visual>
+<visual pannel="mixer" chan="4" source="deck 4 get level" type="linear" orientation="vertical" direction="up">
+	<size width="10" height="232"/>
+	<pos x="798" y="153"/>
+	<down x="1149" y="3383"/>	
+</visual>
+
+
+
+
+Prelisten 
+------------------------------------------------------------
+
+<button pannel="mixer" action="deck 1 pfl">
+  <size width="25" height="23"/>
+  <pos x="615" y="387"/>
+  <up x="+0" y="+0"/>
+  <selected x="966" y="3617" />
+   <down x="966" y="3617" />
+   <over x="966" y="3644" />
+</button>
+<button pannel="mixer" action="deck 2 pfl">
+  <size width="25" height="23"/>
+  <pos x="682" y="387"/>
+  <up x="+0" y="+0"/>
+  <selected x="1101" y="3617" />
+   <down x="1101" y="3617" />
+        <over x="1101" y="3644" />
+</button>
+
+<button pannel="mixer" action="deck 3 pfl">
+  <size width="25" height="23"/>
+  <pos x="750" y="387"/>
+  <up x="+0" y="+0"/>
+  <selected x="1033" y="3617" />
+   <down x="1033" y="3617" />
+      <over x="1033" y="3644" />
+</button>
+<button pannel="mixer" action="deck 4 pfl">
+  <size width="25" height="23"/>
+  <pos x="816" y="387"/>
+  <up x="+0" y="+0"/>
+  <selected x="1167" y="3617" />
+   <down x="1167" y="3617" />
+           <over x="1167" y="3644" />
+</button>
+
+Levels Sliders
+-----------------------------------------------------------
+<slider pannel="mixer" action="deck 1 level" orientation="vertical" dblclick="reset" rightclick="temporary">
+	<size width="27" height="72"/>
+	<pos x="614" y="313"/>
+	<fader>
+		<size width="27" height="8"/>
+		<pos x="686" y="1578"/>
+	</fader>
+</slider>
+<slider pannel="mixer" action="deck 2 level" orientation="vertical" dblclick="reset" rightclick="temporary">
+	<size width="27" height="72"/>
+	<pos x="681" y="313"/>
+	<fader>
+		<size width="27" height="8"/>
+		<pos x="686" y="1578"/>
+	</fader>
+</slider>
+<slider pannel="mixer" action="deck 3 level" orientation="vertical" dblclick="reset" rightclick="temporary">
+	<size width="27" height="72"/>
+	<pos x="749" y="313"/>
+	<fader>
+		<size width="27" height="8"/>
+		<pos x="686" y="1578"/>
+	</fader>
+</slider>
+<slider pannel="mixer" action="deck 4 level" orientation="vertical" dblclick="reset" rightclick="temporary">
+	<size width="27" height="72"/>
+	<pos x="815" y="313"/>
+	<fader>
+		<size width="27" height="8"/>
+		<pos x="686" y="1578"/>
+	</fader>
+</slider>
+
+
+************************************************************
+  VIDEO MIXER  
+************************************************************
+<video pannel="video" source="master">
+  <pos x="597" y="151"/>
+  <size width="246" height="133"/>
+  <up x="597" y="3249"/>
+</video>
+<video pannel="video" source="channel" chan="left">
+  <pos x="597" y="289"/>
+  <size width="120" height="70"/>
+  <up x="597" y="3387"/>
+</video>
+<video pannel="video" source="channel" chan="right">
+  <pos x="723" y="289"/>
+  <size width="120" height="70"/>
+  <up x="723" y="3387"/>
+</video>
+
+--- Video over on previews --
+
+
+--- Video activate on main --
+<button pannel="video" action="video on" rightclick="video">
+  <pos x="597" y="151"/>
+  <size width="246" height="133"/>
+</button>
+--- Video transition on previews --
+<button pannel="video" action="video_transition 'left'" dblclick="video_crossfader 0%" rightclick="video_crossfader 0% while_pressed">
+  <pos x="597" y="289"/>
+  <size width="120" height="70"/>
+</button>
+<button pannel="video" action="video_transition 'right'" dblclick="video_crossfader 100%" rightclick="video_crossfader 100% while_pressed">
+  <pos x="723" y="289"/>
+  <size width="120" height="70"/>
+</button>
+
+Video FX dropdown
+------------------------------------------------------------
+<button pannel="video" action="video_transition" rightclick="temporary">
+	<pos x="613" y="383"/>
+	<size width="92" height="19"/>
+	<selected x="+0" y="3679"/>
+	<over x="+0" y="3706"/>
+	<up x="+0" y="3481"/>
+	<down x="+0" y="3679"/>
+	<size width="68" height="15"/>
+	<text dx="3" dy="2" width="68" font="ARIAL GREEK" size="14" color="#ffffff" align="center" format="%videotransition" scroll="yes"/>
+</button>
+<button pannel="video" action="video_fx" rightclick="temporary">
+	<pos x="721" y="383"/>
+	<size width="92" height="19"/>
+	<selected x="+0" y="3679"/>
+	<over x="+0" y="3706"/>
+	<up x="+0" y="3481"/>
+	<down x="+0" y="3679"/>
+	<size width="68" height="15"/>
+	<text dx="3" dy="2" width="68" font="ARIAL GREEK" size="14" color="#ffffff" align="center" format="%videofx" scroll="yes"/>
+</button>
+<button pannel="video" action="video_transition_select">
+	<pos x="684" y="383"/>
+	<size width="19" height="19"/>
+</button>
+<button pannel="video" action="video_fx_select">
+	<pos x="793" y="383"/>
+	<size width="19" height="19"/>
+</button>
+
+Video FX CTRL knob
+------------------------------------------------------------
+<slider pannel="video" action="video_fx_slider" orientation="round">
+	<pos x="818" y="379"/>
+	<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+		<up x="127" y="3130"/>
+	<down x="127" y="3130"/>
+	<fader anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider>
+
+
+Video Auto Crossfader & Linked
+------------------------------------------------------------
+<button pannel="video" action="video_crossfader_auto">
+	<pos x="601" y="406"/>
+	<size width="11" height="14"/>
+	<selected x="+0" y="3596"/>
+	<down x="601" y="3504" />
+	<up x="601" y="3504" />
+	<over x="+0" y="3569" />
+</button>
+<button pannel="video" action="video_crossfader_link">
+	<pos x="830" y="406"/>
+	<size width="11" height="14"/>
+	<selected x="+0" y="3598"/>
+	<down x="601" y="3504" />
+	<up x="601" y="3504" />
+	<over x="+0" y="3571" />
+</button>
+Toggle audio a& video crossfader
+----------------------------------------------------------
+<pannel id="crossfader_video" pannel="video" group="crossfader" visible="yes">
+	<pos x="642" y="428"/>
+	<size width="154" height="27"/>
+</pannel>
+<pannel id="crossfader_audio" pannel="video" group="crossfader" visible="no">
+	<pos x="642" y="428"/>
+	<size width="154" height="27"/>
+</pannel>
+<button pannel="crossfader_video" action="skin_pannel 'crossfader_audio' on">
+	<pos x="678" y="410"/>
+	<size width="84" height="11"/>
+	<up x="678" y="3508"/>
+	<over x="678" y="3803" />
+	<down x="678" y="3508"/>
+</button>
+<button pannel="crossfader_audio" action="skin_pannel 'crossfader_video' on">
+	<pos x="678" y="410"/>
+	<size width="84" height="11"/>
+	<up x="678" y="3569"/>
+	<over x="678" y="3818" />
+	<down x="678" y="3569"/>
+</button>
+
+<slider pannel="crossfader_video" action="video_crossfader" orientation="horizontal" dblclick="video_crossfader 50%" rightclick="video_crossfader while_pressed">
+	<pos x="642" y="428"/>
+	<size width="154" height="27"/>
+	<up x="642" y="3525"/>
+	<down x="642" y="3525"/>
+	<selected x="642" y="3525"/>
+	<fader>
+	  <pos x="710" y="3585"/>
+	   <size width="20" height="27"/>
+	</fader>
+</slider>
+<slider pannel="crossfader_audio" action="crossfader" orientation="horizontal" dblclick="crossfader 50%" rightclick="crossfader while_pressed">
+	<pos x="642" y="428"/>
+	<size width="154" height="27"/>
+	<up x="642" y="3525"/>
+	<down x="642" y="3525"/>
+	<selected x="642" y="3525"/>
+	<fader>
+	  <pos x="710" y="3585"/>
+	   <size width="20" height="27"/>
+	</fader>
+</slider>
+
+
+Crossfade Video Selectors
+
+---------------------
+<button pannel="crossfader_video" action="deck 1 leftvideo_button" rightclick="deck 1 overvideo" >
+	<pos x="595" y="424"></pos>
+	<size width="16" height="16"></size>
+		<selected x="595" y="1715"/>
+	<over x="595" y="2278"/>
+		<up x="+0" y="3522"/>
+		<down x="+0" y="3522"/>
+</button>
+<button pannel="crossfader_video" action="deck 2 leftvideo_button" rightclick="deck 2 overvideo" >
+	<pos x="614" y="424"></pos>
+	<size width="16" height="16"></size>
+		<selected x="614" y="1715"/>
+	<over x="614" y="2278"/>
+		<up x="+0" y="3522"/>
+		<down x="+0" y="3522"/>
+</button>
+<button pannel="crossfader_video" action="deck 3 leftvideo_button" rightclick="deck 3 overvideo" >
+	<pos x="595" y="442"></pos>
+	<size width="16" height="16"></size>
+		<selected x="595" y="1734"/>
+	<over x="595" y="2297"/>
+		<up x="+0" y="3542"/>
+		<down x="+0" y="3542"/>
+</button>
+<button pannel="crossfader_video" action="deck 4 leftvideo_button" rightclick="deck 4 overvideo" >
+	<pos x="614" y="442"></pos>
+	<size width="16" height="16"></size>
+		<selected x="614" y="1734"/>
+	<over x="614" y="2297"/>
+		<up x="+0" y="3542"/>
+		<down x="+0" y="3542"/>
+</button>
+
+
+
+<button pannel="crossfader_video" action="deck 1 rightvideo_button" rightclick="deck 1 overvideo" >
+	<pos x="811" y="424"></pos>
+	<size width="16" height="16"></size>
+		<selected x="595" y="1715"/>
+	<over x="595" y="2278"/>
+		<up x="+0" y="3522"/>
+		<down x="+0" y="3522"/>
+</button>
+<button pannel="crossfader_video" action="deck 2 rightvideo_button" rightclick="deck 2 overvideo" >
+	<pos x="830" y="424"></pos>
+	<size width="16" height="16"></size>
+		<selected x="614" y="1715"/>
+	<over x="614" y="2278"/>
+		<up x="+0" y="3522"/>
+		<down x="+0" y="3522"/>
+</button>
+<button pannel="crossfader_video" action="deck 3 rightvideo_button" rightclick="deck 3 overvideo" >
+	<pos x="811" y="442"></pos>
+	<size width="16" height="16"></size>
+		<selected x="595" y="1734"/>
+	<over x="595" y="2297"/>
+		<up x="+0" y="3542"/>
+		<down x="+0" y="3542"/>
+</button>
+<button pannel="crossfader_video" action="deck 4 rightvideo_button" rightclick="deck 4 overvideo" >
+	<pos x="830" y="442"></pos>
+	<size width="16" height="16"></size>
+		<selected x="614" y="1734"/>
+	<over x="614" y="2297"/>
+		<up x="+0" y="3542"/>
+		<down x="+0" y="3542"/>
+</button>
+
+
+
+Crossfade Audio Selectors
+---------------------
+<button pannel="crossfader_audio" action="deck 1 leftcross" >
+	<pos x="595" y="424"></pos>
+	<size width="16" height="16"></size>
+		<selected x="595" y="1715"/>
+	<over x="595" y="2278"/>
+		<up x="+0" y="3522"/>
+		<down x="+0" y="3522"/>
+</button>
+<button pannel="crossfader_audio" action="deck 2 leftcross" >
+	<pos x="614" y="424"></pos>
+	<size width="16" height="16"></size>
+		<selected x="614" y="1715"/>
+	<over x="614" y="2278"/>
+		<up x="+0" y="3522"/>
+		<down x="+0" y="3522"/>
+</button>
+<button pannel="crossfader_audio" action="deck 3 leftcross" >
+	<pos x="595" y="442"></pos>
+	<size width="16" height="16"></size>
+		<selected x="595" y="1734"/>
+	<over x="595" y="2297"/>
+		<up x="+0" y="3542"/>
+		<down x="+0" y="3542"/>
+</button>
+<button pannel="crossfader_audio" action="deck 4 leftcross" >
+	<pos x="614" y="442"></pos>
+	<size width="16" height="16"></size>
+		<selected x="614" y="1734"/>
+	<over x="614" y="2297"/>
+		<up x="+0" y="3542"/>
+		<down x="+0" y="3542"/>
+</button>
+
+
+
+<button pannel="crossfader_audio" action="deck 1 rightcross" >
+	<pos x="811" y="424"></pos>
+	<size width="16" height="16"></size>
+		<selected x="595" y="1715"/>
+	<over x="595" y="2278"/>
+		<up x="+0" y="3522"/>
+		<down x="+0" y="3522"/>
+</button>
+<button pannel="crossfader_audio" action="deck 2 rightcross" >
+	<pos x="830" y="424"></pos>
+	<size width="16" height="16"></size>
+		<selected x="614" y="1715"/>
+	<over x="614" y="2278"/>
+		<up x="+0" y="3522"/>
+		<down x="+0" y="3522"/>
+</button>
+<button pannel="crossfader_audio" action="deck 3 rightcross" >
+	<pos x="811" y="442"></pos>
+	<size width="16" height="16"></size>
+		<selected x="595" y="1734"/>
+	<over x="595" y="2297"/>
+		<up x="+0" y="3542"/>
+		<down x="+0" y="3542"/>
+</button>
+<button pannel="crossfader_audio" action="deck 4 rightcross" >
+	<pos x="830" y="442"></pos>
+	<size width="16" height="16"></size>
+		<selected x="614" y="1734"/>
+	<over x="614" y="2297"/>
+		<up x="+0" y="3542"/>
+		<down x="+0" y="3542"/>
+</button>
+
+
+
+************************************************************
+  SCRATCH MIXER  
+************************************************************
+<pannel pannel="scratch" id="left1" group="leftwave" visible="skin_pannel 'scratch' on ? deck 1 leftdeck : no">
+  <pos x="1" y="1"/>
+  <size width="1" height="1"/>
+</pannel>
+<pannel pannel="scratch" id="left2" group="leftwave" visible="skin_pannel 'scratch' on ? deck 2 leftdeck : no">
+  <pos x="1" y="1"/>
+  <size width="1" height="1"/>
+</pannel>
+<pannel pannel="scratch" id="left3" group="leftwave" visible="skin_pannel 'scratch' on ? deck 3 leftdeck : no">
+  <pos x="1" y="1"/>
+  <size width="1" height="1"/>
+</pannel>
+<pannel pannel="scratch" id="left4" group="leftwave" visible="skin_pannel 'scratch' on ? deck 4 leftdeck : no">
+  <pos x="1" y="1"/>
+  <size width="1" height="1"/>
+</pannel>
+
+<pannel pannel="scratch" id="right2" group="rightwave" visible="skin_pannel 'scratch' on ? deck 2 rightdeck : no">
+  <pos x="1" y="1"/>
+  <size width="1" height="1"/>
+</pannel>
+<pannel pannel="scratch" id="right4" group="rightwave" visible="skin_pannel 'scratch' on ? deck 4 rightdeck : no">
+  <pos x="1" y="1"/>
+  <size width="1" height="1"/>
+</pannel>
+<pannel pannel="scratch" id="right1" group="rightwave" visible="skin_pannel 'scratch' on ? deck 1 rightdeck : no">
+  <pos x="1" y="1"/>
+  <size width="1" height="1"/>
+</pannel>
+<pannel pannel="scratch" id="right3" group="rightwave" visible="skin_pannel 'scratch' on ? deck 3 rightdeck : no">
+  <pos x="1" y="1"/>
+  <size width="1" height="1"/>
+</pannel>
+
+ <scratchwave pannel="left1" deck="1" orientation="vertical" length="2000" >
+  <pos x="599" y="150"/>
+  <size width="66" height="304"/>
+  <down x="234" y="3583"/>
+  <up x="234" y="3248"/>
+ </scratchwave>
+  <scratchwave pannel="left3" deck="3" orientation="vertical" length="2000" >
+  <pos x="599" y="150"/>
+  <size width="66" height="304"/>
+  <down x="234" y="3896"/>
+  <up x="234" y="3248"/>
+ </scratchwave>
+   <scratchwave pannel="left2" deck="2" orientation="vertical" length="2000" >
+  <pos x="599" y="150"/>
+  <size width="66" height="304"/>
+  <down x="414" y="3583"/>
+  <up x="414" y="3248"/>
+ </scratchwave>
+   <scratchwave pannel="left4" deck="4" orientation="vertical" length="2000" >
+  <pos x="599" y="150"/>
+  <size width="66" height="304"/>
+  <down x="414" y="3896"/>
+  <up x="414" y="3248"/>
+ </scratchwave>
+ 
+ 
+  <scratchwave pannel="right2" deck="2" orientation="vertical" length="2000">
+  <pos x="779" y="150"/>
+  <size width="66" height="304"/>
+  <down x="414" y="3583"/>
+  <up x="414" y="3248"/>
+ </scratchwave>
+   <scratchwave pannel="right4" deck="4" orientation="vertical" length="2000">
+  <pos x="779" y="150"/>
+  <size width="66" height="304"/>
+  <down x="414" y="3896"/>
+  <up x="414" y="3248"/>
+ </scratchwave>
+  <scratchwave pannel="right1" deck="1" orientation="vertical" length="2000">
+  <pos x="779" y="150"/>
+  <size width="66" height="304"/>
+  <down x="234" y="3583"/>
+  <up x="234" y="3248"/>
+ </scratchwave>
+  <scratchwave pannel="right3" deck="3" orientation="vertical" length="2000">
+  <pos x="779" y="150"/>
+  <size width="66" height="304"/>
+  <down x="234" y="3896"/>
+  <up x="234" y="3248"/>
+ </scratchwave>
+
+CLONE 
+-------------------------------------------------------
+<button pannel="scratch" action="deck right clone_deck leftdeck" >
+		<pos x="685" y="290"></pos>
+		<size width="34" height="21"/>
+		<down x="321" y="3732"/>
+		<over x="322" y="3959"/>
+		<up x="322" y="3389"/>
+</button>
+<button pannel="scratch" action="deck left clone_deck rightdeck" >
+		<pos x="721" y="290"></pos>
+		<size width="36" height="21"/>
+		<down x="357" y="3732"/>
+		<over x="358" y="3959"/>
+		<up x="358" y="3389"/>
+</button>
+GAIN 
+-------------------------------------------------------
+<slider pannel="scratch" action="deck left gain" orientation="round" dblclick="deck left gain 50%" rightclick="deck left match_gain">
+	<pos x="692" y="173"/>
+	<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+		<up x="127" y="3130"/>
+	<down x="127" y="3130"/>
+	<fader sensibility="250" anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider>
+<slider pannel="scratch" action="deck right gain" orientation="round" dblclick="deck right gain 50%" rightclick="deck right match_gain">
+	<pos x="726" y="173"/>
+	<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+		<up x="127" y="3130"/>
+	<down x="127" y="3130"/>
+	<fader sensibility="250" anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider>
+
+TIMECODE MODE 
+-------------------------------------------------------
+<button pannel="scratch" action="deck 1 timecode_mode smart & deck 2 timecode_mode smart & deck 3 timecode_mode smart & deck 4 timecode_mode smart">
+		<pos x="684" y="233"/>
+		<size width="23" height="16"/>
+		<selected x="321" y="3675"/>
+		<over x="321" y="3902"/>
+		<up x="321" y="3331"/>
+</button>
+<button pannel="scratch" action="deck 1 timecode_mode relative & deck 2 timecode_mode relative & deck 3 timecode_mode relative & deck 4 timecode_mode relative">
+		<pos x="707" y="233"/>
+		<size width="26" height="16"/>
+		<selected x="343" y="3675"/>
+		<over x="343" y="3902"/>
+		<up x="343" y="3331"/>
+</button>
+<button pannel="scratch" action="deck 1 timecode_mode absolute & deck 2 timecode_mode absolute & deck 3 timecode_mode absolute & deck 4 timecode_mode absolute">
+		<pos x="735" y="233"/>
+		<size width="23" height="16"/>
+		<selected x="371" y="3675"/>
+		<over x="371" y="3902"/>
+		<up x="371" y="3331"/>
+</button>
+
+--- Active Timecode Deck A
+<button pannel="scratch" action="deck left timecode_active">
+		<pos x="693" y="344" />
+		<size width="20" height="19" />
+		<selected x="329" y="3803" />
+		<down x="329" y="3803" />
+		<up x="329" y="3442" />
+		<over x="329" y="4028" />
+</button>
+<button pannel="scratch" action="deck right timecode_active">
+		<pos x="693" y="390" />
+		<size width="20" height="19" />
+		<selected x="329" y="3849" />
+		<down x="329" y="3849" />
+		<up x="329" y="3442" />
+		<over x="329" y="4074" />
+</button>
+
+----- Timecode Quality ------
+<visual pannel="scratch" type="linear" source="deck left get timecode_quality" orientation="horizontal" direction="up">
+		<size width="30" height="10" />
+		<pos x="720" y="349" />
+		<down x="357" y="3807" />
+		<up x="357" y="3447" />
+</visual>
+<visual pannel="scratch" type="linear" source="deck right get timecode_quality" orientation="horizontal" direction="up">
+		<size width="30" height="10" />
+		<pos x="720" y="395" />
+		<down x="357" y="3807" />
+		<up x="357" y="3493" />
+</visual>
+
+----- Beatlock and SmartScratch
+<button pannel="scratch" action="deck left smart_scratch">
+	<pos x="680" y="424"/>
+	<size width="9" height="11"/>
+	<selected x="456" y="1709"/>
+	<up x="425" y="233"/>
+	<over x="456" y="2271"/>
+	<down x="456" y="1709"/>
+</button>
+<button pannel="scratch" action="deck left beatlock">
+	<pos x="680" y="437"/>
+	<size width="9" height="11"/>
+	<selected x="456" y="1709"/>
+	<up x="425" y="233"/>
+	<over x="456" y="2271"/>
+	<down x="456" y="1709"/>
+</button>
+<button pannel="scratch" action="deck right smart_scratch">
+	<pos x="756" y="424"/>
+	<size width="9" height="11"/>
+	<selected x="456" y="1709"/>
+	<up x="425" y="233"/>
+	<over x="456" y="2271"/>
+	<down x="456" y="1709"/>
+</button>
+<button pannel="scratch" action="deck right beatlock">
+	<pos x="756" y="437"/>
+	<size width="9" height="11"/>
+	<selected x="456" y="1709"/>
+	<up x="425" y="233"/>
+	<over x="456" y="2271"/>
+	<down x="456" y="1709"/>
+</button>
+
+Crossfade Selectors
+---------------------
+<button pannel="mixer" action="deck 1 leftcross" >
+	<pos x="595" y="420"></pos>
+	<size width="16" height="16"></size>
+		<selected x="595" y="1715"/>
+	<over x="595" y="2278"/>
+</button>
+<button pannel="mixer" action="deck 2 leftcross" >
+	<pos x="614" y="420"></pos>
+	<size width="16" height="16"></size>
+		<selected x="614" y="1715"/>
+	<over x="614" y="2278"/>
+</button>
+<button pannel="mixer" action="deck 3 leftcross" >
+	<pos x="595" y="439"></pos>
+	<size width="16" height="16"></size>
+		<selected x="595" y="1734"/>
+	<over x="595" y="2297"/>
+</button>
+<button pannel="mixer" action="deck 4 leftcross" >
+	<pos x="614" y="439"></pos>
+	<size width="16" height="16"></size>
+		<selected x="614" y="1734"/>
+	<over x="614" y="2297"/>
+</button>
+
+
+<button pannel="mixer" action="deck 1 rightcross" >
+	<pos x="815" y="420"></pos>
+	<size width="16" height="16"></size>
+		<selected x="595" y="1715"/>
+	<over x="595" y="2278"/>
+</button>
+<button pannel="mixer" action="deck 2 rightcross" >
+	<pos x="834" y="420"></pos>
+	<size width="16" height="16"></size>
+		<selected x="614" y="1715"/>
+	<over x="614" y="2278"/>
+</button>
+<button pannel="mixer" action="deck 3 rightcross" >
+	<pos x="815" y="439"></pos>
+	<size width="16" height="16"></size>
+		<selected x="595" y="1734"/>
+	<over x="595" y="2297"/>
+</button>
+<button pannel="mixer" action="deck 4 rightcross" >
+	<pos x="834" y="439"></pos>
+	<size width="16" height="16"></size>
+		<selected x="614" y="1734"/>
+	<over x="614" y="2297"/>
+</button>
+
+
+
+
+Deck selectors
+----------------------
+<button action="deck 1 select & deck 1 leftdeck" >
+	<pos x="17" y="123"></pos>
+	<size width="22" height="22"></size>
+		<selected x="17" y="2374"/>
+	<over x="146" y="2374"/>
+</button>
+<button action="deck 3 select & deck 3 leftdeck" >
+	<pos x="17" y="299"></pos>
+	<size width="22" height="22"></size>
+		<selected x="17" y="2550"/>
+	<over x="146" y="2550"/>
+</button>
+
+<button action="deck 2 select & deck 2 rightdeck" >
+	<pos x="865" y="123"></pos>
+	<size width="22" height="22"></size>
+		<selected x="864" y="2374"/>
+	<over x="993" y="2374"/>
+</button>
+<button action="deck 4 select & deck 4 rightdeck" >
+	<pos x="865" y="299"></pos>
+	<size width="22" height="22"></size>
+		<selected x="864" y="2550"/>
+	<over x="993" y="2550"/>
+</button>
+
+Side selectors
+-----------------------
+<button action="deck 1 leftdeck" >
+	<pos x="15" y="271"></pos>
+	<size width="36" height="11"></size>
+		<selected x="15" y="2700"/>
+	<over x="15" y="2700"/>
+</button>
+
+
+<button action="deck 3 leftdeck" >
+	<pos x="15" y="448"></pos>
+	<size width="36" height="11"></size>
+		<selected x="15" y="2700"/>
+	<over x="15" y="2700"/>
+</button>
+
+
+
+<button action="deck 2 rightdeck" >
+	<pos x="863" y="271"></pos>
+	<size width="36" height="11"></size>
+		<selected x="129" y="2700"/>
+	<over x="129" y="2700"/>
+</button>
+
+<button action="deck 4 rightdeck">
+	<pos x="863" y="448"></pos>
+	<size width="36" height="11"></size>
+		<selected x="129" y="2700"/>
+	<over x="129" y="2700"/>
+</button>
+
+
+Master deck
+-----------------------
+<button pannel="deck1a" action="deck 1 masterdeck" >
+	<pos x="303" y="233"></pos>
+	<size width="45" height="11"></size>
+		<selected x="303" y="2485"/>
+	<over x="303" y="2661"/>
+</button>
+<button pannel="deck3a" action="deck 3 masterdeck" >
+	<pos x="303" y="410"></pos>
+	<size width="45" height="11"></size>
+		<selected x="303" y="2486"/>
+	<over x="303" y="2662"/>
+</button>
+
+<button pannel="deck2a" action="deck 2 masterdeck" >
+	<pos x="1152" y="233"></pos>
+	<size width="45" height="11"></size>
+		<selected x="303" y="2485"/>
+	<over x="303" y="2661"/>
+</button>
+<button pannel="deck4a" action="deck 4 masterdeck" >
+	<pos x="1152" y="410"></pos>
+	<size width="45" height="11"></size>
+		<selected x="303" y="2486"/>
+	<over x="303" y="2662"/>
+</button>
+
+Headphones & Master Volume
+--------------------
+--- master_volume ---
+<slider action="master_volume" orientation="round">
+	<pos x="1048" y="2"/>
+	<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+	<fader anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider>
+--- headphone_volume ---
+<slider action="headphone_volume" orientation="round">
+	<pos x="905" y="2"/>
+	<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+	<fader anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider>
+--- headphone_mix ---
+<slider action="headphone_mix" orientation="round">
+	<pos x="951" y="2"/>
+	<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+	<fader anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider>
+
+
+Pannels for effect vs play control
+-----------------------------------
+<pannel id="deck1a" group="deck1" visible="yes">
+	<size width="298" height="59"/>
+	<pos x="169" y="228"/>
+  <down x="+0" y="+0"/>
+  <up x="+0" y="+0"/>
+  <selected x="+0" y="+0"/>
+</pannel>
+<pannel id="deck1b" group="deck1" visible="no">
+	<size width="298" height="59"/>
+	<pos x="169" y="228"/>
+  <down x="12" y="3104"/>
+  <up x="12" y="3104"/>
+  <selected x="12" y="3104"/>
+</pannel>
+<pannel id="deck1c" group="deck1" visible="no">
+	<size width="298" height="59"/>
+	<pos x="169" y="228"/>
+  <down x="433" y="3104"/>
+  <up x="433" y="3104"/>
+  <selected x="433" y="3104"/>
+</pannel>
+
+
+
+<pannel id="deck3a" group="deck3" visible="yes">
+	<size width="298" height="59"/>
+	<pos x="169" y="405"/>
+  <down x="+0" y="+0"/>
+  <up x="+0" y="+0"/>
+  <selected x="+0" y="+0"/>
+</pannel>
+<pannel id="deck3b" group="deck3" visible="no">
+	<size width="298" height="59"/>
+	<pos x="169" y="405"/>
+  <down x="12" y="3104"/>
+  <up x="12" y="3104"/>
+  <selected x="12" y="3104"/>
+</pannel>
+<pannel id="deck3c" group="deck3" visible="no">
+	<size width="298" height="59"/>
+	<pos x="169" y="405"/>
+  <down x="433" y="3104"/>
+  <up x="433" y="3104"/>
+  <selected x="433" y="3104"/>
+</pannel>
+
++754
+
+<pannel id="deck2a" group="deck2" visible="yes">
+	<size width="298" height="59"/>
+	<pos x="1017" y="228"/>
+  <down x="+0" y="+0"/>
+  <up x="+0" y="+0"/>
+  <selected x="+0" y="+0"/>
+</pannel>
+<pannel id="deck2b" group="deck2" visible="no">
+	<size width="298" height="59"/>
+	<pos x="1017" y="228"/>
+  <down x="12" y="3104"/>
+  <up x="12" y="3104"/>
+  <selected x="12" y="3104"/>
+</pannel>
+<pannel id="deck2c" group="deck2" visible="no">
+	<size width="298" height="59"/>
+	<pos x="1017" y="228"/>
+  <down x="433" y="3104"/>
+  <up x="433" y="3104"/>
+  <selected x="433" y="3104"/>
+</pannel>
+
+
+<pannel id="deck4a" group="deck4" visible="yes">
+	<size width="298" height="59"/>
+	<pos x="1017" y="405"/>
+  <down x="+0" y="+0"/>
+  <up x="+0" y="+0"/>
+  <selected x="+0" y="+0"/>
+</pannel>
+<pannel id="deck4b" group="deck4" visible="no">
+	<size width="298" height="59"/>
+	<pos x="1017" y="405"/>
+  <down x="12" y="3104"/>
+  <up x="12" y="3104"/>
+  <selected x="12" y="3104"/>
+</pannel>
+<pannel id="deck4c" group="deck4" visible="no">
+	<size width="298" height="59"/>
+	<pos x="1017" y="405"/>
+  <down x="433" y="3104"/>
+  <up x="433" y="3104"/>
+  <selected x="433" y="3104"/>
+</pannel>
+
+---- deck 1
+
+
+
+<button action="skin_pannel 'deck1a' on" >
+	<pos x="474" y="237"></pos>
+	<size width="43" height="11"></size>
+	<selected x="474" y="2665"/>
+	<over x="474" y="2665"/>
+</button>
+<button action="skin_pannel 'deck1b' on" >
+	<pos x="474" y="253"></pos>
+	<size width="43" height="11"></size>
+	<selected x="474" y="2681"/>
+	<over x="474" y="2681"/>
+</button>
+<button action="skin_pannel 'deck1c' on" >
+	<pos x="474" y="269"></pos>
+	<size width="43" height="11"></size>
+	<selected x="474" y="2697"/>
+	<over x="474" y="2697"/>
+</button>
+
+---- deck 2
+
+
+<button action="skin_pannel 'deck2a' on" >
+	<pos x="1322" y="237"></pos>
+	<size width="43" height="11"></size>
+	<selected x="474" y="2665"/>
+	<over x="474" y="2665"/>
+</button>
+<button action="skin_pannel 'deck2b' on" >
+	<pos x="1322" y="253"></pos>
+	<size width="43" height="11"></size>
+	<selected x="474" y="2681"/>
+	<over x="474" y="2681"/>
+</button>
+<button action="skin_pannel 'deck2c' on" >
+	<pos x="1322" y="269"></pos>
+	<size width="43" height="11"></size>
+	<selected x="474" y="2697"/>
+	<over x="474" y="2697"/>
+</button>
+
+-- deck 3
+<button action="skin_pannel 'deck3a' on" >
+	<pos x="474" y="414"></pos>
+	<size width="43" height="11"></size>
+	<selected x="474" y="2665"/>
+	<over x="474" y="2665"/>
+</button>
+<button action="skin_pannel 'deck3b' on" >
+	<pos x="474" y="430"></pos>
+	<size width="43" height="11"></size>
+	<selected x="474" y="2681"/>
+	<over x="474" y="2681"/>
+</button>
+ <button action="skin_pannel 'deck3c' on" >
+	<pos x="474" y="446"></pos>
+	<size width="43" height="11"></size>
+	<selected x="474" y="2697"/>
+	<over x="474" y="2697"/>
+</button>
+ 
+ -- deck 4
+<button action="skin_pannel 'deck4a' on" >
+	<pos x="1322" y="414"></pos>
+	<size width="43" height="11"></size>
+	<selected x="474" y="2665"/>
+	<over x="474" y="2665"/>
+</button>
+<button action="skin_pannel 'deck4b' on" >
+	<pos x="1322" y="430"></pos>
+	<size width="43" height="11"></size>
+	<selected x="474" y="2681"/>
+	<over x="474" y="2681"/>
+</button>
+ <button action="skin_pannel 'deck4c' on" >
+	<pos x="1322" y="446"></pos>
+	<size width="43" height="11"></size>
+	<selected x="474" y="2697"/>
+	<over x="474" y="2697"/>
+</button>
+ 
+EFFECTS DECK 1  
+--deck1c
+<button pannel="deck1c" action="deck 1 effect active" rightclick="temporary">
+	<pos x="312" y="256"/>
+	<size width="92" height="19"/>
+	<selected x="613" y="3747"/>
+	<over x="613" y="3774"/>
+	<up x="576" y="3132"/>
+	<down x="613" y="3747"/>
+	<size width="68" height="15"/>
+	<clipmask x="613" y="3630"/>
+	<text dx="3" dy="2" width="68" font="ARIAL GREEK" size="13" color="#ffffff" align="center" format="%maineffect" scroll="yes"/>
+</button>
+	
+--- Effect dropdown ---
+<button pannel="deck1c"  action="deck 1 effect select">
+	<pos x="384" y="257"/>
+	<size width="19" height="19"/>
+</button>
+
+--- Effect params ---
+<slider pannel="deck1c" action="deck 1 effect slider 1" orientation="round">
+	<pos x="409" y="253"/>
+	<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+		<up x="127" y="3130"/>
+	<down x="127" y="3130"/>
+	<fader anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider>
+<slider pannel="deck1c" action="deck 1 effect slider 2" orientation="round">
+	<pos x="439" y="253"/>
+	<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+		<up x="127" y="3130"/>
+	<down x="127" y="3130"/>
+	<fader anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider>
+
+Key
+---
+<slider pannel="deck1c" action="deck 1 key" orientation="round" dblclick="deck 1 key 0" rightclick="deck 1 match_key">
+	<pos x="220" y="253"/>
+	<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+		<up x="127" y="3130"/>
+	<down x="127" y="3130"/>
+	<fader anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider>
+
+Filter
+---
+<slider pannel="deck1c" action="deck 1 filter" orientation="round" dblclick="deck 1 filter 50%" >
+	<pos x="267" y="253"/>
+	<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+		<up x="127" y="3130"/>
+	<down x="127" y="3130"/>
+	<fader anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider>
+
+Mic record
+------
+<button pannel="deck1c" action="deck 1 linein" >
+	<pos x="178" y="237"/>
+	<size width="23" height="20"/>
+  <over x="858" y="3113"/>
+  <down x="812" y="3113"/>
+  <up x="442" y="3113"/>
+  <selected x="812" y="3113"/>
+</button>
+
+Line record
+------
+
+<button pannel="deck1c" action="deck 1 linein_rec" >
+	<pos x="178" y="261"/>
+	<size width="23" height="20"/>
+  <over x="858" y="3137"/>
+  <down x="812" y="3137"/>
+  <up x="442" y="3137"/>
+  <selected x="812" y="3137"/>
+</button>
+
+
+--- Loop 50% ---
+<button pannel="deck1b" action="deck 1 loop_half" >
+	<pos x="171" y="256"/>
+	<size width="23" height="19"/>
+  <over x="523" y="2297+1"/>
+  <down x="523" y="1735+1"/>
+  <up x="524" y="249"/>
+	<selected x="523" y="1735+1"/>
+</button>
+--- Loop 200% ---
+<button pannel="deck1b" action="deck 1 loop_double">
+	<pos x="243" y="256"/>
+	<size width="23" height="19"/>
+  <over x="548" y="2297+1"/>
+  <down x="548" y="1735+1"/>
+  <up x="549" y="249"/>
+	<selected x="548" y="1735+1"/>
+</button>
+--- Smart Loop ---
+<button pannel="deck1b" action="deck 1 smart_loop">
+	<pos x="205" y="236"/>
+	<size width="9" height="11"/>
+	<selected x="564" y="1539"/>
+	<over x="564" y="2102"/>
+	<down x="564" y="1539"/>
+	<up x="425" y="233"/>
+</button>
+--- Loop Dropdown---
+<button pannel="deck1b" action="deck 1 loop" chan="2" rightclick="temporary">
+	<pos x="197" y="256"/>
+	<size width="44" height="19"/>
+	<over x="154" y="2890" /> 
+	<selected x="154" y="2867" /> 
+	<up x="40" y="3131" />
+	<text dx="3" dy="4" width="23" font="ARIAL GREEK" size="13" color="#ffffff" align="center" format="%loop" scroll="yes"/>	
+</button>		
+--- Select from Loop dropdown ---
+<button pannel="deck1b" action="deck 1 loop_select">
+	<pos x="222" y="257"/>
+	<size width="18" height="19"/>
+</button>
+--- Loop Shift ---
+<slider pannel="deck1b" action="deck 1 loop_move" relative="yes" orientation="round">
+	<pos x="284" y="254"/>
+	<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+		<up x="127" y="3130"/>
+	<down x="127" y="3130"/>
+	<fader anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider>
+--- Loop length ---
+<slider pannel="deck1b" action="deck 1 loop_length" relative="yes" orientation="round">
+	<pos x="317" y="254"/>
+	<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+		<up x="127" y="3130"/>
+	<down x="127" y="3130"/>
+	<fader anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider>
+
++754
+
+EFFECTS DECK 2 
+--deck1b
+<button pannel="deck2c" action="deck 2 effect active" rightclick="temporary">
+	<pos x="1161" y="256"/>
+	<size width="92" height="19"/>
+	<selected x="1077" y="3747"/>
+	<over x="1077" y="3774"/>
+	<up x="576" y="3132"/>
+	<down x="1077" y="3747"/>
+	<size width="68" height="15"/>
+	<clipmask x="613" y="3630"/>
+	<text dx="3" dy="2" width="68" font="ARIAL GREEK" size="13" color="#ffffff" align="center" format="%maineffect" scroll="yes"/>
+</button>
+	
+--- Effect dropdown ---
+<button pannel="deck2c"  action="deck 2 effect select">
+	<pos x="1232" y="256"/>
+	<size width="19" height="19"/>
+</button>
+
+--- Effect params ---
+<slider pannel="deck2c" action="deck 2 effect slider 1" orientation="round">
+	<pos x="1257" y="253"/>
+	<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+		<up x="127" y="3130"/>
+	<down x="127" y="3130"/>
+	<fader anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider>
+<slider pannel="deck2c" action="deck 2 effect slider 2" orientation="round">
+	<pos x="1287" y="253"/>
+	<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+		<up x="127" y="3130"/>
+	<down x="127" y="3130"/>
+	<fader anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider>
+
+
+Key
+---
+<slider pannel="deck2c" action="deck 2 key" orientation="round" dblclick="deck 2 key 0" rightclick="deck 2 match_key">
+	<pos x="1068" y="253"/>
+	<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+		<up x="127" y="3130"/>
+	<down x="127" y="3130"/>
+	<fader anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider>
+
+Filter
+---
+<slider pannel="deck2c" action="deck 2 filter" orientation="round" dblclick="deck 2 filter 50%" >
+	<pos x="1115" y="253"/>
+	<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+		<up x="127" y="3130"/>
+	<down x="127" y="3130"/>
+	<fader anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider>
+
+Mic record
+------
+<button pannel="deck2c" action="deck 2 linein" >
+	<pos x="1026" y="237"/>
+	<size width="23" height="20"/>
+  <over x="858" y="3113"/>
+  <down x="812" y="3113"/>
+  <up x="442" y="3113"/>
+  <selected x="812" y="3113"/>
+</button>
+
+Line record
+------
+
+<button pannel="deck2c" action="deck 2 linein_rec" >
+	<pos x="1026" y="261"/>
+	<size width="23" height="20"/>
+  <over x="858" y="3137"/>
+  <down x="812" y="3137"/>
+  <up x="442" y="3137"/>
+  <selected x="812" y="3137"/>
+</button>
+
+
+--- Loop 50% ---
+<button pannel="deck2b" action="deck 2 loop_half" >
+	<pos x="1019" y="256"/>
+	<size width="23" height="19"/>
+  <over x="1053" y="2298"/>
+  <down x="1053" y="1735"/>
+  <up x="524" y="249"/>
+	<selected x="523" y="1735"/>
+</button>
+--- Loop 200% ---
+<button pannel="deck2b" action="deck 2 loop_double">
+	<pos x="1091" y="256"/>
+	<size width="23" height="19"/>
+  <over x="1078" y="2298"/>
+  <down x="1078" y="1735"/>
+  <up x="549" y="249"/>
+	<selected x="548" y="1735"/>
+</button>
+--- Smart Loop ---
+<button pannel="deck2b" action="deck 2 smart_loop">
+	<pos x="1053" y="236"/>
+	<size width="9" height="11"/>
+	<selected x="564" y="1539"/>
+	<over x="564" y="2102"/>
+	<down x="564" y="1539"/>
+	<up x="425" y="233"/>
+</button>
+--- Loop Dropdown---
+<button pannel="deck2b" action="deck 2 loop" chan="2" rightclick="temporary">
+	<pos x="1045" y="256"/>
+	<size width="44" height="19"/>
+	<over x="199" y="2890" /> 
+	<selected x="199" y="2867" /> 
+	<up x="40" y="3131" />
+	<text dx="3" dy="3" width="23" font="ARIAL GREEK" size="13" color="#ffffff" align="center" format="%loop" scroll="yes"/>	
+</button>		
+--- Select from Loop dropdown ---
+<button pannel="deck2b" action="deck 2 loop_select">
+	<pos x="1070" y="256"/>
+	<size width="18" height="19"/>
+</button>
+
+
+--- Loop Shift ---
+<slider pannel="deck2b" action="deck 2 loop_move" relative="yes" orientation="round">
+	<pos x="1132" y="254"/>
+	<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+		<up x="127" y="3130"/>
+	<down x="127" y="3130"/>
+	<fader anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider>
+--- Loop length ---
+<slider pannel="deck2b" action="deck 2 loop_length" relative="yes" orientation="round">
+	<pos x="1165" y="254"/>
+	<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+		<up x="127" y="3130"/>
+	<down x="127" y="3130"/>
+	<fader anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider>
+
+
+
++157
+
+EFFECTS DECK 3  
+--deck1b
+<button pannel="deck3c" action="deck 3 effect active" rightclick="temporary">
+	<pos x="312" y="433"/>
+	<size width="92" height="19"/>
+	<selected x="969" y="3803"/>
+	<over x="969" y="3830"/>
+	<up x="576" y="3132"/>
+	<down x="969" y="3803"/>
+	<size width="68" height="15"/>
+	<clipmask x="613" y="3630"/>
+	<text dx="3" dy="2" width="68" font="ARIAL GREEK" size="13" color="#ffffff" align="center" format="%maineffect" scroll="yes"/>
+</button>
+	
+--- Effect dropdown ---
+<button pannel="deck3c"  action="deck 3 effect select">
+	<pos x="384" y="433"/>
+	<size width="19" height="19"/>
+</button>
+
+
+--- Effect params ---
+<slider pannel="deck3c" action="deck 3 effect slider 1" orientation="round">
+	<pos x="409" y="430"/>
+	<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+		<up x="127" y="3130"/>
+	<down x="127" y="3130"/>
+	<fader anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider>
+<slider pannel="deck3c" action="deck 3 effect slider 2" orientation="round">
+	<pos x="439" y="430"/>
+	<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+		<up x="127" y="3130"/>
+	<down x="127" y="3130"/>
+	<fader anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider>
+
+
+Key
+---
+<slider pannel="deck3c" action="deck 3 key" orientation="round" dblclick="deck 3 key 0" rightclick="deck 3 match_key">
+	<pos x="220" y="430"/>
+	<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+		<up x="127" y="3130"/>
+	<down x="127" y="3130"/>
+	<fader anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider>
+
+Filter
+---
+<slider pannel="deck3c" action="deck 3 filter" orientation="round" dblclick="deck 3 filter 50%" >
+	<pos x="267" y="430"/>
+	<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+		<up x="127" y="3130"/>
+	<down x="127" y="3130"/>
+	<fader anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider>
+
+
+Mic record
+------
+<button pannel="deck3c" action="deck 3 linein" >
+	<pos x="178" y="414"/>
+	<size width="23" height="20"/>
+  <over x="858" y="3113"/>
+  <down x="812" y="3113"/>
+  <up x="442" y="3113"/>
+  <selected x="812" y="3113"/>
+</button>
+
+Line record
+------
+
+<button pannel="deck3c" action="deck 3 linein_rec" >
+	<pos x="178" y="438"/>
+	<size width="23" height="20"/>
+  <over x="858" y="3137"/>
+  <down x="812" y="3137"/>
+  <up x="442" y="3137"/>
+  <selected x="812" y="3137"/>
+</button>
+
+--- Loop 50% ---
+<button pannel="deck3b" action="deck 3 loop_half" >
+	<pos x="171" y="433"/>
+	<size width="23" height="19"/>
+  <over x="387" y="2003"/>
+  <down x="387" y="1440"/>
+  <up x="524" y="249"/>
+	<selected x="523" y="1447"/>
+</button>
+--- Loop 200% ---
+<button pannel="deck3b" action="deck 3 loop_double">
+	<pos x="243" y="433"/>
+	<size width="23" height="19"/>
+  <over x="412" y="2003"/>
+  <down x="412" y="1440"/>
+  <up x="549" y="249"/>
+	<selected x="548" y="1447"/>
+</button>
+--- Smart Loop ---
+<button pannel="deck3b" action="deck 3 smart_loop">
+	<pos x="205" y="413"/>
+	<size width="9" height="11"/>
+	<selected x="564" y="1539"/>
+	<over x="564" y="2102"/>
+	<down x="564" y="1539"/>
+	<up x="425" y="233"/>
+</button>
+--- Loop Dropdown---
+<button pannel="deck3b" action="deck 3 loop" chan="2" rightclick="temporary">
+	<pos x="198" y="433"/>
+	<size width="44" height="19"/>
+	<over x="109" y="2890" /> 
+	<selected x="109" y="2867" /> 
+	<up x="41" y="3131" />
+	<text dx="3" dy="3" width="23" font="ARIAL GREEK" size="13" color="#ffffff" align="center" format="%loop" scroll="yes"/>	
+</button>		
+--- Select from Loop dropdown ---
+<button pannel="deck3b" action="deck 3 loop_select">
+	<pos x="222" y="433"/>
+	<size width="18" height="19"/>
+</button>
+
+
+--- Loop Shift ---
+<slider pannel="deck3b" action="deck 3 loop_move" relative="yes" orientation="round">
+	<pos x="284" y="431"/>
+	<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+		<up x="127" y="3130"/>
+	<down x="127" y="3130"/>
+	<fader anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider>
+--- Loop length ---
+<slider pannel="deck3b" action="deck 3 loop_length" relative="yes" orientation="round">
+	<pos x="317" y="431"/>
+	<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+		<up x="127" y="3130"/>
+	<down x="127" y="3130"/>
+	<fader anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider>
+
+
++157
+EFFECTS DECK 4 
+--deck1b
+<button pannel="deck4c" action="deck 4 effect active" rightclick="temporary">
+	<pos x="1160" y="433"/>
+	<size width="92" height="19"/>
+	<selected x="1076" y="3803"/>
+	<over x="1076" y="3830"/>
+	<up x="576" y="3132"/>
+	<down x="1076" y="3803"/>
+	<size width="68" height="15"/>
+	<clipmask x="613" y="3630"/>
+	<text dx="3" dy="2" width="68" font="ARIAL GREEK" size="13" color="#ffffff" align="center" format="%maineffect" scroll="yes"/>
+</button>
+	
+--- Effect dropdown ---
+<button pannel="deck4c"  action="deck 4 effect select">
+	<pos x="1232" y="433"/>
+	<size width="19" height="19"/>
+</button>
+
+--- Effect params ---
+<slider pannel="deck4c" action="deck 4 effect slider 1" orientation="round">
+	<pos x="1257" y="430"/>
+	<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+		<up x="127" y="3130"/>
+	<down x="127" y="3130"/>
+	<fader anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider>
+<slider pannel="deck4c" action="deck 4 effect slider 2" orientation="round">
+	<pos x="1287" y="430"/>
+	<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+		<up x="127" y="3130"/>
+	<down x="127" y="3130"/>
+	<fader anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider>
+
+Key
+---
+<slider pannel="deck4c" action="deck 4 key" orientation="round" dblclick="deck 4 key 0" rightclick="deck 4 match_key">
+	<pos x="1068" y="430"/>
+	<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+		<up x="127" y="3130"/>
+	<down x="127" y="3130"/>
+	<fader anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider>
+
+Filter
+---
+<slider pannel="deck4c" action="deck 4 filter" orientation="round" dblclick="deck 4 filter 50%" >
+	<pos x="1115" y="430"/>
+	<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+		<up x="127" y="3130"/>
+	<down x="127" y="3130"/>
+	<fader anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider>
+
+Mic record
+------
+<button pannel="deck4c" action="deck 4 linein" >
+	<pos x="1026" y="414"/>
+	<size width="23" height="20"/>
+  <over x="858" y="3113"/>
+  <down x="812" y="3113"/>
+  <up x="442" y="3113"/>
+  <selected x="812" y="3113"/>
+</button>
+
+Line record
+------
+
+<button pannel="deck4c" action="deck 4 linein_rec" >
+	<pos x="1026" y="438"/>
+	<size width="23" height="20"/>
+  <over x="858" y="3137"/>
+  <down x="812" y="3137"/>
+  <up x="442" y="3137"/>
+  <selected x="812" y="3137"/>
+</button>
+
+--- Loop 50% ---
+<button pannel="deck4b" action="deck 4 loop_half" >
+	<pos x="1019" y="433"/>
+	<size width="23" height="19"/>
+  <over x="1235" y="2003"/>
+  <down x="1235" y="1440"/>
+  <up x="524" y="249"/>
+	<selected x="523" y="1447"/>
+</button>
+--- Loop 200% ---
+<button pannel="deck4b" action="deck 4 loop_double">
+	<pos x="1091" y="433"/>
+	<size width="23" height="19"/>
+
+  <over x="1260" y="2003"/>
+  <down x="1260" y="1440"/>
+  <up x="549" y="249"/>
+	<selected x="548" y="1447"/>
+</button>
+--- Smart Loop ---
+<button pannel="deck4b" action="deck 4 smart_loop">
+	<pos x="1053" y="413"/>
+	<size width="9" height="11"/>
+	<selected x="564" y="1539"/>
+	<over x="564" y="2102"/>
+	<down x="564" y="1539"/>
+	<up x="425" y="233"/>
+</button>
+--- Loop Dropdown---
+<button pannel="deck4b" action="deck 4 loop" chan="2" rightclick="temporary">
+	<pos x="1045" y="433"/>
+	<size width="44" height="19"/>
+	<over x="63" y="2890" /> 
+	<selected x="63" y="2867" /> 
+	<up x="40" y="3131" />
+	<text dx="3" dy="3" width="23" font="ARIAL GREEK" size="13" color="#ffffff" align="center" format="%loop" scroll="yes"/>	
+</button>		
+--- Select from Loop dropdown ---
+<button pannel="deck4b" action="deck 4 loop_select">
+	<pos x="1070" y="433"/>
+	<size width="18" height="19"/>
+</button>
+
+
+--- Loop Shift ---
+<slider pannel="deck4b" action="deck 4 loop_move" relative="yes" orientation="round">
+	<pos x="1132" y="431"/>
+	<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+		<up x="127" y="3130"/>
+	<down x="127" y="3130"/>
+	<fader anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider>
+--- Loop length ---
+<slider pannel="deck4b" action="deck 4 loop_length" relative="yes" orientation="round">
+	<pos x="1165" y="431"/>
+	<size width="23" height="23"/>
+	<clipmask x="596" y="2784"/>
+		<up x="127" y="3130"/>
+	<down x="127" y="3130"/>
+	<fader anglemin="-160" anglemax="+160">
+		<size width="23" height="23"/>
+		<mask x="596" y="2739" />
+		<pos x="594" y="2811" />
+	</fader>
+</slider>
+
+Pitch Values
+-------------
+<textzone>
+	<size width="48" height="15"/>
+	<pos x="524" y="270"/>
+	<text font="ARIAL GREEK" size="14" color="#999999" weight="bold" align="center" format="%pitchrange%%"/>
+</textzone>
+<button action="pitch_range" value="-1" rightclick="-2">
+	<size width="48" height="15"/>
+	<pos x="524" y="270"/>
+</button>
+<textzone>
+	<size width="48" height="15"/>
+	<pos x="524" y="447"/>
+	<text font="ARIAL GREEK" size="14" color="#999999" weight="bold" align="center" format="%pitchrange%%"/>
+</textzone>
+<button action="pitch_range" value="-1" rightclick="-2">
+	<size width="48" height="15"/>
+	<pos x="524" y="447"/>
+</button>
+<textzone>
+	<size width="48" height="15"/>
+	<pos x="1374" y="270"/>
+	<text font="ARIAL GREEK" size="14" color="#999999" weight="bold" align="center" format="%pitchrange%%"/>
+</textzone>
+<button action="pitch_range" value="-1" rightclick="-2">
+	<size width="48" height="15"/>
+	<pos x="1374" y="270"/>
+</button>
+<textzone>
+	<size width="48" height="15"/>
+	<pos x="1374" y="447"/>
+	<text font="ARIAL GREEK" size="14" color="#999999" weight="bold" align="center" format="%pitchrange%%"/>
+</textzone>
+<button action="pitch_range" value="-1" rightclick="-2">
+	<size width="48" height="15"/>
+	<pos x="1374" y="447"/>
+</button>
+
+
+</Skin>
