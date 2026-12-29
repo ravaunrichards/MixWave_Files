@@ -1,0 +1,36 @@
+Français : 
+
+Une Skin pour un mix en multi sessions.
+
+Composé de deux skin :
+
+ - Multi Instance Down Screen
+ - Multi Instance Up Screen
+
+Disposez les skin une au dessus de l'autre (Down en bas et Up en Haut) et vous obtiendrez une aide presieuce pour la syncro de deux sessions en mm temps.
+
+Ne pas choisir les skin en  mode Full Screen
+
+Enjoy !
+
+P.S : Merci a Serge pour les graphismes 
+
+
+Anglais
+
+Skin for a mix multi sessions.
+
+Consisted of two skin:
+
+ - Multi Instance Down Screen.
+ - Multi Instance Up Screen.
+
+Arrange skin one above the other one (Down below and Up at the top) and you will obtain a presieuce help for the syncro of two sessions in mm time.
+
+Do not choose skin in Full Screen mode.
+
+Enjoy!
+
+P.S: thanks to Serge for the graphics.
+
+ 
