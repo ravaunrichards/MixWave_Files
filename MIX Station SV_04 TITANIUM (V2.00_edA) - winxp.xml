@@ -1,5 +1,5 @@
-<Skin name="MIX Station SV-04 TITANIUM - WinXP" version="v1.00" width="1024" height="768">
-<copyright>- (c)2004 - Serge Voussatiouk - svoussatiouk@free.fr - reviewed by charled - djcel@hotmail.fr </copyright>
+<Skin name="MIX Station SV-04 TITANIUM (v2.00 edA)- WinXP" version="v1.00" width="1024" height="768">
+<copyright>- (c)2004 - Serge Voussatiouk - svoussatiouk@free.fr - reviewed by DJ CEL - djcel@hotmail.fr </copyright>
 
 ***********************************************************************************************
 
@@ -9,8 +9,7 @@ safe cue 2 On  : pannel=3 + group=2
 safe cue 2 Off : pannel=4 + group=2
 safe cue 1 On  : pannel=5 + group=3
 safe cue 1 Off : pannel=6 + group=3
-browser On      : pannel=7 + group=4
-browser Off     : pannel=8 + group=4
+
 ************************************************************************************************
 
 <rhythm>
@@ -2447,55 +2446,15 @@ PANNEL 6 : CUE SECURITY OFF CHANNEL 1
 
 ***************************************************************************************
 
-	BROWSER ON
+	BROWSER
 
 ***************************************************************************************
-<pannel id="7" group="4" visible="yes">
-  <size width="26" height="180"/>
-  <pos x="21" y="456"/>
-</pannel>
 
-<button pannel="7" action="menu" value="0">
-	<size width="26" height="26"/>
-	<pos x="21" y="456"/>
-	<up x="990" y="768"/>
-	<down x="964" y="768"/>
-	<selected x="964" y="768"/>
-	<over x="938" y="768"/>
-</button>
-
-<button pannel="7" action="menu" value="2">
-	<size width="26" height="26"/>
-	<pos x="21" y="506"/>
-	<up x="990" y="820"/>
-	<down x="964" y="820"/>
-	<selected x="964" y="820"/>
-	<over x="938" y="820"/>
-</button>
-
-<button pannel="7" action="menu" value="3">
-	<size width="26" height="26"/>
-	<pos x="21" y="536"/>
-	<up x="990" y="846"/>
-	<down x="964" y="846"/>
-	<selected x="964" y="846"/>
-	<over x="938" y="846"/>
-</button>
-
-<button pannel="7" action="menu" value="4">
-	<size width="26" height="26"/>
-	<pos x="21" y="566"/>
-	<up x="990" y="872"/>
-	<down x="964" y="872"/>
-	<selected x="964" y="872"/>
-	<over x="938" y="872"/>
-</button>
-
-<browser pannel="7">
-	<size width="950" height="298"/>
-	<pos x="53" y="452"/>
+<browser>
+	<size width="955" height="299"/>
+	<pos x="52" y="452"/>
 	<text font="Verdana" size="14" color="#C8C8C8" selected="#0000FF"/>
-	<options font="Tahoma" size="13" color="#C8C8C8" over="#0000FF"/>
+<options font="Tahoma" size="13" color="#C8C8C8" over="#0000FF"/>
 	<widgets font="Virtual DJ" size="10" color="#C8C8C8"
 		facecolor="transparent"
 		lightcolor="#0000FF" 
@@ -2508,36 +2467,40 @@ PANNEL 6 : CUE SECURITY OFF CHANNEL 1
 
 ***************************************************************************************
 
-	BROWSER OFF
-
-***************************************************************************************
-
-<pannel id="8" group="4" visible="no">
-  <size width="950" height="300"/>
-  <pos x="53" y="452"/>
-  <down x="20" y="2005"/>
-</pannel>
-
-***************************************************************************************
-
 	MENU
 
 ***************************************************************************************
 
-<button action="show_pannel" value="7">
+<button action="menu" value="0">
 	<size width="26" height="26"/>
-	<pos x="21" y="644"/>
-	<over x="964" y="794"/>
-	<selected x="964" y="794"/> 
-	<down x="938" y="794"/>
+	<pos x="21" y="456"/>
+	<down x="964" y="768"/>
+	<selected x="964" y="768"/>
+	<over x="938" y="768"/>
 </button>
 
-<button action="show_pannel" value="8">
+<button action="menu" value="2">
 	<size width="26" height="26"/>
-	<pos x="21" y="678"/>
-	<over x="964" y="924"/>
-	<selected x="964" y="924"/> 
-	<down x="938" y="924"/>
+	<pos x="21" y="506"/>
+	<down x="964" y="820"/>
+	<selected x="964" y="820"/>
+	<over x="938" y="820"/>
+</button>
+
+<button action="menu" value="3">
+	<size width="26" height="26"/>
+	<pos x="21" y="536"/>
+	<down x="964" y="846"/>
+	<selected x="964" y="846"/>
+	<over x="938" y="846"/>
+</button>
+
+<button action="menu" value="4">
+	<size width="26" height="26"/>
+	<pos x="21" y="566"/>
+	<down x="964" y="872"/>
+	<selected x="964" y="872"/>
+	<over x="938" y="872"/>
 </button>
 
 <button action="settings">

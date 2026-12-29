@@ -13,8 +13,8 @@
 </grabzone>
 
 <logo>
-  <size width="36" height="18"/>
-  <pos x="91" y="1"/>
+  <size width="0" height="17"/>
+  <pos x="9" y="1"/>
 </logo>
 
 <rhythm>
@@ -172,9 +172,23 @@
 ## title
 
 <textzone chan="1">
-	<size width="429" height="20" geterrormessage="true"/>
-	<pos x="48" y="110"/>
+	<size width="374" height="20" geterrormessage="true"/>
+	<pos x="10" y="110"/>
 	<text font="Verdana" size="20" color="#FFFFFF" format="%author - %title" scroll="yes"/>
+</textzone>
+
+<textzone chan="1">
+	<size width="65" height="16"/>
+	<pos x="437" y="115"/>
+	<text font="Verdana" size="16" color="#FFFFFF" weight="bold" align="right" format="%Pspent"><icon><size width="40" height="7"/><pos x="461" y="109"/><down x="+0" y="+768"/></icon></text>
+	<text2 font="Verdana" size="16" color="#FFFFFF" weight="bold" align="right" format="%Pleft"><icon><size width="35" height="7"/><pos x="447" y="109"/><down x="+0" y="+1536"/></icon></text2>
+</textzone>
+
+<textzone chan="1">
+	<size width="45" height="16"/>
+	<pos x="392" y="115"/>
+	<text font="Verdana" size="16" color="#FFFFFF" weight="bold" align="right" format="%Pbpm"><icon><size width="19" height="7"/><pos x="417" y="109"/><down x="+0" y="+768"/></icon></text>
+	<text2 font="Verdana" size="16" color="#FFFFFF"  weight="bold" align="right" format="%Ppitch"><icon><size width="27" height="7"/><pos x="409" y="109"/><down x="+0" y="+1536"/></icon></text2>
 </textzone>
 
 ## select
@@ -475,75 +489,62 @@
 	<down x="+0" y="+2304"/>
 </button>
 
-# dome
-
-<pannel id="42" visible="timecode">
-  <size width="69" height="40"/>
-  <pos x="281" y="189"/>
-  <up x="281" y="189"/>
-  <down x="571" y="2869"/>
-</pannel>
-
-<button pannel="42" action="timecode_active" chan="1">
-	<pos x="317" y="195"/>
-	<size width="22" height="22"/>
-	<up x="+290" y="+2680"/>
-	<selected x="+0" y="+768"/>
-	<over x="+0" y="+1536"/>
-	<down x="+0" y="+2304"/>
-</button>
+# turntable
 
 <button action="key_lock" chan="1">
-	<pos x="317" y="329"/>
-	<size width="22" height="22"/>
+	<pos x="13" y="403"/>
+	<size width="60" height="16"/>
 	<selected x="+0" y="+768"/>
 	<over x="+0" y="+1536"/>
 	<down x="+0" y="+2304"/>
 </button>
 
-<button action="timecode_active" chan="1">
-	<pos x="372" y="251"/>
-	<size width="11" height="4"/>
+<pannel id="42" visible="timecode">
+  <size width="37" height="43"/>
+  <pos x="310" y="321"/>
+  <up x="310" y="321"/>
+  <down x="617" y="2949"/>
+</pannel>
+<button pannel="42" action="timecode_active" chan="1">
+	<pos x="317" y="330"/>
+	<size width="21" height="21"/>
+	<up x="+307" y="+2628"/>
 	<selected x="+0" y="+768"/>
+	<over x="+0" y="+1536"/>
+	<down x="+0" y="+2304"/>
 </button>
-<visual chan="1" type="linear" source="timecode" orientation="horizontal">
-	<pos x="387" y="249"/>
-	<size width="30" height="6"/>
+<visual pannel="42" chan="1" type="linear" source="timecode" orientation="horizontal">
+	<pos x="325" y="356"/>
+	<size width="21" height="7"/>
+	<up x="+307" y="+2628"/>
 	<down x="+0" y="+768"/>
 </visual>
 
-<textzone chan="1">
-	<pos x="362" y="233"/>
-	<size width="40" height="15"/>
-	<text font="LCD" size="15" color="#12305B" align="right" format="%Plevel"/>
-</textzone>
+<visual chan="1" type="rotation" source="rotation">
+	<size width="43" height="43"/>
+	<pos x="367" y="258"/>
+	<down x="815" y="3061"/>
+	<clipmask x="815" y="3015"/>
+</visual>
 
-<textzone chan="1">
-	<size width="100" height="30"/>
-	<pos x="346" y="262"/>
-	<text font="LCD" size="30" color="#12305B" weight="bold" align="center" format="%Pspent"><icon><size width="38" height="4"/><pos x="403" y="259"/><down x="+0" y="+768"/></icon></text>
-	<text2 font="LCD" size="30" color="#12305B" weight="bold" align="center" format="%Pleft"><icon><size width="32" height="4"/><pos x="350" y="259"/><down x="+0" y="+768"/></icon></text2>
-</textzone>
-
-<textzone chan="1">
-	<size width="61" height="25"/>
-	<pos x="355" y="291"/>
-	<text font="LCD" size="27" color="#12305B" weight="bold" align="right" format="%Pbpm"><icon><size width="18" height="4"/><pos x="416" y="295"/><down x="+0" y="+768"/></icon></text>
-	<text2 font="LCD" size="27" color="#12305B"  weight="bold" align="right" format="%Ppitch"><icon><size width="23" height="4"/><pos x="416" y="295"/><down x="+0" y="+1536"/></icon></text2>
-</textzone>
-
-<visual chan="1" type="rotate" source="rotation">
-	<size width="148" height="148"/>
-	<pos x="321" y="199"/>
+<visual chan="1" type="transparent" source="rotation" factor="-3">
+	<size width="134" height="134"/>
+	<pos x="321" y="213"/>
 	<down x="+0" y="+768"/>
-	<clipmask x="876" y="2878"/>
-	<mask x="728" y="2878"/>
+	<clipmask x="723" y="2879"/>
+</visual>
+
+<visual chan="1" type="custom" source="position">
+	<size width="132" height="96"/>
+	<pos x="318" y="178"/>
+	<down x="0" y="3194" nb="21" nbx="7" smooth="true"/>
+	<clipmask x="860" y="3014"/>
 </visual>
 
 <scratch chan="1">
-	<size width="148" height="148"/>
-	<pos x="321" y="199"/>
-	<mousemask x="876" y="2878"/>
+	<size width="134" height="134"/>
+	<pos x="321" y="213"/>
+	<mousemask x="858" y="2879"/>
 </scratch>
 
 # levels
@@ -582,9 +583,23 @@
 ## title
 
 <textzone chan="2">
-	<size width="429" height="20" geterrormessage="true"/>
-	<pos x="547" y="110"/>
+	<size width="374" height="20" geterrormessage="true"/>
+	<pos x="639" y="110"/>
 	<text font="Verdana" size="20" color="#FFFFFF" align="right" format="%author - %title" scroll="yes"/>
+</textzone>
+
+<textzone chan="2">
+	<size width="65" height="16"/>
+	<pos x="521" y="115"/>
+	<text font="Verdana" size="16" color="#FFFFFF" weight="bold" align="left" format="%Pspent"><icon><size width="40" height="7"/><pos x="535" y="109"/><down x="+0" y="+768"/></icon></text>
+	<text2 font="Verdana" size="16" color="#FFFFFF" weight="bold" align="left" format="%Pleft"><icon><size width="35" height="7"/><pos x="521" y="109"/><down x="+0" y="+1536"/></icon></text2>
+</textzone>
+
+<textzone chan="2">
+	<size width="45" height="16"/>
+	<pos x="586" y="115"/>
+	<text font="Verdana" size="16" color="#FFFFFF" weight="bold" align="right" format="%Pbpm"><icon><size width="19" height="7"/><pos x="611" y="109"/><down x="+0" y="+768"/></icon></text>
+	<text2 font="Verdana" size="16" color="#FFFFFF"  weight="bold" align="right" format="%Ppitch"><icon><size width="27" height="7"/><pos x="603" y="109"/><down x="+0" y="+1536"/></icon></text2>
 </textzone>
 
 ## select
@@ -886,75 +901,62 @@
 </button>
 
 
-# dome
-
-<pannel id="43" visible="timecode">
-  <size width="73" height="39"/>
-  <pos x="673" y="189"/>
-  <up x="673" y="189"/>
-  <down x="571" y="2914"/>
-</pannel>
-
-<button pannel="43" action="timecode_active" chan="2">
-	<pos x="684" y="195"/>
-	<size width="22" height="22"/>
-	<up x="-102" y="+2725"/>
-	<selected x="+0" y="+768"/>
-	<over x="+0" y="+1536"/>
-	<down x="+0" y="+2304"/>
-</button>
+# turntable
 
 <button action="key_lock" chan="2">
-	<pos x="684" y="329"/>
-	<size width="22" height="22"/>
+	<pos x="950" y="403"/>
+	<size width="60" height="16"/>
 	<selected x="+0" y="+768"/>
 	<over x="+0" y="+1536"/>
 	<down x="+0" y="+2304"/>
 </button>
 
-<button action="timecode_active" chan="2">
-	<pos x="606" y="251"/>
-	<size width="11" height="4"/>
+<pannel id="43" visible="timecode">
+  <size width="37" height="43"/>
+  <pos x="676" y="321"/>
+  <up x="676" y="321"/>
+  <down x="654" y="2949"/>
+</pannel>
+<button pannel="43" action="timecode_active" chan="2">
+	<pos x="685" y="330"/>
+	<size width="21" height="21"/>
+	<up x="-22" y="+2628"/>
 	<selected x="+0" y="+768"/>
+	<over x="+0" y="+1536"/>
+	<down x="+0" y="+2304"/>
 </button>
-<visual chan="2" type="linear" source="timecode" orientation="horizontal">
-	<pos x="621" y="249"/>
-	<size width="30" height="6"/>
+<visual pannel="43" chan="2" type="linear" source="timecode" orientation="horizontal">
+	<pos x="692" y="356"/>
+	<size width="21" height="7"/>
+	<up x="-22" y="+2628"/>
 	<down x="+0" y="+768"/>
 </visual>
 
-<textzone chan="2">
-	<pos x="596" y="233"/>
-	<size width="40" height="15"/>
-	<text font="LCD" size="15" color="#620A0A" align="right" format="%Plevel"/>
-</textzone>
+<visual chan="2" type="rotation" source="rotation">
+	<size width="43" height="43"/>
+	<pos x="613" y="258"/>
+	<down x="815" y="3061"/>
+	<clipmask x="815" y="3015"/>
+</visual>
 
-<textzone chan="2">
-	<size width="100" height="30"/>
-	<pos x="580" y="262"/>
-	<text font="LCD" size="30" color="#620A0A" weight="bold" align="center" format="%Pspent"><icon><size width="38" height="4"/><pos x="637" y="259"/><down x="+0" y="+768"/></icon></text>
-	<text2 font="LCD" size="30" color="#620A0A" weight="bold" align="center" format="%Pleft"><icon><size width="32" height="4"/><pos x="584" y="259"/><down x="+0" y="+768"/></icon></text2>
-</textzone>
-
-<textzone chan="2">
-	<size width="61" height="25"/>
-	<pos x="589" y="291"/>
-	<text font="LCD" size="27" color="#620A0A" weight="bold" align="right" format="%Pbpm"><icon><size width="18" height="4"/><pos x="650" y="295"/><down x="+0" y="+768"/></icon></text>
-	<text2 font="LCD" size="27" color="#620A0A"  weight="bold" align="right" format="%Ppitch"><icon><size width="23" height="4"/><pos x="650" y="295"/><down x="+0" y="+1536"/></icon></text2>
-</textzone>
-
-<visual chan="2" type="rotate" source="rotation">
-	<size width="148" height="148"/>
-	<pos x="555" y="199"/>
+<visual chan="2" type="transparent" source="rotation" factor="-3">
+	<size width="134" height="134"/>
+	<pos x="567" y="213"/>
 	<down x="+0" y="+768"/>
-	<clipmask x="876" y="2878"/>
-	<mask x="728" y="2878"/>
+	<clipmask x="723" y="2879"/>
+</visual>
+
+<visual chan="2" type="custom" source="position">
+	<size width="132" height="96"/>
+	<pos x="564" y="178"/>
+	<down x="0" y="3482" nb="21" nbx="7" smooth="true"/>
+	<clipmask x="860" y="3014"/>
 </visual>
 
 <scratch chan="2">
-	<size width="148" height="148"/>
-	<pos x="555" y="199"/>
-	<mousemask x="876" y="2878"/>
+	<size width="134" height="134"/>
+	<pos x="567" y="213"/>
+	<mousemask x="858" y="2879"/>
 </scratch>
 
 # levels
@@ -1021,7 +1023,7 @@
 	<browser>
 		<size width="1001" height="321"/>
 		<pos x="12" y="436"/>
-		<text font="Verdana" size="13" color="#FFFFFF" selected="#008000"/>
+		<text font="Verdana" size="13" color="#FFFFFF" selected="#000080"/>
 		<options font="Tahoma" size="13" color="#FFFFFF" over="#99DDFF"/>
 		<widgets font="Virtual DJ" size="10" color="#99DDFF"
 			facecolor="transparent"
